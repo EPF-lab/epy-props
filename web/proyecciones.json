@@ -2872,6 +2872,32 @@
   },
   {
    "f": "2026-11-29",
+   "pl": "Jordan Poole",
+   "k": "pts",
+   "m": 14.0,
+   "lo": 6.0,
+   "hi": 24.0,
+   "vs": "Portland Trail Blazers",
+   "ln": 9.5,
+   "od": "-114",
+   "pr": 0.7,
+   "nota": "Sin Murray 10+ en 7/8 (único fallo: 13 min vs OKC); 0.68 pts/min sin Murray; 2025-26 10+ en 27/39. Riesgo: NOP +10.5, paliza = menos minutos. POR vs SG pts x0.95 (26.º, sin señal). Sin Mathurin también"
+  },
+  {
+   "f": "2026-11-29",
+   "pl": "Jordan Poole",
+   "k": "tpm",
+   "m": 2.2,
+   "lo": 0.0,
+   "hi": 5.0,
+   "vs": "Portland Trail Blazers",
+   "ln": 1.5,
+   "od": "-103",
+   "pr": 0.58,
+   "nota": "Sin Murray 5.4 3PA, 2+ en 5/8; 41 % este año pero ~35 % esperado; 2025-26 2+ en 27/39. POR vs SG 3PA x1.07 (5.º; 2.a mitad x1.13), triples x1.12"
+  },
+  {
+   "f": "2026-11-29",
    "pl": "Jusuf Nurkić",
    "k": "ast",
    "m": 4.85,
