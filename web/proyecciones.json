@@ -2861,14 +2861,14 @@
    "f": "2026-11-29",
    "pl": "Cam Spencer",
    "k": "tpm",
-   "m": 1.95,
+   "m": 2.0,
    "lo": 0.0,
    "hi": 4.0,
    "vs": "Los Angeles Lakers",
    "ln": 1.5,
    "od": "-106",
-   "pr": 0.56,
-   "nota": "Como PG: LAL permite x1.06 intentos (6.º, bajo el umbral 1.12) y x1.23 metidos (4.º, sin señal); como SG neutra. Puntería esperada ~42 % (53 % este año, 44.9 % en 2025-26), 3.75 3PA, suplente 24-28 min. 2+ ~56 %, min -108"
+   "pr": 0.57,
+   "nota": "Juega de base (arma aun con Jerome): LAL vs PG x1.06 intentos (6.º) y x1.23 metidos (4.º, sin señal). Puntería esperada ~42 % (53 % este año, 44.9 % en 2025-26), 3.75 3PA, suplente 24-28 min. 2+ ~57 %, min -111"
   },
   {
    "f": "2026-11-29",
@@ -2882,6 +2882,19 @@
    "od": "+100",
    "pr": 0.52,
    "nota": "Regresa: 11 ast y 17 potenciales en 18 min (titular) vs DEN; Markkanen/JJJ/Bamba ya faltaban ese día, la clave es si suben sus minutos (~22 esperado). 4+ 68 % (min -170); 5+ 52 % (min +108). Sin restricción (24+ min): 4+ 74 %, 5+ 58 %. PHO neutra vs C"
+  },
+  {
+   "f": "2026-11-29",
+   "pl": "Karl-Anthony Towns",
+   "k": "pra",
+   "m": 40.0,
+   "lo": 30.0,
+   "hi": 50.0,
+   "vs": "Atlanta Hawks",
+   "ln": 37.5,
+   "od": "-114",
+   "pr": 0.59,
+   "nota": "38+ en 10/18, 8 de últimos 10; vs ATL 6/7 desde 2024-25 (media 45). ATL vs C: PRA x1.11 (2.º, sin señal), ast x1.23 (1.º, señal), reb x1.20 (2.º, últimos 8 x1.37) y ATL sin Landale, Gueye, Newell, Veesaar. NYK sin Drummond y OG; Hart, McBride, Clarkson dudosos. Últimos 2: 29 y 33"
   },
   {
    "f": "2026-11-29",
