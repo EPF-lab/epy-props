@@ -2830,6 +2830,58 @@
    "od": "-111",
    "pr": 0.54,
    "nota": "B2B fuera; 3+ en 11/17 (8/10 fuera) pero 3PA bajó a 5.2 en últimos 6; CHA limita 3PA a SF x0.87 (26.º)"
+  },
+  {
+   "f": "2026-11-29",
+   "pl": "Cam Spencer",
+   "k": "tpm",
+   "m": 2.1,
+   "lo": 0.0,
+   "hi": 4.0,
+   "vs": "Los Angeles Lakers",
+   "ln": 1.5,
+   "od": "-106",
+   "pr": 0.58,
+   "nota": "2+ en 12/20 (44/72 el año pasado); 3.8 3PA; LAL neutra en SG (x1.00); MEM sin Pippen, Grant, Boozer y Edey dudoso → más minutos. Riesgo: tira 53 % de 3, debería bajar"
+  },
+  {
+   "f": "2026-11-29",
+   "pl": "Jusuf Nurkić",
+   "k": "ast",
+   "m": 4.6,
+   "lo": 2.0,
+   "hi": 8.0,
+   "vs": "Phoenix Suns",
+   "ln": 4.5,
+   "od": "+100",
+   "pr": 0.48,
+   "nota": "Regresa de lesión: 11 ast en 18 min vs DEN; minutos inciertos. 4+ 65 % (a -186 EV 0 %); 5+ 48 %. PHO neutra vs C (x1.00, 17.º); en Utah 2025-26 4+ en 10/13 con 29 min"
+  },
+  {
+   "f": "2026-11-29",
+   "pl": "Rui Hachimura",
+   "k": "tpm",
+   "m": 2.5,
+   "lo": 1.0,
+   "hi": 5.0,
+   "vs": "Golden State Warriors",
+   "ln": 1.5,
+   "od": "-157",
+   "pr": 0.67,
+   "nota": "Señal 3PA: GSW permite x1.145 intentos a PF (3.º); 2+ en 11/16, 7 de últimos 10; 37-38 min sin Beal; GSW sin Curry, Porzingis, Butler, Moody"
+  },
+  {
+   "f": "2026-11-29",
+   "pl": "Wendell Carter Jr.",
+   "k": "reb",
+   "m": 8.9,
+   "lo": 6.0,
+   "hi": 13.0,
+   "vs": "Detroit Pistons",
+   "ln": 8.5,
+   "od": "+105",
+   "pr": 0.52,
+   "nota": "9+ en 9/18, solo 3 de últimos 10; segundo de back-to-back (27 min anoche); DET sin Duren (13 reb vs DET el 24-nov); tabla de rebotes sin señal fuera de muestra"
   }
  ]
 }
