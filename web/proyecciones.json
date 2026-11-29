@@ -2861,14 +2861,14 @@
    "f": "2026-11-29",
    "pl": "Cam Spencer",
    "k": "tpm",
-   "m": 1.9,
+   "m": 1.95,
    "lo": 0.0,
    "hi": 4.0,
    "vs": "Los Angeles Lakers",
    "ln": 1.5,
    "od": "-106",
-   "pr": 0.55,
-   "nota": "Ajustado por puntería: 53 % este año (40/75) pero 44.9 % en 2025-26 y ~42 % esperado; 3.75 3PA, suplente 24-28 min. A 42 % y ~26 min: 2+ ~55 %. LAL neutra en SG (x1.00 intentos). Min -104"
+   "pr": 0.56,
+   "nota": "Como PG: LAL permite x1.06 intentos (6.º, bajo el umbral 1.12) y x1.23 metidos (4.º, sin señal); como SG neutra. Puntería esperada ~42 % (53 % este año, 44.9 % en 2025-26), 3.75 3PA, suplente 24-28 min. 2+ ~56 %, min -108"
   },
   {
    "f": "2026-11-29",
