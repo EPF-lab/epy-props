@@ -2875,6 +2875,32 @@
   },
   {
    "f": "2026-11-29",
+   "pl": "De'Anthony Melton",
+   "k": "pts",
+   "m": 11.7,
+   "lo": 4.0,
+   "hi": 20.0,
+   "vs": "Los Angeles Clippers",
+   "ln": 12.5,
+   "od": "-106",
+   "pr": 0.46,
+   "nota": "13+ en 6/19 (32 %); sin Curry 4/9 (2/7 desde el 13-nov), 2025-26 23/49. Últimos 3 con 27 min (24 y 17 pts los 2 últimos). GSW sin Curry, Butler, Porzingis, Moody. LAC vs SG pts x1.09 (17/30), sin señal validada. Over a -106 EV ~-11 %"
+  },
+  {
+   "f": "2026-11-29",
+   "pl": "De'Anthony Melton",
+   "k": "tpm",
+   "m": 2.4,
+   "lo": 0.0,
+   "hi": 5.0,
+   "vs": "Los Angeles Clippers",
+   "ln": 2.5,
+   "od": "+118",
+   "pr": 0.45,
+   "nota": "3+ en 7/19, sin Curry 5/9, 2025-26 11/49. 41 % de triple este año (carrera ~37 %), 3PA 5.7 (6.9 sin Curry; 12 y 10 los 2 últimos). LAC vs SG 3PA x0.99 (no cumple la señal de x1.12); triples metidos x1.17 es puntería, sin señal. EV a +118 ~-2 %; mínimo +140"
+  },
+  {
+   "f": "2026-11-29",
    "pl": "Domantas Sabonis",
    "k": "ast",
    "m": 5.8,
@@ -2968,14 +2994,14 @@
    "f": "2026-11-29",
    "pl": "Wendell Carter Jr.",
    "k": "reb",
-   "m": 8.9,
+   "m": 8.8,
    "lo": 6.0,
    "hi": 13.0,
    "vs": "Detroit Pistons",
-   "ln": 8.5,
-   "od": "+105",
-   "pr": 0.52,
-   "nota": "9+ en 9/18, solo 3 de últimos 10; segundo de back-to-back (27 min anoche); DET sin Duren (13 reb vs DET el 24-nov); tabla de rebotes sin señal fuera de muestra"
+   "ln": 7.5,
+   "od": "-157",
+   "pr": 0.6,
+   "nota": "8+ en 12/18 (6 de últimos 10); 2025-26 35/78. 13 reb vs DET el 24-nov (38 min). DET sin Duren ni Cunningham; DET vs C reb x1.19 (14/22) pero rebotes sin señal fuera de muestra. Segundo de back-to-back (27 min el 28-nov). 9+ ~52 %. EV a -157 ~-2 %; mínimo -125"
   }
  ]
 }
