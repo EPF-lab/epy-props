@@ -2834,15 +2834,28 @@
   {
    "f": "2026-11-29",
    "pl": "Ayo Dosunmu",
+   "k": "ast",
+   "m": 4.8,
+   "lo": 2.0,
+   "hi": 8.0,
+   "vs": "Sacramento Kings",
+   "ln": 5.5,
+   "od": "+100",
+   "pr": 0.36,
+   "nota": "Potenciales 7.1 por partido; sin LaMelo (27-nov) 6 potenciales y 8 ast (conversión alta, no más creación). SAC x1.48 ast a SG (1.º). 4+ ~63 %, 6+ ~36 %"
+  },
+  {
+   "f": "2026-11-29",
+   "pl": "Ayo Dosunmu",
    "k": "pa",
-   "m": 24.3,
+   "m": 24.8,
    "lo": 15.0,
    "hi": 35.0,
    "vs": "Sacramento Kings",
    "ln": 24.5,
    "od": "-130",
-   "pr": 0.51,
-   "nota": "25+ P+A en 8/20 (4 de últimos 10), media 22.2; SAC permite x1.16 P+A a SG (1.º) y x1.48 ast (1.º, señal validada), pts x1.09 sin señal; MIN sin Edwards, LaMelo y DiVincenzo (vs MEM sin LaMelo: 27+8). Mejor 4+ ast si paga -139 o más"
+   "pr": 0.53,
+   "nota": "25+ en 8/20, media 22.2; sin LaMelo (27-nov) 27+8 con 17 FGA en 37 min; SAC x1.16 P+A a SG (1.º) pero pts x1.09 sin señal validada; MIN sin Edwards, LaMelo, DiVincenzo. Necesita +108 para 8 %"
   },
   {
    "f": "2026-11-29",
