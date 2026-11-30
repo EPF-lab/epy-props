@@ -3078,6 +3078,19 @@
   },
   {
    "f": "2026-11-30",
+   "pl": "Fred VanVleet",
+   "k": "tpm",
+   "m": 2.8,
+   "lo": 1.0,
+   "hi": 5.0,
+   "vs": "Los Angeles Lakers",
+   "ln": 2.5,
+   "od": "-145",
+   "pr": 0.59,
+   "nota": "2026-27: 7.2 3PA, 39.3 %, 2.8 por partido; 3+ en 12/17 (6 de últimos 8), muy regular (solo un 0). 2024-25 3+ 29/60. LAL vs PG 3PA x1.06 (6.º) = SIN señal (umbral 1.12); metidos x1.22 es puntería. Modelo ~50 %, mezcla con su 71 % reciente ~59 %. La casa 59 %. EV a -145 ~0 %; mínimo -120. HOU local, Adams fuera"
+  },
+  {
+   "f": "2026-11-30",
    "pl": "Julius Randle",
    "k": "tpm",
    "m": 2.1,
