@@ -29,9 +29,9 @@ MIN_CASO, MIN_RESTO = 20, 100          # partido de 20+ min; el jugador necesita
 N_MIN = 12                             # casos mínimos para que una tabla cuente
 MAS = dict(f=1.15, sup=.55, f2=1.05, u8=1.0)     # "permite más" (over): x1,15 o más, la mayoría supera y sigue vigente (2.ª mitad y últimos 8)
 MENOS = dict(f=.80, sup=.40, f2=.95, u8=1.0)     # "permite menos" (under): x0,80 o menos, regla del usuario del 30-nov-2026 (antes x0,87)
-# Triples (tpm): la señal sale de los INTENTOS que concede el rival (3pa), no de los metidos. En la prueba fuera de
-# muestra y en el seguimiento del 30-nov solo aguantaron los intentos; la puntería que concede un rival no se repite.
-TRIPLES_POR_INTENTOS = True
+# Triples (tpm): con True la señal saldría de los INTENTOS que concede el rival (3pa) en vez de los metidos.
+# Apagado: el 30-nov-2026 el usuario eligió seguir con el método viejo (metidos). No activarlo sin que lo pida.
+TRIPLES_POR_INTENTOS = False
 PESO = .6                              # parte del factor que se usa en la proyección (60 %, como en los análisis)
 TOPE = .25                             # el ajuste del rival nunca pasa de +-25 %
 ENCOGE = .75                           # el modelo es demasiado seguro lejos de la línea: la probabilidad se acerca un 25 % a 50 %
