@@ -3376,6 +3376,45 @@
    "od": "-125",
    "pr": 0.55,
    "nota": "Cuota 1.80 decimal (~-125). Wemby y Harper fuera; Fox juega (no figura en el parte). 2026-27: 6.6 ast en 30.4 min, 8+ en 8/21; últimos 8: 9, 7, 12, 6, 11, 9, 9, 9 (6/8), 0.27 ast/min. Sin Harper (4): 12, 6, 11, 9; sin Wemby (23-nov): 11 en 37 min. 2025-26 8+ 33/68. MIL vs PG ast x1.00 (14.º; últimos 8 x0.85) = sin señal. ~34 min x 0.245 = 8.2. La casa 55.6 %. EV a 1.80 ~-1 %; mínimo 1.96 (~-104)."
+  },
+  {
+   "f": "2026-11-30",
+   "pl": "Zaccharie Risacher",
+   "k": "pra",
+   "m": 19.4,
+   "lo": 12.0,
+   "hi": 26.0,
+   "vs": "Boston Celtics",
+   "ln": 15.5,
+   "od": "-117",
+   "pr": 0.62,
+   "nota": "Martin, Lively y Lawal fuera (DAL); George y Robinson fuera (BOS). Risacher titular en los últimos 3; el 27-nov, con Martin lesionado a los 14 min, jugó 31. En sus 11 partidos con 25+ min: 0.42 pts/min, 0.69 PRA/min, 10+ pts 9/11, 16+ PRA 9/11, 2+ triples 3/11. Supuesto ~29 min (spread BOS -2.5), con ~25 % de que se quede en 24 o menos. BOS vs SF: pts x1.00 (18.º), PRA x1.04 (12.º), reb x1.13 (3.º), 3PM x1.17 (8.º, últimos 8 x1.24), 3PA x1.04 (13.º). 0.67 x 29 x 1.02 = 19.8; mezclando escenarios de minutos ~62 %. EV ~+15 %; mínimo -135."
+  },
+  {
+   "f": "2026-11-30",
+   "pl": "Zaccharie Risacher",
+   "k": "pts",
+   "m": 11.6,
+   "lo": 6.0,
+   "hi": 17.0,
+   "vs": "Boston Celtics",
+   "ln": 9.5,
+   "od": "-114",
+   "pr": 0.58,
+   "nota": "Martin, Lively y Lawal fuera (DAL); George y Robinson fuera (BOS). Risacher titular en los últimos 3; el 27-nov, con Martin lesionado a los 14 min, jugó 31. En sus 11 partidos con 25+ min: 0.42 pts/min, 0.69 PRA/min, 10+ pts 9/11, 16+ PRA 9/11, 2+ triples 3/11. Supuesto ~29 min (spread BOS -2.5), con ~25 % de que se quede en 24 o menos. BOS vs SF: pts x1.00 (18.º), PRA x1.04 (12.º), reb x1.13 (3.º), 3PM x1.17 (8.º, últimos 8 x1.24), 3PA x1.04 (13.º). 0.41 x 29 = 11.9; mezclando escenarios de minutos ~58 %. EV ~+9 %; mínimo -116."
+  },
+  {
+   "f": "2026-11-30",
+   "pl": "Zaccharie Risacher",
+   "k": "tpm",
+   "m": 1.4,
+   "lo": 0.0,
+   "hi": 4.0,
+   "vs": "Boston Celtics",
+   "ln": 1.5,
+   "od": "+174",
+   "pr": 0.34,
+   "nota": "Martin, Lively y Lawal fuera (DAL); George y Robinson fuera (BOS). Risacher titular en los últimos 3; el 27-nov, con Martin lesionado a los 14 min, jugó 31. En sus 11 partidos con 25+ min: 0.42 pts/min, 0.69 PRA/min, 10+ pts 9/11, 16+ PRA 9/11, 2+ triples 3/11. Supuesto ~29 min (spread BOS -2.5), con ~25 % de que se quede en 24 o menos. BOS vs SF: pts x1.00 (18.º), PRA x1.04 (12.º), reb x1.13 (3.º), 3PM x1.17 (8.º, últimos 8 x1.24), 3PA x1.04 (13.º). Método viejo (metidos): 0.045 x 29 x 1.10 = 1.4; el modelo da ~43 % pero solo tira 3.4 triples y llegó a 2+ en 3/19 (0/5 recientes). Uso ~34 %: EV ~-7 %; mínimo +218."
   }
  ]
 }
