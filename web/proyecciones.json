@@ -3075,6 +3075,32 @@
    "od": "-157",
    "pr": 0.6,
    "nota": "8+ en 12/18 (6 de últimos 10); 2025-26 35/78. 13 reb vs DET el 24-nov (38 min). DET sin Duren ni Cunningham; DET vs C reb x1.19 (14/22) pero rebotes sin señal fuera de muestra. Segundo de back-to-back (27 min el 28-nov). 9+ ~52 %. EV a -157 ~-2 %; mínimo -125"
+  },
+  {
+   "f": "2026-11-30",
+   "pl": "Julius Randle",
+   "k": "tpm",
+   "m": 1.9,
+   "lo": 0.0,
+   "hi": 4.0,
+   "vs": "Oklahoma City Thunder",
+   "ln": 1.5,
+   "od": "-140",
+   "pr": 0.54,
+   "nota": "OKC vs PF 3PA x1.20 (2.º, 12/19; últimos 8 x1.12) = señal validada. 3PA 4.7, 34.4 %. 2+ en 11/19 (4 de últimos 6), 2025-26 30/79. La casa ~58 %. EV a -140 ~-7 %; mínimo +100"
+  },
+  {
+   "f": "2026-11-30",
+   "pl": "Michael Porter Jr.",
+   "k": "tpm",
+   "m": 3.0,
+   "lo": 0.0,
+   "hi": 6.0,
+   "vs": "Oklahoma City Thunder",
+   "ln": 2.5,
+   "od": "-180",
+   "pr": 0.6,
+   "nota": "OKC vs SF 3PA x1.22 (1.º, 19/29; últimos 8 x1.33) = señal validada; metidos x1.36 es puntería. 3PA 7.9 en la temporada pero 5.7 desde el 16-nov; 38 %. 3+ en 12/18 (3 de últimos 7), 2025-26 33/52. OKC sin Holmgren, Jalen Williams, Wallace. La casa ~64 %. EV a -180 ~-7 %; mínimo -125. 2+ ~75 % (mínimo -227)"
   }
  ]
 }
