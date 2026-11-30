@@ -2862,7 +2862,9 @@
    "ln": 5.5,
    "od": "+100",
    "pr": 0.36,
-   "nota": "Potenciales 7.1 por partido; sin LaMelo (27-nov) 6 potenciales y 8 ast (conversión alta, no más creación). SAC x1.48 ast a SG (1.º). 4+ ~63 %, 6+ ~36 %"
+   "nota": "Potenciales 7.1 por partido; sin LaMelo (27-nov) 6 potenciales y 8 ast (conversión alta, no más creación). SAC x1.48 ast a SG (1.º). 4+ ~63 %, 6+ ~36 %",
+   "act": 6,
+   "res": "W"
   },
   {
    "f": "2026-11-29",
@@ -2875,7 +2877,9 @@
    "ln": 24.5,
    "od": "-130",
    "pr": 0.53,
-   "nota": "25+ en 8/20, media 22.2; sin LaMelo (27-nov) 27+8 con 17 FGA en 37 min; SAC x1.16 P+A a SG (1.º) pero pts x1.09 sin señal validada; MIN sin Edwards, LaMelo, DiVincenzo. Necesita +108 para 8 %"
+   "nota": "25+ en 8/20, media 22.2; sin LaMelo (27-nov) 27+8 con 17 FGA en 37 min; SAC x1.16 P+A a SG (1.º) pero pts x1.09 sin señal validada; MIN sin Edwards, LaMelo, DiVincenzo. Necesita +108 para 8 %",
+   "act": 40,
+   "res": "W"
   },
   {
    "f": "2026-11-29",
@@ -2889,7 +2893,9 @@
    "od": "+135",
    "pr": 0.46,
    "nota": "Sin LaMelo (desde 27-nov, 37 min y 6 3PA), Edwards, DiVincenzo. 3PA 5.0 (6.3 últimos 6), 47 % este año (esperado ~40 %), 3+ en 8/20, 2025-26 18/69. SAC vs SG 3PA x1.20 (1.º, 12/18) = señal validada. Escaneo inicial 55 % usaba factor de metidos. EV a +135 ~+8 % (justo en el límite)",
-   "jug": true
+   "jug": true,
+   "act": 4,
+   "res": "W"
   },
   {
    "f": "2026-11-29",
@@ -2902,7 +2908,9 @@
    "ln": 2.5,
    "od": "-115",
    "pr": 0.47,
-   "nota": "Sin LaMelo pasó a 28 min (4/7) el 27-nov; antes 15 min. 3PA 11.4 por 36, 40 %; 3+ en 8/20. SAC vs PG 3PA x0.99 (sin señal). Con ~26 min, media ~2.6. La casa da ~53 %. EV a -115 ~-12 %"
+   "nota": "Sin LaMelo pasó a 28 min (4/7) el 27-nov; antes 15 min. 3PA 11.4 por 36, 40 %; 3+ en 8/20. SAC vs PG 3PA x0.99 (sin señal). Con ~26 min, media ~2.6. La casa da ~53 %. EV a -115 ~-12 %",
+   "act": 3,
+   "res": "W"
   },
   {
    "f": "2026-11-29",
@@ -2915,7 +2923,9 @@
    "ln": 1.5,
    "od": "-121",
    "pr": 0.57,
-   "nota": "Juega de base (arma aun con Jerome): LAL vs PG x1.06 intentos (6.º) y x1.23 metidos (4.º, sin señal). Puntería esperada ~42 % (53 % este año, 44.9 % en 2025-26), 3.75 3PA, suplente 24-28 min. 2+ ~57 %, min -111. Cuota movida de -106 a -121: EV ~+4 %"
+   "nota": "Juega de base (arma aun con Jerome): LAL vs PG x1.06 intentos (6.º) y x1.23 metidos (4.º, sin señal). Puntería esperada ~42 % (53 % este año, 44.9 % en 2025-26), 3.75 3PA, suplente 24-28 min. 2+ ~57 %, min -111. Cuota movida de -106 a -121: EV ~+4 %",
+   "act": 1,
+   "res": "L"
   },
   {
    "f": "2026-11-29",
@@ -2928,7 +2938,9 @@
    "ln": 12.5,
    "od": "-106",
    "pr": 0.46,
-   "nota": "13+ en 6/19 (32 %); sin Curry 4/9 (2/7 desde el 13-nov), 2025-26 23/49. Últimos 3 con 27 min (24 y 17 pts los 2 últimos). GSW sin Curry, Butler, Porzingis, Moody. LAC vs SG pts x1.09 (17/30), sin señal validada. Over a -106 EV ~-11 %"
+   "nota": "13+ en 6/19 (32 %); sin Curry 4/9 (2/7 desde el 13-nov), 2025-26 23/49. Últimos 3 con 27 min (24 y 17 pts los 2 últimos). GSW sin Curry, Butler, Porzingis, Moody. LAC vs SG pts x1.09 (17/30), sin señal validada. Over a -106 EV ~-11 %",
+   "act": 3,
+   "res": "L"
   },
   {
    "f": "2026-11-29",
@@ -2941,7 +2953,9 @@
    "ln": 2.5,
    "od": "+118",
    "pr": 0.45,
-   "nota": "3+ en 7/19, sin Curry 5/9, 2025-26 11/49. 41 % de triple este año (carrera ~37 %), 3PA 5.7 (6.9 sin Curry; 12 y 10 los 2 últimos). LAC vs SG 3PA x0.99 (no cumple la señal de x1.12); triples metidos x1.17 es puntería, sin señal. EV a +118 ~-2 %; mínimo +140"
+   "nota": "3+ en 7/19, sin Curry 5/9, 2025-26 11/49. 41 % de triple este año (carrera ~37 %), 3PA 5.7 (6.9 sin Curry; 12 y 10 los 2 últimos). LAC vs SG 3PA x0.99 (no cumple la señal de x1.12); triples metidos x1.17 es puntería, sin señal. EV a +118 ~-2 %; mínimo +140",
+   "act": 1,
+   "res": "L"
   },
   {
    "f": "2026-11-29",
@@ -2955,7 +2969,9 @@
    "od": "-157",
    "pr": 0.62,
    "nota": "LaVine out (solo 2 partidos sin él este año: 6 y 3 ast). Temporada 5.5 ast en 33.5 min, 5+ en 11/17. MIN vs C ast x1.19 (11/18 superaron; últimos 8 x1.31), señal 'mas' de asistencias (de las que aguantaron fuera de muestra, pequeña). MIN -7.5: riesgo de paliza. Cuota movida de -145 a -157: EV ~+1.5 %; mínimo -135",
-   "jug": true
+   "jug": true,
+   "act": 3,
+   "res": "L"
   },
   {
    "f": "2026-11-29",
@@ -2968,7 +2984,9 @@
    "ln": 25.5,
    "od": "-110",
    "pr": 0.55,
-   "nota": "Sin Mobley (out): 29.3 pts en 6 (26+ en 4/6; ~31 por 36). Temporada 25.0, 26+ en 8/18; 2025-26 27.9, 26+ en 44/70. MIA vs SG x1.05 (15/31), vs PG x1.10; anotadores de 19+ esperados x1.06 (9/13). Tablas de puntos sin señal fuera de muestra. Total 240.5, MIA -1.5. EV a -110 ~+5 %; mínimo -104 para 8 %"
+   "nota": "Sin Mobley (out): 29.3 pts en 6 (26+ en 4/6; ~31 por 36). Temporada 25.0, 26+ en 8/18; 2025-26 27.9, 26+ en 44/70. MIA vs SG x1.05 (15/31), vs PG x1.10; anotadores de 19+ esperados x1.06 (9/13). Tablas de puntos sin señal fuera de muestra. Total 240.5, MIA -1.5. EV a -110 ~+5 %; mínimo -104 para 8 %",
+   "act": 27,
+   "res": "W"
   },
   {
    "f": "2026-11-29",
@@ -2982,7 +3000,9 @@
    "od": "-121",
    "pr": 0.62,
    "nota": "Rebajado de 70 % a 62 %: la cuota implica ~51 % sin margen y una diferencia de 19 pp con la casa es sospechosa. Base: 10+ en 9/14 esta temporada, 27/39 en 2025-26, 7/8 sin Murray (fallo con 13 min vs OKC por decisión del técnico). Riesgo de minutos: NOP +10.5. Cuota movida de -114 a -121: EV +13 %, mínimo -135",
-   "jug": true
+   "jug": true,
+   "act": 23,
+   "res": "W"
   },
   {
    "f": "2026-11-29",
@@ -2995,7 +3015,9 @@
    "ln": 1.5,
    "od": "-103",
    "pr": 0.58,
-   "nota": "Sin Murray 5.4 3PA, 2+ en 5/8; 41 % este año pero ~35 % esperado; 2025-26 2+ en 27/39. POR vs SG 3PA x1.07 (5.º; 2.a mitad x1.13), triples x1.12"
+   "nota": "Sin Murray 5.4 3PA, 2+ en 5/8; 41 % este año pero ~35 % esperado; 2025-26 2+ en 27/39. POR vs SG 3PA x1.07 (5.º; 2.a mitad x1.13), triples x1.12",
+   "act": 3,
+   "res": "W"
   },
   {
    "f": "2026-11-29",
@@ -3008,7 +3030,9 @@
    "ln": 4.5,
    "od": "+100",
    "pr": 0.52,
-   "nota": "Regresa: 11 ast y 17 potenciales en 18 min (titular) vs DEN; clave: minutos (~22 esperado). 5+ 52 % (min +108); 6+ 36 % (+180 ~+1 %); 8+ 14 %; 10+ 4 %. Sin restriccion (24+ min): 5+ 58 %, 6+ 43 %. PHO neutra vs C (x1.00; ultimos 8 x1.01; el 2.o en ultimos 7 del tweet es por totales: Sengun 11, Sabonis 8)"
+   "nota": "Regresa: 11 ast y 17 potenciales en 18 min (titular) vs DEN; clave: minutos (~22 esperado). 5+ 52 % (min +108); 6+ 36 % (+180 ~+1 %); 8+ 14 %; 10+ 4 %. Sin restriccion (24+ min): 5+ 58 %, 6+ 43 %. PHO neutra vs C (x1.00; ultimos 8 x1.01; el 2.o en ultimos 7 del tweet es por totales: Sengun 11, Sabonis 8)",
+   "act": 13,
+   "res": "W"
   },
   {
    "f": "2026-11-29",
@@ -3021,7 +3045,9 @@
    "ln": 37.5,
    "od": "-114",
    "pr": 0.59,
-   "nota": "38+ en 10/18, 8 de últimos 10; vs ATL 6/7 desde 2024-25 (media 45). ATL vs C: PRA x1.11 (2.º, sin señal), ast x1.23 (1.º, señal), reb x1.20 (2.º, últimos 8 x1.37) y ATL sin Landale, Gueye, Newell, Veesaar. NYK sin Drummond y OG; Hart, McBride, Clarkson dudosos. Últimos 2: 29 y 33"
+   "nota": "38+ en 10/18, 8 de últimos 10; vs ATL 6/7 desde 2024-25 (media 45). ATL vs C: PRA x1.11 (2.º, sin señal), ast x1.23 (1.º, señal), reb x1.20 (2.º, últimos 8 x1.37) y ATL sin Landale, Gueye, Newell, Veesaar. NYK sin Drummond y OG; Hart, McBride, Clarkson dudosos. Últimos 2: 29 y 33",
+   "act": 42,
+   "res": "W"
   },
   {
    "f": "2026-11-29",
@@ -3034,7 +3060,9 @@
    "ln": 1.5,
    "od": "-124",
    "pr": 0.59,
-   "nota": "5.75 3PA en 24 min, 34.8 % (esperado ~35.5 %); 2+ en 6/12. GSW vs SF 3PA x1.18 (3.º, 22/32; últimos 8 x1.19) = señal validada. LAC sin Beal. Escaneo inicial daba 62 % con factor de metidos; corregido con intentos. EV a -124 ~+7 %; mínimo -120"
+   "nota": "5.75 3PA en 24 min, 34.8 % (esperado ~35.5 %); 2+ en 6/12. GSW vs SF 3PA x1.18 (3.º, 22/32; últimos 8 x1.19) = señal validada. LAC sin Beal. Escaneo inicial daba 62 % con factor de metidos; corregido con intentos. EV a -124 ~+7 %; mínimo -120",
+   "act": 4,
+   "res": "W"
   },
   {
    "f": "2026-11-29",
@@ -3048,7 +3076,9 @@
    "od": "-157",
    "pr": 0.68,
    "nota": "Señal 3PA: GSW permite x1.145 intentos a PF (3.º); 2+ en 5 de últimos 6 (4,1,2,4,2,4), 4 de 7 vs GSW el 1-nov; 37-38 min sin Beal; GSW sin Curry, Porzingis, Butler, Moody",
-   "jug": true
+   "jug": true,
+   "act": 3,
+   "res": "W"
   },
   {
    "f": "2026-11-29",
@@ -3061,7 +3091,9 @@
    "ln": 1.5,
    "od": "-124",
    "pr": 0.44,
-   "nota": "3.5 3PA, 36.7 %; 2+ en 8/17 pero 3 de últimos 10; 30 min y 1 3PA sin LaMelo. SAC vs SF 3PA x1.02 (sin señal). EV a -124 ~-20 %"
+   "nota": "3.5 3PA, 36.7 %; 2+ en 8/17 pero 3 de últimos 10; 30 min y 1 3PA sin LaMelo. SAC vs SF 3PA x1.02 (sin señal). EV a -124 ~-20 %",
+   "act": 1,
+   "res": "L"
   },
   {
    "f": "2026-11-29",
@@ -3074,7 +3106,9 @@
    "ln": 7.5,
    "od": "-157",
    "pr": 0.6,
-   "nota": "8+ en 12/18 (6 de últimos 10); 2025-26 35/78. 13 reb vs DET el 24-nov (38 min). DET sin Duren ni Cunningham; DET vs C reb x1.19 (14/22) pero rebotes sin señal fuera de muestra. Segundo de back-to-back (27 min el 28-nov). 9+ ~52 %. EV a -157 ~-2 %; mínimo -125"
+   "nota": "8+ en 12/18 (6 de últimos 10); 2025-26 35/78. 13 reb vs DET el 24-nov (38 min). DET sin Duren ni Cunningham; DET vs C reb x1.19 (14/22) pero rebotes sin señal fuera de muestra. Segundo de back-to-back (27 min el 28-nov). 9+ ~52 %. EV a -157 ~-2 %; mínimo -125",
+   "act": 10,
+   "res": "W"
   },
   {
    "f": "2026-11-30",
