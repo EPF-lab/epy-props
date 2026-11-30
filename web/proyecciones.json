@@ -3293,10 +3293,11 @@
    "lo": 6.0,
    "hi": 12.0,
    "vs": "Milwaukee Bucks",
-   "ln": 8.5,
-   "od": "+135",
-   "pr": 0.49,
-   "nota": "Proyección por minutos: 28 min x 0.28 reb/min x 1.12 (MIL a medias) = 8.8. Minutos: 29 el 23-nov (único sin Wemby esta temporada), 27.2 en sus 5 sin Wemby con 25+ min, 27.9 de titular 2025-26. Ritmo 0.28 = su promedio (0.265 esta temporada, 0.29 la pasada); de titular sin Wemby fue 0.25 y el 23-nov 0.38. MIL vs C reb x1.25 (1.º), SAC era x0.97 (16.º). 9+ ~49 %: EV a +135 ~+15 %, mínimo +120. 8+ ~59 %: EV a -114 ~+10 %, mínimo -122. Con 24 min ninguna pasa; con ritmo 0.25 necesita ~32 min."
+   "ln": 7.5,
+   "od": "-114",
+   "pr": 0.59,
+   "nota": "Oficial: 8+ a -114. Proyección por minutos: 28 min x 0.28 reb/min x 1.12 (MIL a medias) = 8.8. Minutos: 29 el 23-nov (único sin Wemby esta temporada), 27.2 en sus 5 sin Wemby con 25+ min. MIL vs C reb x1.25 (1.º); sin Turner juega más Ware (12.8 reb/36): no suma. 8+ ~59 %: EV ~+10 %, mínimo -122. Con 24 min no pasa.",
+   "jug": true
   },
   {
    "f": "2026-11-30",
