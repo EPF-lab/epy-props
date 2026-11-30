@@ -3085,9 +3085,9 @@
    "hi": 4.0,
    "vs": "Oklahoma City Thunder",
    "ln": 1.5,
-   "od": "-140",
+   "od": "+100",
    "pr": 0.54,
-   "nota": "OKC vs PF 3PA x1.20 (2.º, 12/19; últimos 8 x1.12) = señal validada. 3PA 4.7, 34.4 %. 2+ en 11/19 (4 de últimos 6), 2025-26 30/79. La casa ~58 %. EV a -140 ~-7 %; mínimo +100"
+   "nota": "OKC vs PF 3PA x1.20 (2.º, 12/19; últimos 8 x1.12) = señal validada, aunque metidos solo x1.02. 3PA 4.7, 34.4 %. 2+ en 11/19 (4 de últimos 6), 2025-26 30/79. Encontrada a +100 (antes -140): EV ~+8 %, justo en el mínimo; sin margen de error"
   },
   {
    "f": "2026-11-30",
@@ -3098,9 +3098,9 @@
    "hi": 6.0,
    "vs": "Oklahoma City Thunder",
    "ln": 2.5,
-   "od": "-180",
+   "od": "-135",
    "pr": 0.6,
-   "nota": "OKC vs SF 3PA x1.22 (1.º, 19/29; últimos 8 x1.33) = señal validada; metidos x1.36 es puntería. 3PA 7.9 en la temporada pero 5.7 desde el 16-nov; 38 %. 3+ en 12/18 (3 de últimos 7), 2025-26 33/52. OKC sin Holmgren, Jalen Williams, Wallace. La casa ~64 %. EV a -180 ~-7 %; mínimo -125. 2+ ~75 % (mínimo -227)"
+   "nota": "OKC vs SF 3PA x1.22 (1.º, 19/29; últimos 8 x1.33) = señal validada; metidos x1.36 es puntería. 3PA 7.9 en la temporada pero 5.7 desde el 16-nov; 38 %. 3+ en 12/18 (3 de últimos 7), 2025-26 33/52. OKC sin Holmgren, Jalen Williams, Wallace. Encontrada a -135 (antes -180): EV ~+4 %; mínimo -125. 2+ ~75 % (mínimo -227)"
   }
  ]
 }
