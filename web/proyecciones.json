@@ -3112,6 +3112,19 @@
   },
   {
    "f": "2026-11-30",
+   "pl": "Amen Thompson",
+   "k": "pts",
+   "m": 17.0,
+   "lo": 11.0,
+   "hi": 23.0,
+   "vs": "Los Angeles Lakers",
+   "ln": 14.5,
+   "od": "-150",
+   "pr": 0.645,
+   "nota": "Leído '+15' como 15+ (más de 14.5). 2026-27: 16.6 pts (mediana 17), 32.3 min, ~11.5 FGA; 15+ en 14/19, 8 de últimos 10, 5 de últimos 5 (15, 22, 20, 18, 20). Adams fuera hoy: con Adams 6 partidos 20.2 pts (6/6); sin Adams 13 partidos 15.2 (8/13), pero la mayoría a inicio de temporada (28-nov sin Adams: 20). LAL vs SG pts x1.05 (12.º), vs SF x1.09: sin señal. Modelo ~64 % (encogido ~61 %), real 74 % -> ~64.5 %. La casa 60 %. EV a -150 ~+7.5 %; mínimo -148, justo en el límite."
+  },
+  {
+   "f": "2026-11-30",
    "pl": "Cooper Flagg",
    "k": "pts",
    "m": 24.5,
