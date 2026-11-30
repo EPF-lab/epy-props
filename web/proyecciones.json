@@ -3137,9 +3137,9 @@
    "hi": 4.0,
    "vs": "Oklahoma City Thunder",
    "ln": 1.5,
-   "od": "+100",
+   "od": "-104",
    "pr": 0.57,
-   "nota": "Últimos 8 (dato del usuario): 33.9 min (30+ en 7/8), 5.1 3PA, 39 %, 2+ en 6/8; rol fijo sin importar bajas. OKC vs PF 3PA x1.20 (2.º, 12/19) = señal validada, cuento x1.10; metidos solo x1.02. 3P% encogido a ~36.5 % (temporada 34.4). Media ~2.1. 2025-26 2+ 30/79. A +100: EV ~+14 %; mínimo -112"
+   "nota": "Últimos 8 (dato del usuario): 33.9 min (30+ en 7/8), 5.1 3PA, 39 %, 2+ en 6/8; rol fijo sin importar bajas. OKC vs PF 3PA x1.20 (2.º, 12/19) = señal validada, cuento x1.10; metidos solo x1.02. 3P% encogido a ~36.5 % (temporada 34.4). Media ~2.1. 2025-26 2+ 30/79. Bajó de +100 a -104: EV ~+12 %; mínimo -112"
   },
   {
    "f": "2026-11-30",
