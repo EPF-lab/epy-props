@@ -3079,6 +3079,19 @@
   {
    "f": "2026-11-30",
    "pl": "Darius Acuff Jr.",
+   "k": "ast",
+   "m": 8.1,
+   "lo": 5.0,
+   "hi": 12.0,
+   "vs": "New Orleans Pelicans",
+   "ln": 7.5,
+   "od": "-125",
+   "pr": 0.48,
+   "nota": "19 partidos: 7.2 ast pero mediana 6 (reparto desigual: muchos 4-6, algunos 12-14); 8+ en 7/19 (3 de últimos 9). NOP vs PG ast x1.29 (1.º, 15/21; últimos 8 x1.21) = señal validada; vs NOP el 29-oct: 14. Sin LaVine anota más (29-nov: 31 pts, 5 ast). Modelo 8.1 -> ~54 %; real 37 % -> ~48 %. La casa 55.6 %. EV a -125 ~-14 %; mínimo +125."
+  },
+  {
+   "f": "2026-11-30",
+   "pl": "Darius Acuff Jr.",
    "k": "pa",
    "m": 33.2,
    "lo": 25.0,
