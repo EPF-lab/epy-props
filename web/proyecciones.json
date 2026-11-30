@@ -2862,6 +2862,32 @@
   },
   {
    "f": "2026-11-29",
+   "pl": "Ayo Dosunmu",
+   "k": "tpm",
+   "m": 2.6,
+   "lo": 0.0,
+   "hi": 6.0,
+   "vs": "Sacramento Kings",
+   "ln": 2.5,
+   "od": "+134",
+   "pr": 0.46,
+   "nota": "Sin LaMelo (desde 27-nov, 37 min y 6 3PA), Edwards, DiVincenzo. 3PA 5.0 (6.3 últimos 6), 47 % este año (esperado ~40 %), 3+ en 8/20, 2025-26 18/69. SAC vs SG 3PA x1.20 (1.º, 12/18) = señal validada. Escaneo inicial 55 % usaba factor de metidos. EV a +134 ~+8 % (justo); mínimo +135"
+  },
+  {
+   "f": "2026-11-29",
+   "pl": "Bones Hyland",
+   "k": "tpm",
+   "m": 2.6,
+   "lo": 0.0,
+   "hi": 6.0,
+   "vs": "Sacramento Kings",
+   "ln": 2.5,
+   "od": "-115",
+   "pr": 0.47,
+   "nota": "Sin LaMelo pasó a 28 min (4/7) el 27-nov; antes 15 min. 3PA 11.4 por 36, 40 %; 3+ en 8/20. SAC vs PG 3PA x0.99 (sin señal). Con ~26 min, media ~2.6. La casa da ~53 %. EV a -115 ~-12 %"
+  },
+  {
+   "f": "2026-11-29",
    "pl": "Cam Spencer",
    "k": "tpm",
    "m": 2.0,
@@ -2979,6 +3005,19 @@
   },
   {
    "f": "2026-11-29",
+   "pl": "Max Strus",
+   "k": "tpm",
+   "m": 2.25,
+   "lo": 0.0,
+   "hi": 5.0,
+   "vs": "Golden State Warriors",
+   "ln": 1.5,
+   "od": "-124",
+   "pr": 0.59,
+   "nota": "5.75 3PA en 24 min, 34.8 % (esperado ~35.5 %); 2+ en 6/12. GSW vs SF 3PA x1.18 (3.º, 22/32; últimos 8 x1.19) = señal validada. LAC sin Beal. Escaneo inicial daba 62 % con factor de metidos; corregido con intentos. EV a -124 ~+7 %; mínimo -120"
+  },
+  {
+   "f": "2026-11-29",
    "pl": "Rui Hachimura",
    "k": "tpm",
    "m": 2.5,
@@ -2989,6 +3028,19 @@
    "od": "-157",
    "pr": 0.68,
    "nota": "Señal 3PA: GSW permite x1.145 intentos a PF (3.º); 2+ en 5 de últimos 6 (4,1,2,4,2,4), 4 de 7 vs GSW el 1-nov; 37-38 min sin Beal; GSW sin Curry, Porzingis, Butler, Moody"
+  },
+  {
+   "f": "2026-11-29",
+   "pl": "Terrence Shannon Jr.",
+   "k": "tpm",
+   "m": 1.5,
+   "lo": 0.0,
+   "hi": 4.0,
+   "vs": "Sacramento Kings",
+   "ln": 1.5,
+   "od": "-124",
+   "pr": 0.44,
+   "nota": "3.5 3PA, 36.7 %; 2+ en 8/17 pero 3 de últimos 10; 30 min y 1 3PA sin LaMelo. SAC vs SF 3PA x1.02 (sin señal). EV a -124 ~-20 %"
   },
   {
    "f": "2026-11-29",
