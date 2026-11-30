@@ -3078,6 +3078,32 @@
   },
   {
    "f": "2026-11-30",
+   "pl": "Darius Acuff Jr.",
+   "k": "pa",
+   "m": 33.2,
+   "lo": 25.0,
+   "hi": 41.0,
+   "vs": "New Orleans Pelicans",
+   "ln": 32.5,
+   "od": "-112",
+   "pr": 0.52,
+   "nota": "SAC sin LaVine (fuera el 29-nov, se asume fuera hoy, sin confirmar): 29-nov 38 min, 31 pts, 5 ast, 25 FGA. 19 partidos: 24.6 pts, 7.2 ast, 36.6 min. NOP vs PG: pts x1.14 (2.º, sin señal validada), ast x1.29 (1.º, señal validada). vs NOP el 29-oct: 34 pts, 14 ast (41 min). Ambos en 2.ª noche seguida. NOP sin Zion, Dejounte, Mathurin. P+A 33+ en 8/19 (3 de últimos 9; mediana 31). Ast 7.2 x1.13 = 8.1, pts 25.1. Modelo ~53 %, real 42 % -> ~52 %. La casa 52.8 %. EV a -112 ~-2 %; mínimo +108. Tweet externo: 'línea muy baja'."
+  },
+  {
+   "f": "2026-11-30",
+   "pl": "Darius Acuff Jr.",
+   "k": "pts",
+   "m": 25.1,
+   "lo": 18.0,
+   "hi": 32.0,
+   "vs": "New Orleans Pelicans",
+   "ln": 25.5,
+   "od": "-115",
+   "pr": 0.47,
+   "nota": "SAC sin LaVine (fuera el 29-nov, se asume fuera hoy, sin confirmar): 29-nov 38 min, 31 pts, 5 ast, 25 FGA. 19 partidos: 24.6 pts, 7.2 ast, 36.6 min. NOP vs PG: pts x1.14 (2.º, sin señal validada), ast x1.29 (1.º, señal validada). vs NOP el 29-oct: 34 pts, 14 ast (41 min). Ambos en 2.ª noche seguida. NOP sin Zion, Dejounte, Mathurin. 26+ pts en 8/19 (42 %, mediana 22). Puntos sin señal fuera de muestra. Modelo ~48 %, real 42 % -> ~47 %. La casa 53.5 %. EV a -115 ~-12 %; mínimo +130."
+  },
+  {
+   "f": "2026-11-30",
    "pl": "Fred VanVleet",
    "k": "tpm",
    "m": 2.8,
