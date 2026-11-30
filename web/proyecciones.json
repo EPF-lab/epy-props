@@ -2400,6 +2400,19 @@
    "res": "L"
   },
   {
+   "f": "2026-11-25",
+   "pl": "Moussa Diabaté",
+   "k": "pts",
+   "m": 9.5,
+   "vs": "Chicago Bulls",
+   "ln": 9.5,
+   "od": "-105",
+   "nota": "Jugada oficial del usuario registrada después (29-nov); no quedó guardado análisis mío de ese día (media = línea, sin probabilidad)",
+   "jug": true,
+   "act": 14,
+   "res": "W"
+  },
+  {
    "f": "2026-11-27",
    "pl": "Anfernee Simons",
    "k": "tpm",
@@ -2607,7 +2620,8 @@
    "pr": 0.66,
    "nota": "4+ ast a -141; fue al shootaround (enfermedad, day-to-day). Min -157 para 8%",
    "act": 3,
-   "res": "L"
+   "res": "L",
+   "jug": true
   },
   {
    "f": "2026-11-27",
@@ -2667,7 +2681,8 @@
    "pr": 0.59,
    "nota": "12+ en 13 de 17, pero desde el 10-nov (18-26 min) solo 4 de 8 (8, 11, 11, 12, 10, 12, 18, 22); con Ingram 18 y 22. Tweet Roto_Scott: NOP 3o en puntos y 5o en asistencias a bases, 5o ritmo mas rapido, def. rating 4o peor; en casa 8 de 8. Sumo +2 pp por ritmo y asistencias (la unica senal de tabla que aguanto fuera de muestra). 11+: 72 %. 12+ a -103: 59 %, EV +16 %, minima -117.",
    "act": 13,
-   "res": "W"
+   "res": "W",
+   "jug": true
   },
   {
    "f": "2026-11-27",
@@ -2728,7 +2743,8 @@
    "pr": 0.72,
    "nota": "Under 15.5 a -115. Confirmado: Reaves juega SIN restriccion. Con Sexton, Reaves, Luka y Kessler: media 10,0 en 23,8 min, bajo 15.5 en 7 de 8 (unico fallo 25 vs LAC en 31 min). 72 %, EV +35 %, minima -185.",
    "act": 10,
-   "res": "W"
+   "res": "W",
+   "jug": true
   },
   {
    "f": "2026-11-27",
@@ -2817,7 +2833,8 @@
    "od": "-136",
    "pr": 0.62,
    "nota": "Senal del sistema: OKC permite intentos de triple a PF x1,21 (2o) y a SF x1,22 (1o); metidos PF x1,02, SF x1,34. La senal de intentos >=1,12 fue la que aguanto fuera de muestra. Kuzma 5,2 intentos y 34 %, 2+ en 9 de 18; ultimos 5: 3, 2, 2, 2, 3 con 30-33 min y 5,8 intentos. OKC sin Chet, Jalen Williams, Wallace ni Jaylin Williams. Vs OKC: 0, 2, 0, 2. 62 % -> EV +8 %, minima -135.",
-   "res": "NJ"
+   "res": "NJ",
+   "jug": true
   },
   {
    "f": "2026-11-28",
