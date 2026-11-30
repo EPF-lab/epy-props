@@ -27,8 +27,11 @@ APUESTA = ["pts", "reb", "ast", "tpm", "pra", "ra", "pa", "pr"]       # 3pa se m
 
 MIN_CASO, MIN_RESTO = 20, 100          # partido de 20+ min; el jugador necesita 100+ min ante otros rivales
 N_MIN = 12                             # casos mínimos para que una tabla cuente
-MAS = dict(f=1.15, sup=.55, f2=1.05, u8=1.0)     # "permite más": fuerte, la mayoría supera, sigue vigente
-MENOS = dict(f=.87, sup=.40, f2=.95, u8=1.0)     # "permite menos"
+MAS = dict(f=1.15, sup=.55, f2=1.05, u8=1.0)     # "permite más" (over): x1,15 o más, la mayoría supera y sigue vigente (2.ª mitad y últimos 8)
+MENOS = dict(f=.80, sup=.40, f2=.95, u8=1.0)     # "permite menos" (under): x0,80 o menos, regla del usuario del 30-nov-2026 (antes x0,87)
+# Triples (tpm): la señal sale de los INTENTOS que concede el rival (3pa), no de los metidos. En la prueba fuera de
+# muestra y en el seguimiento del 30-nov solo aguantaron los intentos; la puntería que concede un rival no se repite.
+TRIPLES_POR_INTENTOS = True
 PESO = .6                              # parte del factor que se usa en la proyección (60 %, como en los análisis)
 TOPE = .25                             # el ajuste del rival nunca pasa de +-25 %
 ENCOGE = .75                           # el modelo es demasiado seguro lejos de la línea: la probabilidad se acerca un 25 % a 50 %
@@ -108,13 +111,19 @@ def construir():
     G = tablas(H, S)
     eq, filas = {}, {}
     for (t, ps, k), v in G.items():
+        if k == "tpm" and TRIPLES_POR_INTENTOS: continue
         s = resumen(v); s["est"] = estado(s, k)
         eq.setdefault(t, {}).setdefault(ps, {})[k] = [s[c] for c in ("n", "a", "e", "f", "sup", "f1", "f2", "u8", "est")]
         if s["est"]: filas[f"{t}|{ps}|{k}"] = sorted(v, key=lambda x: -x[0])
+        if k == "3pa" and TRIPLES_POR_INTENTOS:
+            # el mercado de triples usa la tabla de intentos: su factor también es el que entra en la proyección
+            s["est"] = estado(s, "tpm")
+            eq[t][ps]["tpm"] = [s[c] for c in ("n", "a", "e", "f", "sup", "f1", "f2", "u8", "est")]
+            if s["est"]: filas[f"{t}|{ps}|tpm"] = sorted(v, key=lambda x: -x[0])
     ult = max(r[1] for rows in H["p"].values() for r in rows)
     return {"v": 1, "asof": f"{str(ult)[:4]}-{str(ult)[4:6]}-{str(ult)[6:]}", "desde": DESDE,
             "cols": ["n", "real", "esperado", "factor", "superaron", "f_1a_mitad", "f_2a_mitad", "f_ultimos8", "estado"],
-            "reglas": {"mas": MAS, "menos": MENOS, "n_min": N_MIN, "peso": PESO, "tope": TOPE, "min_caso": MIN_CASO, "encoge": ENCOGE, "pmin": PMIN_PICK},
+            "reglas": {"mas": MAS, "menos": MENOS, "triples_por_intentos": TRIPLES_POR_INTENTOS, "n_min": N_MIN, "peso": PESO, "tope": TOPE, "min_caso": MIN_CASO, "encoge": ENCOGE, "pmin": PMIN_PICK},
             "eq": eq, "filas": filas, "jug": jugadores(H, S)}
 
 
