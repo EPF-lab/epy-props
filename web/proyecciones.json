@@ -3134,7 +3134,8 @@
    "ln": 21.5,
    "od": "-124",
    "pr": 0.62,
-   "nota": "Leído '+22' como 22+ (más de 21.5). 2026-27: 24.8 pts (mediana 24.5), 33.8 min; 22+ en 11/18, 7 de últimos 10, 5 de últimos 5. vs BOS el 15-nov: 17 en 27 min. BOS vs SF pts x0.99 (21.º; últimos 8 x1.18, 5/8) y puntos sin señal validada. Caleb Martin dudoso, Lively y Lawal fuera, Gafford en duda; Mitchell Robinson (BOS) fuera el domingo por enfermedad, hoy sin confirmar. Modelo ~65 % (encogido ~61 %), real 61-70 % -> ~62 %. EV a -124 ~+12 %; mínimo -135. Ojo: si la línea principal es 24.5, 22+ a -124 parece generosa: confirmar."
+   "nota": "Leído '+22' como 22+ (más de 21.5). 2026-27: 24.8 pts (mediana 24.5), 33.8 min; 22+ en 11/18, 7 de últimos 10, 5 de últimos 5. vs BOS el 15-nov: 17 en 27 min. BOS vs SF pts x0.99 (21.º; últimos 8 x1.18, 5/8) y puntos sin señal validada. Caleb Martin dudoso, Lively y Lawal fuera, Gafford en duda; Mitchell Robinson (BOS) fuera el domingo por enfermedad, hoy sin confirmar. Modelo ~65 % (encogido ~61 %), real 61-70 % -> ~62 %. EV a -124 ~+12 %; mínimo -135. Ojo: si la línea principal es 24.5, 22+ a -124 parece generosa: confirmar.",
+   "jug": true
   },
   {
    "f": "2026-11-30",
@@ -3186,7 +3187,8 @@
    "ln": 2.5,
    "od": "-106",
    "pr": 0.59,
-   "nota": "2026-27: 7.2 3PA, 39.3 %, 2.8 por partido; 3+ en 12/17 (6 de últimos 8), muy regular (solo un 0). 2024-25 3+ 29/60. LAL vs PG 3PA x1.06 (6.º) = SIN señal (umbral 1.12); metidos x1.22 es puntería. Modelo ~50 %, mezcla con su 71 % reciente ~59 %. Encontrada a -106 (antes -145): EV ~+15 %; mínimo -120. HOU local, Adams fuera"
+   "nota": "2026-27: 7.2 3PA, 39.3 %, 2.8 por partido; 3+ en 12/17 (6 de últimos 8), muy regular (solo un 0). 2024-25 3+ 29/60. LAL vs PG 3PA x1.06 (6.º) = SIN señal (umbral 1.12); metidos x1.22 es puntería. Modelo ~50 %, mezcla con su 71 % reciente ~59 %. Encontrada a -106 (antes -145): EV ~+15 %; mínimo -120. HOU local, Adams fuera",
+   "jug": true
   },
   {
    "f": "2026-11-30",
@@ -3199,7 +3201,8 @@
    "ln": 1.5,
    "od": "-104",
    "pr": 0.57,
-   "nota": "Últimos 8 (dato del usuario): 33.9 min (30+ en 7/8), 5.1 3PA, 39 %, 2+ en 6/8; rol fijo sin importar bajas. OKC vs PF 3PA x1.20 (2.º, 12/19) = señal validada, cuento x1.10; metidos solo x1.02. 3P% encogido a ~36.5 % (temporada 34.4). Media ~2.1. 2025-26 2+ 30/79. Bajó de +100 a -104: EV ~+12 %; mínimo -112"
+   "nota": "Últimos 8 (dato del usuario): 33.9 min (30+ en 7/8), 5.1 3PA, 39 %, 2+ en 6/8; rol fijo sin importar bajas. OKC vs PF 3PA x1.20 (2.º, 12/19) = señal validada, cuento x1.10; metidos solo x1.02. 3P% encogido a ~36.5 % (temporada 34.4). Media ~2.1. 2025-26 2+ 30/79. Bajó de +100 a -104: EV ~+12 %; mínimo -112",
+   "jug": true
   },
   {
    "f": "2026-11-30",
@@ -3225,7 +3228,8 @@
    "ln": 1.5,
    "od": "+140",
    "pr": 0.48,
-   "nota": "Sin Mara ni Jaylin Williams (fuera desde el 22-nov y hoy): 4 partidos, 24.8 min, 13.2 pts, 5.25 3PA, 52 % de 3, 2+ triples 4/4, 8+ pts 4/4. Con ellos: 20.9 min, 7.2 pts, 3.1 3PA. Holmgren, J. Williams, Wallace fuera desde el 26-oct (no cambian nada reciente). Muestra de 4 partidos. Uso 4.6 3PA y 37 % (temporada 43.7 %, encogido) -> 1.7. BRK vs PF 3PA x0.94 (18.º) = sin señal. Temporada 2+ 9/20. EV a +140 ~+15 %; mínimo +125."
+   "nota": "Sin Mara ni Jaylin Williams (fuera desde el 22-nov y hoy): 4 partidos, 24.8 min, 13.2 pts, 5.25 3PA, 52 % de 3, 2+ triples 4/4, 8+ pts 4/4. Con ellos: 20.9 min, 7.2 pts, 3.1 3PA. Holmgren, J. Williams, Wallace fuera desde el 26-oct (no cambian nada reciente). Muestra de 4 partidos. Uso 4.6 3PA y 37 % (temporada 43.7 %, encogido) -> 1.7. BRK vs PF 3PA x0.94 (18.º) = sin señal. Temporada 2+ 9/20. EV a +140 ~+15 %; mínimo +125.",
+   "jug": true
   },
   {
    "f": "2026-11-30",
