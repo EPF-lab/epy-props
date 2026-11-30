@@ -3289,14 +3289,14 @@
    "f": "2026-11-30",
    "pl": "Luke Kornet",
    "k": "reb",
-   "m": 8.5,
-   "lo": 5.0,
+   "m": 8.8,
+   "lo": 6.0,
    "hi": 12.0,
    "vs": "Milwaukee Bucks",
    "ln": 8.5,
    "od": "+135",
-   "pr": 0.47,
-   "nota": "Punto medio entre el usuario y yo. Usuario: único partido de esta temporada sin Wemby (23-nov) 11 reb con 20 oportunidades en 29 min, y SAC era rival neutro (reb x0.97, 16.º) mientras MIL es 1.º (x1.25, 19/23). Yo: en 5 partidos sin Wemby con 25+ min (4 de 2025-26) 6.6 reb y 13.2 oportunidades. Media 8.5. 9+ ~47 %: EV a +135 ~+11 %, mínimo +130 (cuota alta: EV inflable). 8+ a -114 ~56 %: EV ~+6 %, mínimo -116. Con media 9 (solo esta temporada): 9+ +22 %, 8+ +14 %. Riesgo: minutos y faltas; muestra de 1."
+   "pr": 0.49,
+   "nota": "Proyección por minutos: 28 min x 0.28 reb/min x 1.12 (MIL a medias) = 8.8. Minutos: 29 el 23-nov (único sin Wemby esta temporada), 27.2 en sus 5 sin Wemby con 25+ min, 27.9 de titular 2025-26. Ritmo 0.28 = su promedio (0.265 esta temporada, 0.29 la pasada); de titular sin Wemby fue 0.25 y el 23-nov 0.38. MIL vs C reb x1.25 (1.º), SAC era x0.97 (16.º). 9+ ~49 %: EV a +135 ~+15 %, mínimo +120. 8+ ~59 %: EV a -114 ~+10 %, mínimo -122. Con 24 min ninguna pasa; con ritmo 0.25 necesita ~32 min."
   },
   {
    "f": "2026-11-30",
