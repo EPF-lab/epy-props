@@ -3282,8 +3282,8 @@
    "vs": "Milwaukee Bucks",
    "ln": 10.5,
    "od": "-114",
-   "pr": 0.51,
-   "nota": "Revisado con NBA.com: 5 partidos sin Wemby con 25+ min (3-ene, 12-mar, 2-abr, 8-abr de 2025-26 y 23-nov): reb 8, 3, 6, 5, 11 (6.6; 8+ 2/5); oportunidades de rebote 15, 3, 16, 12, 20 (13.2, 50 % convertidas); ast 3, 0, 5, 6, 3 con potenciales 3, 0, 3, 7, 6 (3.8). MIL vs C reb x1.25 (1.º), R+A x1.25 (1.º), ast x1.23 sin señal. Wemby y Harper fuera. R+A sin Wemby: 11, 3, 11, 11, 14 (11+ en 4/5). Reb 8.0 + ast 3.0 = 11.0. 11+ ~51 %: EV a -114 ~-4 %; mínimo +112."
+   "pr": 0.55,
+   "nota": "Revisado con NBA.com: 5 partidos sin Wemby con 25+ min (3-ene, 12-mar, 2-abr, 8-abr de 2025-26 y 23-nov): reb 8, 3, 6, 5, 11 (6.6; 8+ 2/5); oportunidades de rebote 15, 3, 16, 12, 20 (13.2, 50 % convertidas); ast 3, 0, 5, 6, 3 con potenciales 3, 0, 3, 7, 6 (3.8). MIL vs C reb x1.25 (1.º), R+A x1.25 (1.º), ast x1.23 sin señal. Wemby y Harper fuera. R+A sin Wemby: 11, 3, 11, 11, 14 (11+ en 4/5). Reb 8.0 + ast 3.0 = 11.0; modelo ~51 %, con los 4/5 ~55 %. EV a -114 ~+3 %; mínimo -104."
   },
   {
    "f": "2026-11-30",
@@ -3296,7 +3296,7 @@
    "ln": 7.5,
    "od": "-114",
    "pr": 0.52,
-   "nota": "Revisado con NBA.com: 5 partidos sin Wemby con 25+ min (3-ene, 12-mar, 2-abr, 8-abr de 2025-26 y 23-nov): reb 8, 3, 6, 5, 11 (6.6; 8+ 2/5); oportunidades de rebote 15, 3, 16, 12, 20 (13.2, 50 % convertidas); ast 3, 0, 5, 6, 3 con potenciales 3, 0, 3, 7, 6 (3.8). MIL vs C reb x1.25 (1.º), R+A x1.25 (1.º), ast x1.23 sin señal. Wemby y Harper fuera. Media bajada de 8.5 a 8.0 (6.6 sin Wemby x MIL a medias, mezclado con su ritmo). 8+ ~52 %: EV a -114 ~-2 %, mínimo -108... (necesita +100 o mejor: 1.08/0.52 = 2.08). 9+ a +135: ~40 %, EV ~-6 %, mínimo +170."
+   "nota": "Revisado con NBA.com: 5 partidos sin Wemby con 25+ min (3-ene, 12-mar, 2-abr, 8-abr de 2025-26 y 23-nov): reb 8, 3, 6, 5, 11 (6.6; 8+ 2/5); oportunidades de rebote 15, 3, 16, 12, 20 (13.2, 50 % convertidas); ast 3, 0, 5, 6, 3 con potenciales 3, 0, 3, 7, 6 (3.8). MIL vs C reb x1.25 (1.º), R+A x1.25 (1.º), ast x1.23 sin señal. Wemby y Harper fuera. Media bajada de 8.5 a 8.0 (6.6 sin Wemby x MIL a medias, mezclado con su ritmo). 8+ ~52 %: EV a -114 ~-2 %; mínimo +108. 9+ a +135: ~43 %, EV ~+1 %; mínimo +151."
   },
   {
    "f": "2026-11-30",
