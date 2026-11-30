@@ -3261,6 +3261,32 @@
   },
   {
    "f": "2026-11-30",
+   "pl": "Luke Kornet",
+   "k": "pra",
+   "m": 19.4,
+   "lo": 13.0,
+   "hi": 26.0,
+   "vs": "Milwaukee Bucks",
+   "ln": 18.5,
+   "od": "-115",
+   "pr": 0.54,
+   "nota": "Wembanyama y Harper fuera (confirmado); Keldon Johnson en duda. Único partido sin Wemby (23-nov @SAC, también sin Harper): titular, 29 min, 18 pts, 11 reb, 3 ast; suplente Tarris Reed 15 min. Con Wemby: 14 min, 4.0 reb, 9.1 PRA. 2025-26 con 25+ min (18 partidos): 7.1 reb, 18.7 PRA, 8+ reb 7/18, 19+ PRA 8/18. MIL vs C reb x1.25 (1.º, 19/23; tras el 22-nov x1.16, 3/4), PRA x1.18 (1.º); MIL sin Myles Turner. Supuesto ~27 min. 0.66 PRA/min x 27 x 1.09 = 19.4. PRA sin señal fuera de muestra. La casa 53.5 %. EV a -115 ~+1 %; mínimo +100."
+  },
+  {
+   "f": "2026-11-30",
+   "pl": "Luke Kornet",
+   "k": "reb",
+   "m": 8.5,
+   "lo": 5.0,
+   "hi": 12.0,
+   "vs": "Milwaukee Bucks",
+   "ln": 7.5,
+   "od": "-114",
+   "pr": 0.58,
+   "nota": "Wembanyama y Harper fuera (confirmado); Keldon Johnson en duda. Único partido sin Wemby (23-nov @SAC, también sin Harper): titular, 29 min, 18 pts, 11 reb, 3 ast; suplente Tarris Reed 15 min. Con Wemby: 14 min, 4.0 reb, 9.1 PRA. 2025-26 con 25+ min (18 partidos): 7.1 reb, 18.7 PRA, 8+ reb 7/18, 19+ PRA 8/18. MIL vs C reb x1.25 (1.º, 19/23; tras el 22-nov x1.16, 3/4), PRA x1.18 (1.º); MIL sin Myles Turner. Supuesto ~27 min. 0.28 reb/min x 27 x 1.12 (MIL a medias) = 8.5. Rebotes sin señal general fuera de muestra, pero MIL-pívots es la que más se ha sostenido. La casa 53.3 %. EV a -114 ~+9 %; mínimo -116. Riesgo: minutos (muestra de 1 partido), faltas."
+  },
+  {
+   "f": "2026-11-30",
    "pl": "Michael Porter Jr.",
    "k": "tpm",
    "m": 3.0,
