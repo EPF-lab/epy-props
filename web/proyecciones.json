@@ -3143,6 +3143,32 @@
   },
   {
    "f": "2026-11-30",
+   "pl": "Kenrich Williams",
+   "k": "pts",
+   "m": 10.0,
+   "lo": 6.0,
+   "hi": 14.0,
+   "vs": "Brooklyn Nets",
+   "ln": 8.5,
+   "od": "-110",
+   "pr": 0.58,
+   "nota": "Sin Mara ni Jaylin Williams (fuera desde el 22-nov y hoy): 4 partidos, 24.8 min, 13.2 pts, 5.25 3PA, 52 % de 3, 2+ triples 4/4, 8+ pts 4/4. Con ellos: 20.9 min, 7.2 pts, 3.1 3PA. Holmgren, J. Williams, Wallace fuera desde el 26-oct (no cambian nada reciente). Muestra de 4 partidos. Uso ~25 min y 0.40 pts/min -> 10.0. BRK vs PF pts x1.20 (1.º) pero puntos sin señal validada. Temporada 9+ 10/20, 8+ 12/20. 9+ ~58 %: EV a -110 ~+11 %, mínimo -116. 8+ (7.5) ~65 %: EV a -140 ~+11 %, mínimo -151."
+  },
+  {
+   "f": "2026-11-30",
+   "pl": "Kenrich Williams",
+   "k": "tpm",
+   "m": 1.7,
+   "lo": 0.0,
+   "hi": 4.0,
+   "vs": "Brooklyn Nets",
+   "ln": 1.5,
+   "od": "+140",
+   "pr": 0.48,
+   "nota": "Sin Mara ni Jaylin Williams (fuera desde el 22-nov y hoy): 4 partidos, 24.8 min, 13.2 pts, 5.25 3PA, 52 % de 3, 2+ triples 4/4, 8+ pts 4/4. Con ellos: 20.9 min, 7.2 pts, 3.1 3PA. Holmgren, J. Williams, Wallace fuera desde el 26-oct (no cambian nada reciente). Muestra de 4 partidos. Uso 4.6 3PA y 37 % (temporada 43.7 %, encogido) -> 1.7. BRK vs PF 3PA x0.94 (18.º) = sin señal. Temporada 2+ 9/20. EV a +140 ~+15 %; mínimo +125."
+  },
+  {
+   "f": "2026-11-30",
    "pl": "Kyshawn George",
    "k": "tpm",
    "m": 2.25,
