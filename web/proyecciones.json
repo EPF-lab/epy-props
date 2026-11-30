@@ -3112,6 +3112,19 @@
   },
   {
    "f": "2026-11-30",
+   "pl": "Cooper Flagg",
+   "k": "pts",
+   "m": 24.5,
+   "lo": 17.0,
+   "hi": 32.0,
+   "vs": "Boston Celtics",
+   "ln": 21.5,
+   "od": "-124",
+   "pr": 0.62,
+   "nota": "Leído '+22' como 22+ (más de 21.5). 2026-27: 24.8 pts (mediana 24.5), 33.8 min; 22+ en 11/18, 7 de últimos 10, 5 de últimos 5. vs BOS el 15-nov: 17 en 27 min. BOS vs SF pts x0.99 (21.º; últimos 8 x1.18, 5/8) y puntos sin señal validada. Caleb Martin dudoso, Lively y Lawal fuera, Gafford en duda; Mitchell Robinson (BOS) fuera el domingo por enfermedad, hoy sin confirmar. Modelo ~65 % (encogido ~61 %), real 61-70 % -> ~62 %. EV a -124 ~+12 %; mínimo -135. Ojo: si la línea principal es 24.5, 22+ a -124 parece generosa: confirmar."
+  },
+  {
+   "f": "2026-11-30",
    "pl": "Darius Acuff Jr.",
    "k": "ast",
    "m": 8.1,
