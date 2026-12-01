@@ -3421,14 +3421,14 @@
    "f": "2026-12-01",
    "pl": "Brice Sensabaugh",
    "k": "tpm",
-   "m": 2.6,
+   "m": 2.8,
    "lo": 0.0,
    "hi": 6.0,
    "vs": "Golden State Warriors",
    "ln": 1.5,
    "od": "-130",
-   "pr": 0.62,
-   "nota": "El usuario dijo vs Clippers, pero hoy Utah juega @GSW (GS -4.5). Mykhailiuk fuera (25-34 min desde el 15-nov); el 29-nov sin él Sensabaugh jugó 26. Markkanen y JJJ fuera hace tiempo. Supuesto ~24 min (25 % de quedarse en ~18). 2026-27: 1.8 3PM en 4.3 3PA (41.8 %), 2+ 10/21; con 20+ min 5/7; 2025-26 2+ 46/75. GSW vs SF: 3PM x1.23 (3.º; últimos 8 x0.85), 3PA x1.17 (2.º; últimos 8 x1.09). Método viejo (metidos): 0.097 x 24 x 1.14 = 2.6, ~65 % mezclado; con intentos y acierto encogido ~60 %. Uso 62 %: EV ~+10 %; mínimo -135."
+   "pr": 0.66,
+   "nota": "Ajustado con la tabla del usuario: sin Markkanen, JJJ y Mykhailiuk (10 partidos: 9 de mar-abr 2025-26 + 29-nov) 27.3 min, 2.9 3PM, 2+ en 9/10. Supuesto sube a ~26 min. Hoy @GSW (no vs LAC). GSW vs SF: 3PM x1.23 (3.º; últimos 8 x0.85), 3PA x1.17 (2.º). Método viejo: 0.097 x 26 x 1.14 = 2.8, ~69 %. Cautela: 9 de esos 10 son de final de temporada de Utah (sin presión de resultado) y su 41.8 % es alto. Uso 66 %: EV ~+17 %; mínimo -157."
   }
  ]
 }
