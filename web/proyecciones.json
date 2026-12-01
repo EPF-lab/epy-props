@@ -3429,6 +3429,19 @@
    "od": "-130",
    "pr": 0.66,
    "nota": "Ajustado con la tabla del usuario: sin Markkanen, JJJ y Mykhailiuk (10 partidos: 9 de mar-abr 2025-26 + 29-nov) 27.3 min, 2.9 3PM, 2+ en 9/10. Supuesto sube a ~26 min. Hoy @GSW (no vs LAC). GSW vs SF: 3PM x1.23 (3.º; últimos 8 x0.85), 3PA x1.17 (2.º). Método viejo: 0.097 x 26 x 1.14 = 2.8, ~69 %. Cautela: 9 de esos 10 son de final de temporada de Utah (sin presión de resultado) y su 41.8 % es alto. Uso 66 %: EV ~+17 %; mínimo -157."
+  },
+  {
+   "f": "2026-12-01",
+   "pl": "Tyrese Haliburton",
+   "k": "ast",
+   "m": 7.6,
+   "lo": 4.0,
+   "hi": 11.0,
+   "vs": "Cleveland Cavaliers",
+   "ln": 6.5,
+   "od": "-143",
+   "pr": 0.58,
+   "nota": "Regresa tras ~1 mes por desgarro en el isquiotibial (probable); Carlisle no dio rango, se esperan minutos limitados. Tweet del usuario: 9.5 ast en 33 min (4 partidos), con 25 min 7.2 antes del rival. CLE vs PG ast x1.26 (2.º, 15/24, últimos 8 x1.20, señal 'más'). 0.28 ast/min x min x 1.15. Escenarios: 20 min 47 %, 22 min 54 %, 25 min 63 %, 28 min 70 %; mezcla (20/30/35/15 %) ~58 % = la casa (58.8 %). EV ~-1 %; mínimo -116. Pasa si confirman ~26+ min. McConnell en duda."
   }
  ]
 }
