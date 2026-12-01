@@ -3388,7 +3388,8 @@
    "ln": 15.5,
    "od": "-117",
    "pr": 0.62,
-   "nota": "Martin, Lively y Lawal fuera (DAL); George y Robinson fuera (BOS). Risacher titular en los últimos 3; el 27-nov, con Martin lesionado a los 14 min, jugó 31. En sus 11 partidos con 25+ min: 0.42 pts/min, 0.69 PRA/min, 10+ pts 9/11, 16+ PRA 9/11, 2+ triples 3/11. Supuesto ~29 min (spread BOS -2.5), con ~25 % de que se quede en 24 o menos. BOS vs SF: pts x1.00 (18.º), PRA x1.04 (12.º), reb x1.13 (3.º), 3PM x1.17 (8.º, últimos 8 x1.24), 3PA x1.04 (13.º). 0.67 x 29 x 1.02 = 19.8; mezclando escenarios de minutos ~62 %. EV ~+15 %; mínimo -135."
+   "nota": "Martin, Lively y Lawal fuera (DAL); George y Robinson fuera (BOS). Risacher titular en los últimos 3; el 27-nov, con Martin lesionado a los 14 min, jugó 31. En sus 11 partidos con 25+ min: 0.42 pts/min, 0.69 PRA/min, 10+ pts 9/11, 16+ PRA 9/11, 2+ triples 3/11. Supuesto ~29 min (spread BOS -2.5), con ~25 % de que se quede en 24 o menos. BOS vs SF: pts x1.00 (18.º), PRA x1.04 (12.º), reb x1.13 (3.º), 3PM x1.17 (8.º, últimos 8 x1.24), 3PA x1.04 (13.º). 0.67 x 29 x 1.02 = 19.8; mezclando escenarios de minutos ~62 %. EV ~+15 %; mínimo -135.",
+   "jug": true
   },
   {
    "f": "2026-11-30",
