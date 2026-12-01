@@ -3416,6 +3416,19 @@
    "od": "+174",
    "pr": 0.34,
    "nota": "Martin, Lively y Lawal fuera (DAL); George y Robinson fuera (BOS). Risacher titular en los últimos 3; el 27-nov, con Martin lesionado a los 14 min, jugó 31. En sus 11 partidos con 25+ min: 0.42 pts/min, 0.69 PRA/min, 10+ pts 9/11, 16+ PRA 9/11, 2+ triples 3/11. Supuesto ~29 min (spread BOS -2.5), con ~25 % de que se quede en 24 o menos. BOS vs SF: pts x1.00 (18.º), PRA x1.04 (12.º), reb x1.13 (3.º), 3PM x1.17 (8.º, últimos 8 x1.24), 3PA x1.04 (13.º). Método viejo (metidos): 0.045 x 29 x 1.10 = 1.4; el modelo da ~43 % pero solo tira 3.4 triples y llegó a 2+ en 3/19 (0/5 recientes). Uso ~34 %: EV ~-7 %; mínimo +218."
+  },
+  {
+   "f": "2026-12-01",
+   "pl": "Brice Sensabaugh",
+   "k": "tpm",
+   "m": 2.6,
+   "lo": 0.0,
+   "hi": 6.0,
+   "vs": "Golden State Warriors",
+   "ln": 1.5,
+   "od": "-130",
+   "pr": 0.62,
+   "nota": "El usuario dijo vs Clippers, pero hoy Utah juega @GSW (GS -4.5). Mykhailiuk fuera (25-34 min desde el 15-nov); el 29-nov sin él Sensabaugh jugó 26. Markkanen y JJJ fuera hace tiempo. Supuesto ~24 min (25 % de quedarse en ~18). 2026-27: 1.8 3PM en 4.3 3PA (41.8 %), 2+ 10/21; con 20+ min 5/7; 2025-26 2+ 46/75. GSW vs SF: 3PM x1.23 (3.º; últimos 8 x0.85), 3PA x1.17 (2.º; últimos 8 x1.09). Método viejo (metidos): 0.097 x 24 x 1.14 = 2.6, ~65 % mezclado; con intentos y acierto encogido ~60 %. Uso 62 %: EV ~+10 %; mínimo -135."
   }
  ]
 }
