@@ -3419,6 +3419,19 @@
   },
   {
    "f": "2026-12-01",
+   "pl": "Aaron Wiggins",
+   "k": "tpm",
+   "m": 2.6,
+   "lo": 0.0,
+   "hi": 6.0,
+   "vs": "Miami Heat",
+   "ln": 2.5,
+   "od": "+161",
+   "pr": 0.45,
+   "nota": "McCollum fuera (pantorrilla, 4+ semanas; sin él desde el 18-nov). MIA vs SG: 3PM x1.00 (18.º), 3PA x0.99 (18.º); últimos 8 x0.78 / x0.79 (va a menos). Sin CJ (5): 24.4 min (no más), 6.4 3PA, 3.0 3PM, 3+ en 4/5; con CJ 25.9 min, 6.9 3PA. Temporada 6.8 3PA, 41 %, 3+ 12/19. Método viejo: 0.11 x 24.5 = 2.7, ~48 % mezclando minutos (21/24.5/28); con intentos ~45 %. Bajo un poco por MIA reciente: 45 %. La casa 38.3 %. EV ~+17 % (cuota alta: EV inflable); mínimo +140."
+  },
+  {
+   "f": "2026-12-01",
    "pl": "Brice Sensabaugh",
    "k": "tpm",
    "m": 2.8,
@@ -3442,6 +3455,19 @@
    "od": "-118",
    "pr": 0.53,
    "nota": "Punto del usuario confirmado: Nurkic volvió el 27-nov y repartió 11 y 13 ast en ~20 min; George bajó a 4 y 5 (0.12 ast/min vs 0.20 antes, 6.9 ast en 18 partidos sin Nurkic). Muestra de 2. Estimación: ~17 min juntos a 0.10 + ~19 min sin Nurkic a 0.20 = 5.5, x1.09 (GSW a medias: PG ast x1.17, 3.º, últimos 8 x1.26) = 6.0. La casa 54.1 %. 6+ ~53 %: EV ~-2 %; mínimo +104. Si Nurkic no juega o juega poco, sube a ~7.3 (EV ~+20 %)."
+  },
+  {
+   "f": "2026-12-01",
+   "pl": "Luguentz Dort",
+   "k": "tpm",
+   "m": 1.9,
+   "lo": 0.0,
+   "hi": 5.0,
+   "vs": "Miami Heat",
+   "ln": 1.5,
+   "od": "-130",
+   "pr": 0.53,
+   "nota": "McCollum fuera (pantorrilla, 4+ semanas; sin él desde el 18-nov). MIA vs SG: 3PM x1.00 (18.º), 3PA x0.99 (18.º); últimos 8 x0.78 / x0.79 (va a menos). Sin CJ (5): 28.4 min (+4), 5.0 3PA, 2.0 3PM, 2+ en 4/5. Temporada 4.8 3PA, 35 %, 2+ 9/19; 2025-26 36/69. 0.067 x 28 = 1.9, ~53 %. La casa 56.5 %. EV ~-6 %; mínimo +104."
   },
   {
    "f": "2026-12-01",
