@@ -3472,6 +3472,19 @@
   {
    "f": "2026-12-01",
    "pl": "Luguentz Dort",
+   "k": "pts",
+   "m": 12.3,
+   "lo": 7.0,
+   "hi": 17.0,
+   "vs": "Miami Heat",
+   "ln": 9.5,
+   "od": "-122",
+   "pr": 0.62,
+   "nota": "Sin CJ McCollum (5 partidos): 28.4 min, 12.8 pts, 8.8 FGA, 10+ en 4/5 (el fallo: 2 pts en 23 min vs CHA). Ritmo usado 0.42 pts/min (sin CJ 0.45, temporada 0.40, 2025-26 0.31) x 28.5 min x MIA 1.03 = 12.3. Mezcla de minutos 24/28.5/31 ~66 %, encogido 62 %: EV ~+13 %; mínimo -135. MIA vs SG pts x1.045 (10.º; últimos 8 x1.05), sin señal. NAW dudoso (enfermedad): si no juega, más minutos y tiros para Dort. Tweet del usuario: 27.6 min, 12.7 pts, 78 % con 25+ min."
+  },
+  {
+   "f": "2026-12-01",
+   "pl": "Luguentz Dort",
    "k": "tpm",
    "m": 1.9,
    "lo": 0.0,
