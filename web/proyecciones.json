@@ -3489,7 +3489,9 @@
    "ln": 1.5,
    "od": "-130",
    "pr": 0.66,
-   "nota": "Ajustado con la tabla del usuario: sin Markkanen, JJJ y Mykhailiuk (10 partidos: 9 de mar-abr 2025-26 + 29-nov) 27.3 min, 2.9 3PM, 2+ en 9/10. Supuesto sube a ~26 min. Hoy @GSW (no vs LAC). GSW vs SF: 3PM x1.23 (3.º; últimos 8 x0.85), 3PA x1.17 (2.º). Método viejo: 0.097 x 26 x 1.14 = 2.8, ~69 %. Cautela: 9 de esos 10 son de final de temporada de Utah (sin presión de resultado) y su 41.8 % es alto. Uso 66 %: EV ~+17 %; mínimo -157."
+   "nota": "Ajustado con la tabla del usuario: sin Markkanen, JJJ y Mykhailiuk (10 partidos: 9 de mar-abr 2025-26 + 29-nov) 27.3 min, 2.9 3PM, 2+ en 9/10. Supuesto sube a ~26 min. Hoy @GSW (no vs LAC). GSW vs SF: 3PM x1.23 (3.º; últimos 8 x0.85), 3PA x1.17 (2.º). Método viejo: 0.097 x 26 x 1.14 = 2.8, ~69 %. Cautela: 9 de esos 10 son de final de temporada de Utah (sin presión de resultado) y su 41.8 % es alto. Uso 66 %: EV ~+17 %; mínimo -157.",
+   "act": 4,
+   "res": "W"
   },
   {
    "f": "2026-12-01",
@@ -3517,7 +3519,9 @@
    "ln": 5.5,
    "od": "-118",
    "pr": 0.53,
-   "nota": "Punto del usuario confirmado: Nurkic volvió el 27-nov y repartió 11 y 13 ast en ~20 min; George bajó a 4 y 5 (0.12 ast/min vs 0.20 antes, 6.9 ast en 18 partidos sin Nurkic). Muestra de 2. Estimación: ~17 min juntos a 0.10 + ~19 min sin Nurkic a 0.20 = 5.5, x1.09 (GSW a medias: PG ast x1.17, 3.º, últimos 8 x1.26) = 6.0. La casa 54.1 %. 6+ ~53 %: EV ~-2 %; mínimo +104. Si Nurkic no juega o juega poco, sube a ~7.3 (EV ~+20 %)."
+   "nota": "Punto del usuario confirmado: Nurkic volvió el 27-nov y repartió 11 y 13 ast en ~20 min; George bajó a 4 y 5 (0.12 ast/min vs 0.20 antes, 6.9 ast en 18 partidos sin Nurkic). Muestra de 2. Estimación: ~17 min juntos a 0.10 + ~19 min sin Nurkic a 0.20 = 5.5, x1.09 (GSW a medias: PG ast x1.17, 3.º, últimos 8 x1.26) = 6.0. La casa 54.1 %. 6+ ~53 %: EV ~-2 %; mínimo +104. Si Nurkic no juega o juega poco, sube a ~7.3 (EV ~+20 %).",
+   "act": 5,
+   "res": "L"
   },
   {
    "f": "2026-12-01",
@@ -3578,6 +3582,19 @@
    "nota": "Regresa tras ~1 mes por desgarro en el isquiotibial (probable); Carlisle no dio rango, se esperan minutos limitados. Tweet del usuario: 9.5 ast en 33 min (4 partidos), con 25 min 7.2 antes del rival. CLE vs PG ast x1.26 (2.º, 15/24, últimos 8 x1.20, señal 'más'). 0.28 ast/min x min x 1.15. Escenarios: 20 min 47 %, 22 min 54 %, 25 min 63 %, 28 min 70 %; mezcla (20/30/35/15 %) ~58 % = la casa (58.8 %). EV ~-1 %; mínimo -116. Pasa si confirman ~26+ min. McConnell en duda.",
    "act": 6,
    "res": "L"
+  },
+  {
+   "f": "2026-12-02",
+   "pl": "Julius Randle",
+   "k": "tpm",
+   "m": 2.05,
+   "lo": 0.0,
+   "hi": 5.0,
+   "vs": "Oklahoma City Thunder",
+   "ln": 1.5,
+   "od": "-127",
+   "pr": 0.555,
+   "nota": "Repetición del 30-nov (oficial a -104, ganó con 4 de 9). Temporada: 33.5 min, 5.0 3PA, 1.75 3PM, 35.4 %, 2+ en 12/20; 2025-26 2+ 30/79. OKC vs PF: intentos x1.25 (1.º, señal validada; mitades 1.28/1.23, últimos 8 x1.18), metidos x1.16 (5.º). OKC sin Chet, Jalen Williams, Wallace ni Jaylin Williams. Método viejo 0.055 x 34 min x 1.094 = 2.05 ~56 %; por intentos ~55 %. Riesgo de paliza: OKC -11.5. A -127 EV ~-1 %; mínimo -106."
   }
  ]
 }
