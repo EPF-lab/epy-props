@@ -3585,6 +3585,19 @@
   },
   {
    "f": "2026-12-02",
+   "pl": "Devin Booker",
+   "k": "ast",
+   "m": 6.6,
+   "lo": 4.0,
+   "hi": 9.0,
+   "vs": "Sacramento Kings",
+   "ln": 5.5,
+   "od": "-106",
+   "pr": 0.585,
+   "nota": "Señal validada de asistencias: SAC vs SG x1.45 (1.º; mitades 1.47/1.44, últimos 8 x1.51; 13 de 19 superaron lo esperado). Booker temporada 34.8 min, 5.25 ast, 0.151/min, 6+ en 9/20; 2025-26 6.0 por partido. Vs SAC el 18-nov: 6. Ritmo x 35 min x 1.25 (tope) = 6.6; mezcla 31/35/38 min ~58.5 %. EV ~+14 %; mínimo -118. Riesgo: PHX -10.5 (paliza = menos minutos). SAC sin LaVine."
+  },
+  {
+   "f": "2026-12-02",
    "pl": "Julius Randle",
    "k": "tpm",
    "m": 2.05,
@@ -3595,6 +3608,19 @@
    "od": "-127",
    "pr": 0.555,
    "nota": "Repetición del 30-nov (oficial a -104, ganó con 4 de 9). Temporada: 33.5 min, 5.0 3PA, 1.75 3PM, 35.4 %, 2+ en 12/20; 2025-26 2+ 30/79. OKC vs PF: intentos x1.25 (1.º, señal validada; mitades 1.28/1.23, últimos 8 x1.18), metidos x1.16 (5.º). OKC sin Chet, Jalen Williams, Wallace ni Jaylin Williams. Método viejo 0.055 x 34 min x 1.094 = 2.05 ~56 %; por intentos ~55 %. Riesgo de paliza: OKC -11.5. A -127 EV ~-1 %; mínimo -106."
+  },
+  {
+   "f": "2026-12-02",
+   "pl": "Michael Porter Jr.",
+   "k": "tpm",
+   "m": 4.05,
+   "lo": 1.0,
+   "hi": 7.0,
+   "vs": "Oklahoma City Thunder",
+   "ln": 2.5,
+   "od": "-170",
+   "pr": 0.66,
+   "nota": "Señal validada de intentos: OKC vs SF 3PA x1.25 (1.º; mitades 1.20/1.29, últimos 8 x1.36); metidos x1.43 (1.º). OKC sin Chet, Jalen Williams, Wallace ni Jaylin Williams. MPJ temporada 33.2 min, 8.2 3PA, 3.16 3PM, 38.5 %, 3+ en 13/19; vs OKC el 30-nov 6 de 14 en 38 min. Método viejo 0.0952 x 34 x 1.25 = 4.05 ~68 %; por intentos ~64 %. Uso 66 %: a -170 EV ~+5 %; mínimo -157. Riesgo: OKC -11.5."
   }
  ]
 }
