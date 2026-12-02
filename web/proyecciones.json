@@ -4573,6 +4573,25 @@
   },
   {
    "f": "2026-12-02",
+   "pl": "Jayson Tatum",
+   "k": "tpm",
+   "m": 2.8,
+   "lo": 2.2,
+   "hi": 3.1,
+   "vs": "Charlotte Hornets",
+   "ln": 2.5,
+   "od": "-135",
+   "pr": 0.5,
+   "nota": "Metodo viejo (metidos) x1.07 sin senal; intentos CHO x0.84 (28 de 30) en contra; riesgo de paliza BOS -11.5",
+   "tab": [
+    "CHO|SF|tpm",
+    "CHO|SF|3pa",
+    "CHO|PF|tpm",
+    "CHO|PF|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-02",
    "pl": "Julius Randle",
    "k": "tpm",
    "m": 2.05,
@@ -4606,6 +4625,22 @@
   },
   {
    "f": "2026-12-02",
+   "pl": "Max Christie",
+   "k": "pts",
+   "m": 9.5,
+   "lo": 8.4,
+   "hi": 11.1,
+   "vs": "Orlando Magic",
+   "ln": 9.5,
+   "od": "+220",
+   "pr": 0.46,
+   "nota": "Martin dudoso, Kyrie y Klay disponibles; racha reciente 0.59 pts/min ponderada; ORL vs SG pts x1.09",
+   "tab": [
+    "ORL|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-02",
    "pl": "Michael Porter Jr.",
    "k": "tpm",
    "m": 4.05,
@@ -4621,6 +4656,21 @@
     "OKC|SF|3pa",
     "OKC|PF|tpm",
     "OKC|PF|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-02",
+   "pl": "VJ Edgecombe",
+   "k": "ast",
+   "m": 6.2,
+   "lo": 5.5,
+   "hi": 6.8,
+   "vs": "Denver Nuggets",
+   "ln": 5.5,
+   "pr": 0.54,
+   "nota": "Sin Embiid ni Brown, LeBron dudoso; DEN vs SG ast x1.24 (3 de 30), senal validada; falta cuota",
+   "tab": [
+    "DEN|SG|ast"
    ]
   }
  ]
