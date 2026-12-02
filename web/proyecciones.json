@@ -3601,6 +3601,19 @@
   },
   {
    "f": "2026-12-02",
+   "pl": "Darius Acuff Jr.",
+   "k": "pts",
+   "m": 26.7,
+   "lo": 20.0,
+   "hi": 33.0,
+   "vs": "Phoenix Suns",
+   "ln": 25.5,
+   "od": "-106",
+   "pr": 0.535,
+   "nota": "Tweet del usuario. Sin LaVine (4): 37 min, 27.8 pts, 0.75/min, 26+ en 3/4; con LaVine 0.67/min. Temporada 25.1, 26+ en 9/20. Ritmo 0.71 x 36.5 x PHO 1.03 = 26.7; ~53.5 %: EV ~+4 %; mínimo +102. PHO vs PG pts x1.05 (9.º); vs PHO el 18-nov 36. Riesgo: PHX -9.5 (paliza)."
+  },
+  {
+   "f": "2026-12-02",
    "pl": "Devin Booker",
    "k": "ast",
    "m": 6.6,
@@ -3614,6 +3627,32 @@
   },
   {
    "f": "2026-12-02",
+   "pl": "Isaiah Stewart",
+   "k": "pr",
+   "m": 16.0,
+   "lo": 11.0,
+   "hi": 21.0,
+   "vs": "Detroit Pistons",
+   "ln": 12.5,
+   "od": "-118",
+   "pr": 0.65,
+   "nota": "Tweet del usuario. Temporada 18.6 min, 14.4 PR, 0.78/min, 13+ en 10/16; sin Edey 0.84/min (5/6). MEM sin Boozer, Grant, GG; Edey dudoso. 0.78 x 20 min x DET 1.025 = 16.0; mezcla 16/20/24 min ~65 %: EV ~+20 %; mínimo -150. DET vs C PR x1.04 (9.º), rebotes x1.22 (2.º); DET sin Duren. Riesgo: si juega Edey, menos minutos; DET -6.5."
+  },
+  {
+   "f": "2026-12-02",
+   "pl": "Jalen Suggs",
+   "k": "ra",
+   "m": 10.5,
+   "lo": 6.0,
+   "hi": 15.0,
+   "vs": "Dallas Mavericks",
+   "ln": 8.5,
+   "od": "-130",
+   "pr": 0.61,
+   "nota": "Tweet del usuario. Temporada 29.4 min, 10.4 RA, 0.353/min, 9+ en 6/11; con Black 0.328/min (4/8), sin Black 0.415 (2/3). Black volvió el 29-nov. Ritmo 0.345 x 30 x DAL 1.045 = 10.8; uso 61 %: EV ~+8 %, justo en el mínimo (-130). DAL vs SG RA x1.08 (9.º): asistencias x1.25 (2.º, señal) pero rebotes x0.93 (últimos 8 x0.66). El split de Goga del tweet no se puede medir: jugó con Goga en 10 de 11."
+  },
+  {
+   "f": "2026-12-02",
    "pl": "Julius Randle",
    "k": "tpm",
    "m": 2.05,
@@ -3624,6 +3663,19 @@
    "od": "-127",
    "pr": 0.555,
    "nota": "Repetición del 30-nov (oficial a -104, ganó con 4 de 9). Temporada: 33.5 min, 5.0 3PA, 1.75 3PM, 35.4 %, 2+ en 12/20; 2025-26 2+ 30/79. OKC vs PF: intentos x1.25 (1.º, señal validada; mitades 1.28/1.23, últimos 8 x1.18), metidos x1.16 (5.º). OKC sin Chet, Jalen Williams, Wallace ni Jaylin Williams. Método viejo 0.055 x 34 min x 1.094 = 2.05 ~56 %; por intentos ~55 %. Riesgo de paliza: OKC -11.5. A -127 EV ~-1 %; mínimo -106."
+  },
+  {
+   "f": "2026-12-02",
+   "pl": "Kel'el Ware",
+   "k": "pts",
+   "m": 14.3,
+   "lo": 9.0,
+   "hi": 19.0,
+   "vs": "New York Knicks",
+   "ln": 12.5,
+   "od": "-108",
+   "pr": 0.565,
+   "nota": "Tweet del usuario. Sin Turner (MCL). Temporada 20.2 min, 10.3 pts, 0.51/min; últimos 5 25 min, 15.8 pts (0.63/min); sin Turner 3 partidos 26 min, 13.0. 2025-26 0.50/min. Ritmo 0.55 x 26 min = 14.3; mezcla 21/26/30 ~56.5 %: EV ~+9 %; mínimo -112. NYK vs C pts x0.94 (23.º) pero últimos 8 x1.13. NYK -7.5; muy volátil (2 a 30 pts)."
   },
   {
    "f": "2026-12-02",
