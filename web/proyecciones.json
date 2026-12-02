@@ -4766,6 +4766,23 @@
    "tab": [
     "WAS|PG|pa"
    ]
+  },
+  {
+   "f": "2026-12-03",
+   "pl": "Matas Buzelis",
+   "k": "pts",
+   "m": 22.3,
+   "lo": 20.3,
+   "hi": 24.3,
+   "vs": "Cleveland Cavaliers",
+   "ln": 19.5,
+   "od": "-110",
+   "pr": 0.61,
+   "nota": "Sin Wilson ni Powell: 21.6 pts, 33 min, over 4/5. CLE vs PF pts x1.10 (4.o); sin Mobley x1.26 (7/11 superaron). Vs CLE este ano 23 y 15. Modelo 0.62/min x 33 min, factor 1.15: 61%. EV +16%; minimo -130",
+   "tab": [
+    "CLE|PF|pts",
+    "CLE|SF|pts"
+   ]
   }
  ]
 }
