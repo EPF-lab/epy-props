@@ -42,7 +42,7 @@ def faltantes(S, H, nombres):
 
 def filas(eid, abbr):
     """Partidos de temporada regular 2024-25 a 2026-27 en el formato del historial, por temporada."""
-    eq = {t["team"]["id"]: t["team"]["displayName"] for t in get("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams")["sports"][0]["leagues"][0]["teams"]}
+    eq = {t["team"]["id"]: t["team"]["displayName"] for t in get("https://site.web.api.espn.com/apis/site/v2/sports/basketball/nba/teams")["sports"][0]["leagues"][0]["teams"]}
     res = {}
     for yr in TEMPS:
         try: d = get(f"https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{eid}/gamelog?season={yr}")

@@ -25,7 +25,7 @@ from datetime import date, datetime, timedelta, timezone
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(RAIZ, "web", "tiros.json")
 INICIO = os.environ.get("TEMPORADA_INICIO", "2026-10-20")
-API = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/"
+API = "https://site.web.api.espn.com/apis/site/v2/sports/basketball/nba/"
 E2H = {"PHX": "PHO", "BKN": "BRK", "CHA": "CHO", "NO": "NOP", "SA": "SAS", "GS": "GSW", "NY": "NYK", "UTAH": "UTA", "WSH": "WAS"}
 FT = re.compile(r"(\d+)-foot")
 

@@ -26,7 +26,8 @@ import actualizar_parametros as P  # noqa: E402
 ROOT = M.ROOT
 OUT, REG = os.path.join(ROOT, "web", "diario.json"), os.path.join(ROOT, "web", "registro.json")
 API = "https://api.the-odds-api.com/v4/sports/basketball_nba"
-ESPN = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
+ESPN = "https://site.web.api.espn.com/apis/site/v2/sports/basketball/nba"  # 2-dic: site.api.espn.com da 403
+ESPN_VIEJA = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
 CARACAS = timezone(timedelta(hours=-4))
 MARKET = {"pts": "player_points", "reb": "player_rebounds", "ast": "player_assists", "tpm": "player_threes", "stl": "player_steals"}
 MKEY = {v: k for k, v in MARKET.items()}
@@ -85,8 +86,9 @@ def espn(path, **params):
     import requests
     for att in range(3):
         try:
-            r = requests.get(f"{ESPN}/{path}", params=params, timeout=30)
-            if r.status_code == 200: return r.json()
+            for base in (ESPN, ESPN_VIEJA):
+                r = requests.get(f"{base}/{path}", params=params, timeout=30)
+                if r.status_code == 200: return r.json()
         except requests.RequestException: pass
         time.sleep(3 * (att + 1))
     return None

@@ -710,8 +710,11 @@ const tmName=ab=>Object.keys(D.teams).find(t=>D.teams[t][1]===ab);
 const amer=d=>!(d>1)?"–":d>=2?"+"+Math.round((d-1)*100):"-"+Math.round(100/(d-1));
 const fdN=n=>{const s=String(n),m=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"][+s.slice(4,6)-1];return s.slice(6)+"-"+m};
 const fx=v=>"x"+f2(v);
+// ESPN (2-dic): site.api.espn.com empezó a responder 403; se prueba primero site.web.api y luego la vieja
+const ESPNH=["https://site.web.api.espn.com/apis/site/v2/sports/basketball/nba/","https://site.api.espn.com/apis/site/v2/sports/basketball/nba/"];
+async function espnJ(p){let err;for(const h of ESPNH){try{const r=await fetch(h+p);if(r.ok)return await r.json();err=new Error("HTTP "+r.status)}catch(e){err=e}}throw err}
 async function pkGames(day){if(PKG.day===day&&PKG.games)return PKG.games;
-try{const r=await fetch("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates="+day.replace(/-/g,""));const j=await r.json();
+try{const j=await espnJ("scoreboard?dates="+day.replace(/-/g,""));
 const g=(j.events||[]).map(e=>{const c=e.competitions[0],T=s=>{const t=(c.competitors.find(q=>q.homeAway===s)||{}).team||{};return tmName(E2H[t.abbreviation]||t.abbreviation)};return{local:T("home"),visitante:T("away"),hora:e.date,st:c.status.type.state}}).filter(x=>x.local&&x.visitante);
 PKG={day,games:g,src:"ESPN"}}catch(e){PKG={day,games:DY&&DY.fecha===day?DY.juegos:[],src:"diario"}}return PKG.games}
 function pkGen(games){const out=[];if(!DF)return out;
@@ -1125,7 +1128,7 @@ else if(t.id==="vsL"){const v=parseFloat(String(t.value).replace(",","."));if(!i
 async function vsLoad(){const d=VS.day,today0=vsIso(new Date())===vsIso(d);
 $("#vsDay").textContent=(today0?"Hoy · ":"")+d.toLocaleDateString("es",{weekday:"short",day:"numeric",month:"short"});
 $("#vsg").innerHTML='<p class="hint" style="padding:10px">Cargando partidos…</p>';$("#vsh").innerHTML="";$("#vsr").innerHTML="";$("#vsp").innerHTML="";
-try{const r=await fetch("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates="+vsYmd(d));const j=await r.json();
+try{const j=await espnJ("scoreboard?dates="+vsYmd(d));
 VS.games=(j.events||[]).map(e=>{const c=e.competitions[0],o=(c.odds||[])[0]||{},T=s=>{const x=c.competitors.find(q=>q.homeAway===s)||{},t=x.team||{};return{ab:t.abbreviation,hab:E2H[t.abbreviation]||t.abbreviation,name:t.shortDisplayName||t.displayName,full:t.displayName,logo:t.logo||`https://a.espncdn.com/i/teamlogos/nba/500/${String(t.abbreviation||"").toLowerCase()}.png`,col:t.color,alt:t.alternateColor,rec:((x.records||[])[0]||{}).summary||"",sc:x.score}};
 return{id:e.id,date:new Date(e.date),st:c.status.type.state,sd:c.status.type.shortDetail,odds:o.details||"",ou:o.overUnder,a:T("away"),h:T("home")}})}
 catch(e){VS.games=[];$("#vsg").innerHTML='<p class="hint" style="padding:10px">No se pudieron cargar los partidos de ESPN. Revisa la conexión.</p>';return}
@@ -1137,7 +1140,7 @@ const row=(t,o)=>`<span><i><img src="${t.logo}" alt="">${t.name}</i>${g.st!=="pr
 return`<button type="button" class="vsc${VS.g&&VS.g.id===g.id?" on":""}" data-g="${g.id}"><small>${tm}</small>${row(g.a)}${row(g.h)}</button>`}).join("")}
 
 async function vsPick(id){const g=VS.games.find(x=>x.id===id);if(!g)return;VS.g=g;VS.side="a";VS.pid=null;VS.mates={};VS.riv=false;vsGames();vsHead();VS.inj={};vsRoster();vsPlayer();
-try{const r=await fetch("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event="+id);const j=await r.json();
+try{const j=await espnJ("summary?event="+id);
 (j.injuries||[]).forEach(t=>(t.injuries||[]).forEach(i=>{VS.inj[vsNk(i.athlete.displayName)]=i.status}));if(VS.g&&VS.g.id===id){vsRoster();if(VS.pid)vsPlayer()}}catch(e){}}
 
 function vsHead(){const g=VS.g,tm=g.st==="pre"?g.date.toLocaleTimeString("es",{hour:"2-digit",minute:"2-digit"}):g.a.sc+" – "+g.h.sc;
