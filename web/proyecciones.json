@@ -3487,11 +3487,12 @@
    "hi": 6.0,
    "vs": "Golden State Warriors",
    "ln": 1.5,
-   "od": "-130",
+   "od": "-157",
    "pr": 0.66,
-   "nota": "Ajustado con la tabla del usuario: sin Markkanen, JJJ y Mykhailiuk (10 partidos: 9 de mar-abr 2025-26 + 29-nov) 27.3 min, 2.9 3PM, 2+ en 9/10. Supuesto sube a ~26 min. Hoy @GSW (no vs LAC). GSW vs SF: 3PM x1.23 (3.º; últimos 8 x0.85), 3PA x1.17 (2.º). Método viejo: 0.097 x 26 x 1.14 = 2.8, ~69 %. Cautela: 9 de esos 10 son de final de temporada de Utah (sin presión de resultado) y su 41.8 % es alto. Uso 66 %: EV ~+17 %; mínimo -157.",
+   "nota": "Ajustado con la tabla del usuario: sin Markkanen, JJJ y Mykhailiuk (10 partidos: 9 de mar-abr 2025-26 + 29-nov) 27.3 min, 2.9 3PM, 2+ en 9/10. Supuesto sube a ~26 min. Hoy @GSW (no vs LAC). GSW vs SF: 3PM x1.23 (3.º; últimos 8 x0.85), 3PA x1.17 (2.º). Método viejo: 0.097 x 26 x 1.14 = 2.8, ~69 %. Cautela: 9 de esos 10 son de final de temporada de Utah (sin presión de resultado) y su 41.8 % es alto. Uso 66 %: EV ~+17 %; mínimo -157. Jugada oficial a -157 (EV ~+8 %, justo en el mínimo).",
    "act": 4,
-   "res": "W"
+   "res": "W",
+   "jug": true
   },
   {
    "f": "2026-12-01",
@@ -3536,7 +3537,8 @@
    "pr": 0.65,
    "nota": "Sin Boozer (4 semanas), Edey, Grant y GG Jackson. Desde el 23-nov: 32, 32, 29, 33 min; PRA 13, 15, 14, 19 (4/4). Ritmo 0.49 PRA/min x ~31 min = 15.2. Modelo con mezcla de minutos (26/31/34) ~60 %; tabla del usuario 3 años con 26-34 min: 28/34 (82 %); 2025-26 con 26+ min: 20/27. Uso 65 %: EV ~+23 %; mínimo -151. PHI vs PF PRA x1.01, vs SF x1.02 (neutral). Riesgo: Isaiah Stewart dudoso, PHI favorito por 4.5.",
    "act": 17,
-   "res": "W"
+   "res": "W",
+   "jug": true
   },
   {
    "f": "2026-12-01",
@@ -3551,7 +3553,8 @@
    "pr": 0.62,
    "nota": "Sin CJ McCollum (5 partidos): 28.4 min, 12.8 pts, 8.8 FGA, 10+ en 4/5 (el fallo: 2 pts en 23 min vs CHA). Ritmo usado 0.42 pts/min (sin CJ 0.45, temporada 0.40, 2025-26 0.31) x 28.5 min x MIA 1.03 = 12.3. Mezcla de minutos 24/28.5/31 ~66 %, encogido 62 %: EV ~+13 %; mínimo -135. MIA vs SG pts x1.045 (10.º; últimos 8 x1.05), sin señal. NAW dudoso (enfermedad): si no juega, más minutos y tiros para Dort. Tweet del usuario: 27.6 min, 12.7 pts, 78 % con 25+ min.",
    "act": 17,
-   "res": "W"
+   "res": "W",
+   "jug": true
   },
   {
    "f": "2026-12-01",
