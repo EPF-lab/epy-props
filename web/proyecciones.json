@@ -3668,14 +3668,14 @@
    "f": "2026-12-02",
    "pl": "Kel'el Ware",
    "k": "pts",
-   "m": 14.3,
-   "lo": 9.0,
-   "hi": 19.0,
+   "m": 16.8,
+   "lo": 12.0,
+   "hi": 21.0,
    "vs": "New York Knicks",
    "ln": 12.5,
    "od": "-108",
-   "pr": 0.565,
-   "nota": "Tweet del usuario. Sin Turner (MCL). Temporada 20.2 min, 10.3 pts, 0.51/min; últimos 5 25 min, 15.8 pts (0.63/min); sin Turner 3 partidos 26 min, 13.0. 2025-26 0.50/min. Ritmo 0.55 x 26 min = 14.3; mezcla 21/26/30 ~56.5 %: EV ~+9 %; mínimo -112. NYK vs C pts x0.94 (23.º) pero últimos 8 x1.13. NYK -7.5; muy volátil (2 a 30 pts)."
+   "pr": 0.66,
+   "nota": "Medido solo sin Turner, como pidió el usuario: 11-nov 23 min 8 pts, 19-nov 26 min 11, 28-nov 31 min 30 (Turner se fue a los 15 min, ahí fue la lesión), 30-nov 29 min 20. 17.3 pts, 0.63/min, 13+ en 2/4; minutos al alza (29-31) ahora que la baja es larga (MCL). Ritmo 0.60 x 28 min = 16.8; mezcla 24/28/31 min ~66 %. EV ~+27 %; mínimo -160. NYK vs C pts x0.94 (23.º; últimos 8 x1.13), sin señal. NYK -7.5."
   },
   {
    "f": "2026-12-02",
