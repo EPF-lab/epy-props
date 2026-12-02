@@ -4503,7 +4503,9 @@
    "nota": "Escalera del tweet: 6+ -104 (~55 %, EV ~+8 %, mínimo -104), 7+ +140 (~49 %, EV ~+18 %, mínimo +120), 10+ +350 (~27 %, EV ~+21 %, mínimo +300), 15+ +940 (~6 %, sin valor; mínimo ~+1700). Temporada 18.7 min, 6.3 pts, 0.336 pts/min (últimos 6 0.456); con 18+ min 6+ en 10/15, 10+ 5/15. 2025-26: 15+ en 6/77. Minutos volátiles (12-21 en la última semana). Ritmo 0.35 x ~20 min x CHA 0.97 = 6.9. CHA vs SF pts x0.955 (21.º; últimos 8 x0.85) y 3PA x0.84 (28.º): contradice el tweet (él lo mira como escolta; vs SG 3PM x1.11). BOS -11.5 con total 206.5: la paliza le puede dar minutos de basura. CHA sin Knueppel ni Schroder.",
    "tab": [
     "CHO|SF|pts"
-   ]
+   ],
+   "act": 2,
+   "res": "L"
   },
   {
    "f": "2026-12-02",
@@ -4519,7 +4521,9 @@
    "nota": "Tweet del usuario. Sin LaVine (4): 37 min, 27.8 pts, 0.75/min, 26+ en 3/4; con LaVine 0.67/min. Temporada 25.1, 26+ en 9/20. Ritmo 0.71 x 36.5 x PHO 1.03 = 26.7; ~53.5 %: EV ~+4 %; mínimo +102. PHO vs PG pts x1.05 (9.º); vs PHO el 18-nov 36. Riesgo: PHX -9.5 (paliza).",
    "tab": [
     "PHO|PG|pts"
-   ]
+   ],
+   "act": 23,
+   "res": "L"
   },
   {
    "f": "2026-12-02",
@@ -4535,7 +4539,9 @@
    "nota": "Cuota mejoro de -106 a +106. Senal validada SAC vs SG ast x1.45 (1.o). Temporada 5.25 ast, 0.151/min, 6+ en 9/20. SAC sin LaVine. PHX -9.5. EV +21%; minimo -118",
    "tab": [
     "SAC|SG|ast"
-   ]
+   ],
+   "act": 4,
+   "res": "L"
   },
   {
    "f": "2026-12-02",
@@ -4552,7 +4558,9 @@
    "tab": [
     "DET|C|pr",
     "DET|PF|pr"
-   ]
+   ],
+   "act": 11,
+   "res": "L"
   },
   {
    "f": "2026-12-02",
@@ -4569,7 +4577,9 @@
    "tab": [
     "DAL|SG|ra",
     "DAL|PG|ra"
-   ]
+   ],
+   "act": 7,
+   "res": "L"
   },
   {
    "f": "2026-12-02",
@@ -4588,7 +4598,9 @@
     "CHO|SF|3pa",
     "CHO|PF|tpm",
     "CHO|PF|3pa"
-   ]
+   ],
+   "act": 0,
+   "res": "L"
   },
   {
    "f": "2026-12-02",
@@ -4605,7 +4617,9 @@
    "tab": [
     "OKC|PF|tpm",
     "OKC|PF|3pa"
-   ]
+   ],
+   "act": 0,
+   "res": "L"
   },
   {
    "f": "2026-12-02",
@@ -4621,7 +4635,9 @@
    "nota": "Medido solo sin Turner, como pidió el usuario: 11-nov 23 min 8 pts, 19-nov 26 min 11, 28-nov 31 min 30 (Turner se fue a los 15 min, ahí fue la lesión), 30-nov 29 min 20. 17.3 pts, 0.63/min, 13+ en 2/4; minutos al alza (29-31) ahora que la baja es larga (MCL). Ritmo 0.60 x 28 min = 16.8; mezcla 24/28/31 min ~66 %. EV ~+27 %; mínimo -160. NYK vs C pts x0.94 (23.º; últimos 8 x1.13), sin señal. NYK -7.5.",
    "tab": [
     "NYK|C|pts"
-   ]
+   ],
+   "act": 18,
+   "res": "W"
   },
   {
    "f": "2026-12-02",
@@ -4637,7 +4653,9 @@
    "nota": "Sin Martin juega 26+ min (5 partidos: 29,38,26,26,22 en paliza); Martin dudoso ~80% fuera: 62% sin el, ~27% con el. ORL vs SG pts x1.09. Linea 6.5 a -127: 66%, EV +18%, minimo -157",
    "tab": [
     "ORL|SG|pts"
-   ]
+   ],
+   "act": 7,
+   "res": "L"
   },
   {
    "f": "2026-12-02",
@@ -4656,7 +4674,9 @@
     "OKC|SF|3pa",
     "OKC|PF|tpm",
     "OKC|PF|3pa"
-   ]
+   ],
+   "act": 6,
+   "res": "W"
   },
   {
    "f": "2026-12-02",
@@ -4673,7 +4693,9 @@
    "tab": [
     "OKC|PF|tpm",
     "OKC|PF|3pa"
-   ]
+   ],
+   "act": 2,
+   "res": "W"
   },
   {
    "f": "2026-12-02",
@@ -4691,7 +4713,9 @@
    "tab": [
     "DET|PG|pts",
     "DET|SG|pts"
-   ]
+   ],
+   "act": 17,
+   "res": "W"
   },
   {
    "f": "2026-12-02",
@@ -4707,7 +4731,9 @@
    "nota": "Fuera Brown, Embiid y LeBron (confirmado). 5+ en ultimos 7, 6+ en 6 de 7; potenciales 9.0 sin Brown, conversion reciente 72% (alta, descontada). 0.165/min x 36 min x DEN vs SG ast x1.24 (validada). 6+ a +117: EV +24%, minimo -110. 5+ a -170: 68%, EV +8% justo",
    "tab": [
     "DEN|SG|ast"
-   ]
+   ],
+   "act": 4,
+   "res": "L"
   },
   {
    "f": "2026-12-03",
