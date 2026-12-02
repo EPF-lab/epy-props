@@ -4627,14 +4627,14 @@
    "f": "2026-12-02",
    "pl": "Max Christie",
    "k": "pts",
-   "m": 9.5,
-   "lo": 8.4,
-   "hi": 11.1,
+   "m": 12.2,
+   "lo": 10.9,
+   "hi": 13.7,
    "vs": "Orlando Magic",
    "ln": 9.5,
    "od": "+220",
-   "pr": 0.46,
-   "nota": "Martin dudoso, Kyrie y Klay disponibles; racha reciente ponderada; ORL vs SG pts x1.09. Linea 6.5 a -127: modelo 62%, EV +11%, minimo -135; pero sus 6 juegos de 7+ fueron todos de 10+, el 10+ a +220 es mejor",
+   "pr": 0.55,
+   "nota": "Sin Martin juega 26+ min (5 partidos: 29,38,26,26,22 en paliza); Martin dudoso ~80% fuera: 62% sin el, ~27% con el. ORL vs SG pts x1.09. Linea 6.5 a -127: 66%, EV +18%, minimo -157",
    "tab": [
     "ORL|SG|pts"
    ]
