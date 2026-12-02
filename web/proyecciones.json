@@ -4530,9 +4530,9 @@
    "hi": 9.0,
    "vs": "Sacramento Kings",
    "ln": 5.5,
-   "od": "-106",
+   "od": "+106",
    "pr": 0.585,
-   "nota": "Señal validada de asistencias: SAC vs SG x1.45 (1.º; mitades 1.47/1.44, últimos 8 x1.51; 13 de 19 superaron lo esperado). Booker temporada 34.8 min, 5.25 ast, 0.151/min, 6+ en 9/20; 2025-26 6.0 por partido. Vs SAC el 18-nov: 6. Ritmo x 35 min x 1.25 (tope) = 6.6; mezcla 31/35/38 min ~58.5 %. EV ~+14 %; mínimo -118. Riesgo: PHX -10.5 (paliza = menos minutos). SAC sin LaVine.",
+   "nota": "Cuota mejoro de -106 a +106. Senal validada SAC vs SG ast x1.45 (1.o). Temporada 5.25 ast, 0.151/min, 6+ en 9/20. SAC sin LaVine. PHX -9.5. EV +21%; minimo -118",
    "tab": [
     "SAC|SG|ast"
    ]
@@ -4599,9 +4599,9 @@
    "hi": 5.0,
    "vs": "Oklahoma City Thunder",
    "ln": 1.5,
-   "od": "-127",
+   "od": "-124",
    "pr": 0.555,
-   "nota": "Repetición del 30-nov (oficial a -104, ganó con 4 de 9). Temporada: 33.5 min, 5.0 3PA, 1.75 3PM, 35.4 %, 2+ en 12/20; 2025-26 2+ 30/79. OKC vs PF: intentos x1.25 (1.º, señal validada; mitades 1.28/1.23, últimos 8 x1.18), metidos x1.16 (5.º). OKC sin Chet, Jalen Williams, Wallace ni Jaylin Williams. Método viejo 0.055 x 34 min x 1.094 = 2.05 ~56 %; por intentos ~55 %. Riesgo de paliza: OKC -11.5. A -127 EV ~-1 %; mínimo -106.",
+   "nota": "Repeticion del 30-nov. OKC vs PF intentos x1.25 (1.o, validada), metidos x1.16. A -124 EV ~0%; minimo -106. OKC -12.5",
    "tab": [
     "OKC|PF|tpm",
     "OKC|PF|3pa"
@@ -4654,6 +4654,23 @@
    "tab": [
     "OKC|SF|tpm",
     "OKC|SF|3pa",
+    "OKC|PF|tpm",
+    "OKC|PF|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-02",
+   "pl": "Noah Clowney",
+   "k": "tpm",
+   "m": 2.0,
+   "lo": 1.5,
+   "hi": 2.4,
+   "vs": "Oklahoma City Thunder",
+   "ln": 1.5,
+   "od": "+114",
+   "pr": 0.55,
+   "nota": "Metodo viejo: 0.080/min (temp 0.060, L10 0.084, L5 0.109) x 23 min x OKC vs PF metidos x1.16; intentos x1.25 (1.o, validada). 30-nov vs OKC 4 de 6 en 21 min. OKC -12.5. EV +18%; minimo -104",
+   "tab": [
     "OKC|PF|tpm",
     "OKC|PF|3pa"
    ]
