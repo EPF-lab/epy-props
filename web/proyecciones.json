@@ -4708,6 +4708,38 @@
    "tab": [
     "DEN|SG|ast"
    ]
+  },
+  {
+   "f": "2026-12-03",
+   "pl": "Davion Mitchell",
+   "k": "ast",
+   "m": 8.6,
+   "lo": 8.4,
+   "hi": 8.8,
+   "vs": "Washington Wizards",
+   "ln": 8.5,
+   "od": "-112",
+   "pr": 0.56,
+   "nota": "9+ en 13/20 (L10 7/10). Potenciales ~15.9, conversion 52% (L4: 19.3 pot, 72.8 pases). WAS vs PG ast x1.00 (16.o, ult 8 x0.74) aunque como equipo x1.08 (5.o). Modelo 49%, historial 65%: 56%. EV +6%; minimo -108",
+   "tab": [
+    "WAS|PG|ast"
+   ]
+  },
+  {
+   "f": "2026-12-03",
+   "pl": "Davion Mitchell",
+   "k": "pa",
+   "m": 26.0,
+   "lo": 25.5,
+   "hi": 26.6,
+   "vs": "Washington Wizards",
+   "ln": 22.5,
+   "od": "-123",
+   "pr": 0.64,
+   "nota": "PA 23+ en 14/20 (L5 3/5). 0.70 PA/min x 36 min x WAS vs PG pa x1.07 (6.o); pts vs PG x1.10 (ult 8 x1.20). MIA -10.5 (riesgo de paliza). EV +16%; minimo -145",
+   "tab": [
+    "WAS|PG|pa"
+   ]
   }
  ]
 }
