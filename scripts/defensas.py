@@ -114,12 +114,12 @@ def construir():
         if k == "tpm" and TRIPLES_POR_INTENTOS: continue
         s = resumen(v); s["est"] = estado(s, k)
         eq.setdefault(t, {}).setdefault(ps, {})[k] = [s[c] for c in ("n", "a", "e", "f", "sup", "f1", "f2", "u8", "est")]
-        if s["est"]: filas[f"{t}|{ps}|{k}"] = sorted(v, key=lambda x: -x[0])
+        filas[f"{t}|{ps}|{k}"] = sorted(v, key=lambda x: -x[0])   # todas las tablas, con o sin señal (pedido del usuario 2-dic): la página las muestra completas y al día
         if k == "3pa" and TRIPLES_POR_INTENTOS:
             # el mercado de triples usa la tabla de intentos: su factor también es el que entra en la proyección
             s["est"] = estado(s, "tpm")
             eq[t][ps]["tpm"] = [s[c] for c in ("n", "a", "e", "f", "sup", "f1", "f2", "u8", "est")]
-            if s["est"]: filas[f"{t}|{ps}|tpm"] = sorted(v, key=lambda x: -x[0])
+            filas[f"{t}|{ps}|tpm"] = sorted(v, key=lambda x: -x[0])
     ult = max(r[1] for rows in H["p"].values() for r in rows)
     return {"v": 1, "asof": f"{str(ult)[:4]}-{str(ult)[4:6]}-{str(ult)[6:]}", "desde": DESDE,
             "cols": ["n", "real", "esperado", "factor", "superaron", "f_1a_mitad", "f_2a_mitad", "f_ultimos8", "estado"],

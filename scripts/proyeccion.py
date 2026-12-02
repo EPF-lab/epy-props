@@ -13,6 +13,16 @@ import modelo as M  # noqa: E402
 ARCH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "web", "proyecciones.json")
 MERCADOS = ("pts", "reb", "ast", "tpm", "stl", "pra", "pr", "pa", "ra")
 
+def claves_tabla(S, jugador, mercado, vs):
+    """Tablas del rival de ese análisis en web/defensas.json ("EQUIPO|POS|stat"), que se rehacen cada madrugada:
+    la página las muestra siempre al día. Triples: metidos e intentos (método viejo + referencia)."""
+    if not vs or vs not in S["teams"] or mercado == "stl": return []
+    p = next((p for p in S["players"] if M.key(p[0]) == M.key(jugador)), None)
+    if not p: return []
+    ab, pos = S["teams"][vs][1], [x for x in (p[3], p[4]) if x]
+    ks = [mercado] + (["3pa"] if mercado == "tpm" else [])
+    return [f"{ab}|{ps}|{k}" for ps in pos for k in ks]
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("jugador"); ap.add_argument("mercado", choices=MERCADOS); ap.add_argument("media", type=float, nargs="?")
@@ -34,6 +44,8 @@ def main():
         if a.rango: e["lo"], e["hi"] = a.rango
         for c, v in (("vs", a.vs), ("ln", a.linea), ("od", a.cuota), ("pr", a.prob), ("nota", a.nota)):
             if v is not None: e[c] = v
+        tab = claves_tabla(S, a.jugador, a.mercado, a.vs)
+        if tab: e["tab"] = tab
         D["p"].append(e)
     D["p"].sort(key=lambda e: (e["f"], e["pl"], e["k"]))
     json.dump(D, open(ARCH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
