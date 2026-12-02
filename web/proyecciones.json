@@ -3445,6 +3445,19 @@
   },
   {
    "f": "2026-12-01",
+   "pl": "Jordan Goodwin",
+   "k": "tpm",
+   "m": 2.1,
+   "lo": 0.0,
+   "hi": 5.0,
+   "vs": "Los Angeles Clippers",
+   "ln": 1.5,
+   "od": "+100",
+   "pr": 0.55,
+   "nota": "Temporada: 20.7 min, 5.0 3PA, 1.93 3PM, 38.7 %, 2+ en 8/15 (L5 4/5). 2025-26: 1.6 por partido, 2+ 34/70. LAC vs SG: metidos x1.16 (5.º, señal más; últimos 8 x1.20) pero intentos x1.00 (17.º; últimos 8 x0.91): el extra viene del acierto rival, no del volumen. Vs PG: metidos x0.76 (30.º). Método viejo 0.09 x 22 x 1.095 = 2.17 ~58 %; por intentos ~54 %. Uso 55 %: EV ~+10 %; mínimo -102. Vs LAC el 10-nov: 6 de 7 en 14 min (atípico)."
+  },
+  {
+   "f": "2026-12-01",
    "pl": "Keyonte George",
    "k": "ast",
    "m": 6.0,
