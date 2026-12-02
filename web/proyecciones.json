@@ -4697,14 +4697,14 @@
    "f": "2026-12-02",
    "pl": "VJ Edgecombe",
    "k": "ast",
-   "m": 6.6,
+   "m": 6.8,
    "lo": 6.0,
    "hi": 7.2,
    "vs": "Denver Nuggets",
    "ln": 5.5,
    "od": "+117",
-   "pr": 0.58,
-   "nota": "Sin Brown ni Embiid, LeBron dudoso. 5+ en sus ultimos 7, 6+ en 6 de 7; sin Brown 5.7 ast (6+ en 5/6). Ritmo 0.165/min x 35 min x DEN vs SG ast x1.24 (3.o, validada). 6+ a +117: EV +26%, minimo -116. 5+ a -170: 68%, EV +8%, justo en el limite",
+   "pr": 0.57,
+   "nota": "Fuera Brown, Embiid y LeBron (confirmado). 5+ en ultimos 7, 6+ en 6 de 7; potenciales 9.0 sin Brown, conversion reciente 72% (alta, descontada). 0.165/min x 36 min x DEN vs SG ast x1.24 (validada). 6+ a +117: EV +24%, minimo -110. 5+ a -170: 68%, EV +8% justo",
    "tab": [
     "DEN|SG|ast"
    ]
