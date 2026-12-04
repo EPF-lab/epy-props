@@ -4849,9 +4849,9 @@
    "hi": 9.0,
    "vs": "Atlanta Hawks",
    "ln": 4.5,
-   "od": "-120",
+   "od": "-121",
    "pr": 0.7,
-   "nota": "Sin Brown ni Wade 6/6 (9.2 pts, 28 min, 6 FGA); alineacion de hoy 4/4 (8.0). 5+ en 16/23 (L11 9/11). 0.29 pts/min x 27 min x ATL vs SG pts x1.10 (3.o; ult 8 x1.08). DvP pagina SG 16.o (neutro). Dos partidos con 0 pts. Modelo 74%, historial 70%: 70%. Cuota Sella tu Parley -120. EV +28% (sospechosa); minimo -200",
+   "nota": "Sin Brown ni Wade 6/6 (9.2 pts, 28 min, 6 FGA); alineacion de hoy 4/4 (8.0). 5+ en 16/23 (L11 9/11). 0.29 pts/min x 27 min x ATL vs SG pts x1.10 (3.o; ult 8 x1.08). DvP pagina SG 16.o (neutro). Dos partidos con 0 pts. Modelo 74%, historial 70%: 70%. Cuota Sella tu Parley -121. EV +28% (sospechosa); minimo -200",
    "tab": [
     "ATL|SG|pts"
    ]
@@ -4880,13 +4880,13 @@
    "m": 11.8,
    "lo": 9.8,
    "hi": 13.8,
-   "vs": "Atlanta Hawks",
+   "vs": "Philadelphia 76ers",
    "ln": 9.5,
-   "od": "-120",
+   "od": "-117",
    "pr": 0.66,
-   "nota": "Sin McCollum: 28 min, 12.6 pts, 10+ 5/7, 15+ 4/7. PHI vs SG pts x1.04 (13°), ult.8 x1.21; DvP clásico 13° x1.00; tpm x0.93 (25°). EV +21% (sospechosa), mín -194. 15+ a +340: prob 0.34, EV +50%, mín +194. Cuotas del tweet, sin confirmar en Sella.",
+   "nota": "Sin McCollum: 28 min, 12.6 pts, 10+ 5/7, 15+ 4/7; los 2 fallos con 23-24 min (IND: back-to-back, 1/7 en triples). PHI vs SG pts x1.04 (13°), ult.8 x1.21; DvP clásico 13° x1.00; tpm x0.93 (25°). Cuota Sella tu Parley -117. EV +22% (sospechosa), mín -194. 15+ a +340 (tweet): prob 0.34, EV +50%, mín +194.",
    "tab": [
-    "ATL|SG|pts"
+    "PHI|SG|pts"
    ]
   },
   {
