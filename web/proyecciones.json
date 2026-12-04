@@ -4891,6 +4891,23 @@
   },
   {
    "f": "2026-12-04",
+   "pl": "Onyeka Okongwu",
+   "k": "pa",
+   "m": 15.0,
+   "sd": "U",
+   "lo": 13.5,
+   "hi": 16.5,
+   "vs": "Philadelphia 76ers",
+   "ln": 17.5,
+   "od": "-130",
+   "pr": 0.68,
+   "nota": "Under 17.5 en 14/21 (16.1); desde 15-nov 7/8 (15.3); sin McCollum 6/7 (15.1). 31 min, 0.52 PA/min, 9-12 FGA. PHI vs C pa x0.94 (24.o; ult 8 x0.91), pts x0.91 (26.o). DvP clasico pts 21.o x0.98, ast 15.o x1.00. PHI ritmo lento. Riesgo: 3 partidos de 29-31. Modelo 67%, historial 67-87%: 68%. Cuota Fliff -130 (tweet). EV +20% (sospechosa); minimo -213",
+   "tab": [
+    "PHI|C|pa"
+   ]
+  },
+  {
+   "f": "2026-12-04",
    "pl": "Stephon Castle",
    "k": "ast",
    "m": 6.9,
