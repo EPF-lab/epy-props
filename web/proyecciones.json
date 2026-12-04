@@ -4783,6 +4783,23 @@
     "CLE|PF|pts",
     "CLE|SF|pts"
    ]
+  },
+  {
+   "f": "2026-12-04",
+   "pl": "Cooper Flagg",
+   "k": "ra",
+   "m": 14.5,
+   "lo": 13.7,
+   "hi": 15.2,
+   "vs": "San Antonio Spurs",
+   "ln": 13.5,
+   "od": "-120",
+   "pr": 0.56,
+   "nota": "Copa 4/4 (16.3). 14+ en 11/20 (L10 5/10). 0.39 RA/min x 35 min x SAS vs SF ra x1.09 (5.o; ult 8 x1.18); vs PF x0.85 (27.o). Vs SAS 15 en 40 min. SA -8.5 (riesgo de paliza). Modelo 56%, historial 55%: 56%. EV +3%; minimo -114",
+   "tab": [
+    "SAS|SF|ra",
+    "SAS|PF|ra"
+   ]
   }
  ]
 }
