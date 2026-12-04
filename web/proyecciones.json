@@ -4806,6 +4806,39 @@
     "SAS|SF|ra",
     "SAS|PF|ra"
    ]
+  },
+  {
+   "f": "2026-12-04",
+   "pl": "Jalen Johnson",
+   "k": "pts",
+   "m": 23.6,
+   "lo": 21.5,
+   "hi": 25.5,
+   "vs": "Philadelphia 76ers",
+   "ln": 22.5,
+   "od": "-112",
+   "pr": 0.57,
+   "nota": "Sin McCollum 5/7 (22.7; 0.67 pts/min), L4 4/4 con 18-19 FGA. 23+ en 8/18. 0.64 pts/min x 36 min x PHI vs PF pts x1.04 (12.o). PHI 2.o que mas permite en el aro (41.5); 78% de sus pts de campo en aro y pintura. DvP pagina PF 14.o. PHI -1.5. Modelo 56%, historial 71% sin McC: 57%. EV +8%; minimo -119",
+   "tab": [
+    "PHI|PF|pts",
+    "PHI|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-04",
+   "pl": "Kentavious Caldwell-Pope",
+   "k": "pts",
+   "m": 7.8,
+   "lo": 6.6,
+   "hi": 9.0,
+   "vs": "Atlanta Hawks",
+   "ln": 4.5,
+   "od": "-118",
+   "pr": 0.7,
+   "nota": "Sin Brown ni Wade 6/6 (9.2 pts, 28 min, 6 FGA); alineacion de hoy 4/4 (8.0). 5+ en 16/23 (L11 9/11). 0.29 pts/min x 27 min x ATL vs SG pts x1.10 (3.o; ult 8 x1.08). DvP pagina SG 16.o (neutro). Dos partidos con 0 pts. Modelo 74%, historial 70%: 70%. EV +29% (sospechosa); minimo -200",
+   "tab": [
+    "ATL|SG|pts"
+   ]
   }
  ]
 }
