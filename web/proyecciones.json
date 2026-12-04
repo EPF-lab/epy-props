@@ -4875,6 +4875,22 @@
   },
   {
    "f": "2026-12-04",
+   "pl": "Luguentz Dort",
+   "k": "pts",
+   "m": 11.8,
+   "lo": 9.8,
+   "hi": 13.8,
+   "vs": "Atlanta Hawks",
+   "ln": 9.5,
+   "od": "-120",
+   "pr": 0.66,
+   "nota": "Sin McCollum: 28 min, 12.6 pts, 10+ 5/7, 15+ 4/7. PHI vs SG pts x1.04 (13°), ult.8 x1.21; DvP clásico 13° x1.00; tpm x0.93 (25°). EV +21% (sospechosa), mín -194. 15+ a +340: prob 0.34, EV +50%, mín +194. Cuotas del tweet, sin confirmar en Sella.",
+   "tab": [
+    "ATL|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-04",
    "pl": "Stephon Castle",
    "k": "ast",
    "m": 6.9,
