@@ -4749,7 +4749,9 @@
    "nota": "9+ en 13/20 (L10 7/10). Potenciales ~15.9, conversion 52% (L4: 19.3 pot, 72.8 pases). WAS vs PG ast x1.00 (16.o, ult 8 x0.74) aunque como equipo x1.08 (5.o). Modelo 49%, historial 65%: 56%. EV +6%; minimo -108",
    "tab": [
     "WAS|PG|ast"
-   ]
+   ],
+   "act": 12,
+   "res": "W"
   },
   {
    "f": "2026-12-03",
@@ -4765,7 +4767,9 @@
    "nota": "PA 23+ en 14/20 (L5 3/5). 0.70 PA/min x 36 min x WAS vs PG pa x1.07 (6.o); pts vs PG x1.10 (ult 8 x1.20). MIA -10.5 (riesgo de paliza). EV +16%; minimo -145",
    "tab": [
     "WAS|PG|pa"
-   ]
+   ],
+   "act": 28,
+   "res": "W"
   },
   {
    "f": "2026-12-03",
@@ -4782,7 +4786,9 @@
    "tab": [
     "CLE|PF|pts",
     "CLE|SF|pts"
-   ]
+   ],
+   "act": 16,
+   "res": "L"
   },
   {
    "f": "2026-12-04",
