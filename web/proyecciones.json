@@ -4875,6 +4875,23 @@
   },
   {
    "f": "2026-12-04",
+   "pl": "Stephon Castle",
+   "k": "pts",
+   "m": 18.8,
+   "lo": 17.0,
+   "hi": 20.5,
+   "vs": "Dallas Mavericks",
+   "ln": 16.5,
+   "od": "-110",
+   "pr": 0.6,
+   "nota": "17+ en 13/22 (17.6, 14.5 FGA); L10 9/10. Desde nov 21.7 pts/36. Con Fox, Harper, Wemby y Vassell 7/14. Vs DAL 19 y 17 (18 y 20 FGA). 0.59 pts/min x 32 min (vuelve de cadera). DAL vs PG pts x1.02 (13.o), vs SG x1.08 (6.o). DvP pagina PG 8.o x1.02. SA -8.5. Modelo 63%, historial 59%: 60%. EV +14%; minimo -133",
+   "tab": [
+    "DAL|PG|pts",
+    "DAL|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-04",
    "pl": "Tyrese Maxey",
    "k": "tpm",
    "m": 2.0,
