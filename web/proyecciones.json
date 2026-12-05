@@ -4999,6 +4999,39 @@
   },
   {
    "f": "2026-12-05",
+   "pl": "Ausar Thompson",
+   "k": "pra",
+   "m": 21.0,
+   "sd": "U",
+   "lo": 19.5,
+   "hi": 23.0,
+   "vs": "Boston Celtics",
+   "ln": 23.5,
+   "od": "-113",
+   "pr": 0.66,
+   "nota": "Sin Cade 5/6 bajo 23.5 (21.8: 21, 23, 22, 25, 19, 21); 2025-26 sin Cade 11/14 (19.0). Con Cade 25.1. BOS vs SF pra x0.99 (16.o; ult 8 x0.89), ast x0.99 (ult 8 x0.59); DvP clasico ast 30.o x0.93, pts 30.o. Mismo resultado que el U18.5 PR: no jugar las dos. Margen justo (22 y 23). Modelo 63%, historial 79%: 66%. Cuota -113. EV +24% (sospechosa); minimo -194",
+   "tab": [
+    "BOS|SF|pra"
+   ]
+  },
+  {
+   "f": "2026-12-05",
+   "pl": "Neemias Queta",
+   "k": "reb",
+   "m": 7.5,
+   "lo": 6.0,
+   "hi": 9.0,
+   "vs": "Detroit Pistons",
+   "ln": 6.5,
+   "od": "-143",
+   "pr": 0.52,
+   "nota": "7+ en solo 8/21 (prom 7.4 inflado por 22, 13 y 12; mediana 6); L3 6, 4, 5 con 21-24 min. DET vs C reb x1.21 (2.o; ult 8 x1.23; 17/27 superaron) y sin Duren, pero DvP clasico 22.o x0.99. 0.31 reb/min x 24 min. Modelo 71% (lo sube la media), historial 38%: 52%. Cuota -143. EV -12%: NO; minimo -108",
+   "tab": [
+    "DET|C|reb"
+   ]
+  },
+  {
+   "f": "2026-12-05",
    "pl": "Scoot Henderson",
    "k": "pra",
    "m": 22.5,
