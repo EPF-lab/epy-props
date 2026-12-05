@@ -4805,7 +4805,9 @@
    "tab": [
     "SAS|SF|ra",
     "SAS|PF|ra"
-   ]
+   ],
+   "act": 15,
+   "res": "W"
   },
   {
    "f": "2026-12-04",
@@ -4822,7 +4824,9 @@
    "tab": [
     "PHI|PF|pts",
     "PHI|SF|pts"
-   ]
+   ],
+   "act": 23,
+   "res": "W"
   },
   {
    "f": "2026-12-04",
@@ -4838,7 +4842,9 @@
    "nota": "Sin Brown 4/5 (7, 7, 9, 3, 9). Potenciales L5 6, 11, 12, 8, 13 (sin Brown 11.0; conversion 64%, alta: puede bajar). 11 pot x 55% = 6.0. 5+ en 7/16. ATL vs C ast x1.27 (2.o, validada; ult 8 x1.28). DvP pagina C 8.o x1.03. Vs ATL 2 y 1 (2025-26). Modelo 63%, historial 44% (80% sin Brown): 60%. EV +13%; minimo -133",
    "tab": [
     "ATL|C|ast"
-   ]
+   ],
+   "act": 9,
+   "res": "W"
   },
   {
    "f": "2026-12-04",
@@ -4854,7 +4860,9 @@
    "nota": "Sin Brown ni Wade 6/6 (9.2 pts, 28 min, 6 FGA); alineacion de hoy 4/4 (8.0). 5+ en 16/23 (L11 9/11). 0.29 pts/min x 27 min x ATL vs SG pts x1.10 (3.o; ult 8 x1.08). DvP pagina SG 16.o (neutro). Dos partidos con 0 pts. Modelo 74%, historial 70%: 70%. Cuota Sella tu Parley -121. EV +28% (sospechosa); minimo -200",
    "tab": [
     "ATL|SG|pts"
-   ]
+   ],
+   "act": 4,
+   "res": "L"
   },
   {
    "f": "2026-12-04",
@@ -4871,7 +4879,9 @@
    "tab": [
     "ATL|SG|tpm",
     "ATL|SG|3pa"
-   ]
+   ],
+   "act": 1,
+   "res": "L"
   },
   {
    "f": "2026-12-04",
@@ -4887,7 +4897,9 @@
    "nota": "Suplente desde el 7-nov, y los 7 partidos sin McCollum ya fueron saliendo de la banca: 28.3 min, 10+ en 5/7. Los 2 fallos (23-24 min) fueron noches frias (1/5 y 3/9 en tiros): los minutos bajaron porque jugo mal, no por plan. Con 28+ min 8/10 sobre 9.5. Riesgo de Copa (titulares juegan mas) descontado: P(28+ min) ~65% => 60%. PHI vs SG pts x1.04 (13.o); DvP clasico 13.o x1.00. Cuota Sella -117. EV +11%; minimo -150. 15+ a +340 no.",
    "tab": [
     "PHI|SG|pts"
-   ]
+   ],
+   "act": 3,
+   "res": "L"
   },
   {
    "f": "2026-12-04",
@@ -4904,7 +4916,9 @@
    "nota": "Under 17.5 en 14/21 (16.1); desde 15-nov 7/8 (15.3); sin McCollum 6/7 (15.1). 31 min, 0.52 PA/min, 9-12 FGA. PHI vs C pa x0.94 (24.o; ult 8 x0.91), pts x0.91 (26.o). DvP clasico pts 21.o x0.98, ast 15.o x1.00. PHI ritmo lento. Riesgo: 3 partidos de 29-31. Modelo 67%, historial 67-87%: 68%. Cuota Fliff -130 (tweet). EV +20% (sospechosa); minimo -213",
    "tab": [
     "PHI|C|pa"
-   ]
+   ],
+   "act": 12,
+   "res": "W"
   },
   {
    "f": "2026-12-04",
@@ -4921,7 +4935,9 @@
    "tab": [
     "DAL|PG|ast",
     "DAL|SG|ast"
-   ]
+   ],
+   "act": 4,
+   "res": "L"
   },
   {
    "f": "2026-12-04",
@@ -4938,7 +4954,9 @@
    "tab": [
     "DAL|PG|pts",
     "DAL|SG|pts"
-   ]
+   ],
+   "act": 14,
+   "res": "L"
   },
   {
    "f": "2026-12-04",
@@ -4958,7 +4976,9 @@
     "ATL|PG|3pa",
     "ATL|SG|tpm",
     "ATL|SG|3pa"
-   ]
+   ],
+   "act": 0,
+   "res": "W"
   }
  ]
 }
