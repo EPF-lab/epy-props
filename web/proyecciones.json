@@ -4996,6 +4996,22 @@
    "tab": [
     "BOS|SF|pr"
    ]
+  },
+  {
+   "f": "2026-12-05",
+   "pl": "Scoot Henderson",
+   "k": "pra",
+   "m": 22.5,
+   "lo": 19.5,
+   "hi": 25.5,
+   "vs": "Memphis Grizzlies",
+   "ln": 19.5,
+   "od": "-109",
+   "pr": 0.63,
+   "nota": "Sin Lillard 4 partidos: 31.5 min, 26.8 PRA, 20+ en 3/4 (31, 29, 16, 31); ultimo vs UTA 33 min, 26-3-2 = 31, 15 FGA. Con Lillard 13.7 en 23 min. Sale de la banca (titulares Morant, Cissoko, Avdija, Camara, Clingan). Jrue dudoso (hombro): si no juega, sube a ~25. MEM vs PG pra x0.98 (21.o), pts x0.99 (19.o), ast x0.94 (23.o; ult 8 x0.77); DvP clasico pts 13.o x1.01, reb 6.o x1.03, ast 14.o. Modelo 65%, historial 75%: 63%. 20+ a -109: EV +21% (sospechosa), minimo -170. O18.5 a -140: 68%, EV +17%, minimo -213.",
+   "tab": [
+    "MEM|PG|pra"
+   ]
   }
  ]
 }
