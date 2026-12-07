@@ -5086,9 +5086,9 @@
    "hi": 32.0,
    "vs": "Charlotte Hornets",
    "ln": 25.5,
-   "od": "-113",
+   "od": "-145",
    "pr": 0.67,
-   "nota": "Sin RJ 5/5 sobre 25.5 (29, 31, 34, 41, 39; 34.8 pts, 37.4 min, 25.4 FGA). Con RJ 23.8 (5/10). Temporada 10/15, mediana 29; un 0 vs MIN. 4 dias de descanso; no esta en el parte. CHO vs PF pts x0.97 (22.o), vs SF x0.93 (24.o; ult 8 x0.82); DvP clasico PF 13.o x1.01, SF 27.o x0.98. Vs CHA 2025-26: 16, 30, 13, 17 (otro rol). Coby White dudoso. TOR -5.5. Modelo 0.79 pts/min x 37 min: 66%. O25.5 a -113: EV +26% (sospechosa), minimo -203. 25+ a -180: 71%, EV +10%, minimo -245.",
+   "nota": "Sin RJ 5/5 sobre 25.5 (29, 31, 34, 41, 39; 34.8 pts, 37.4 min, 25.4 FGA). Con RJ 23.8 (5/10). Temporada 10/15, mediana 29; un 0 vs MIN. 4 dias de descanso; no esta en el parte. CHO vs PF pts x0.97 (22.o), vs SF x0.93 (24.o; ult 8 x0.82); DvP clasico PF 13.o x1.01, SF 27.o x0.98. Vs CHA 2025-26: 16, 30, 13, 17 (otro rol). TOR -5.5. Modelo 66%. Cuota en su casa -145 (antes -113): EV +13%, minimo -203.",
    "tab": [
     "CHO|PF|pts",
     "CHO|SF|pts"
