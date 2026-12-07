@@ -5062,6 +5062,23 @@
   },
   {
    "f": "2026-12-07",
+   "pl": "Matas Buzelis",
+   "k": "pts",
+   "m": 20.0,
+   "lo": 17.5,
+   "hi": 22.5,
+   "vs": "Brooklyn Nets",
+   "ln": 18.5,
+   "od": "-130",
+   "pr": 0.6,
+   "nota": "Sin Powell 21.0 pts (21, 15, 24, 22, 26, 16; 4/6 sobre 18.5; ~15 FGA). Vs BRK 18-nov: 25 pts, 5 triples. BRK vs PF pts x1.15 (1.o; 2a mitad x1.33, ult 8 x1.31), pra 2.o; vs SF pts 13.o. DvP clasico PF pts 6.o x1.03. Giddey dudoso: si no juega, ~65%. Modelo 58%, historial 67%: 60%. Cuota Sella -130. EV +6%; minimo -150.",
+   "tab": [
+    "BRK|PF|pts",
+    "BRK|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-07",
    "pl": "Scottie Barnes",
    "k": "pts",
    "m": 29.0,
