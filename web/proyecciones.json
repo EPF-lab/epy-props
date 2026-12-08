@@ -5075,7 +5075,9 @@
    "tab": [
     "BRK|PF|pts",
     "BRK|SF|pts"
-   ]
+   ],
+   "act": 8,
+   "res": "L"
   },
   {
    "f": "2026-12-07",
@@ -5092,7 +5094,9 @@
    "tab": [
     "CHO|PF|pts",
     "CHO|SF|pts"
-   ]
+   ],
+   "act": 54,
+   "res": "W"
   }
  ]
 }
