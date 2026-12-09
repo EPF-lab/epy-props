@@ -229,6 +229,12 @@ def main():
     ap.add_argument("--fecha", help="AAAA-MM-DD: preparar ese día en vez de hoy (hora de Caracas)")
     a = ap.parse_args()
     S = M.load_snap(); start, end = today_window(a.fecha); hoy = start.date().isoformat()
+    # El horario de GitHub llega con horas de retraso; el día lo lanza antes un disparador en el PC del usuario.
+    # Si el horario llega después y el día ya está hecho, no repite (no gasta créditos de The Odds API otra vez).
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not a.fecha and not a.demo and os.path.exists(OUT):
+        prev = json.load(open(OUT, encoding="utf-8"))
+        if prev.get("fecha") == hoy and prev.get("fuente") == "the-odds-api":
+            print(f"{hoy} ya se preparó ({prev.get('generado')}): el horario no lo repite."); return
     if a.solo_calificar:
         reg = load_reg(); n = calificar(reg, hoy)
         json.dump(reg, open(REG, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
