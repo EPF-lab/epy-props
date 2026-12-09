@@ -5077,7 +5077,8 @@
     "BRK|SF|pts"
    ],
    "act": 8,
-   "res": "L"
+   "res": "L",
+   "jug": true
   },
   {
    "f": "2026-12-07",
@@ -5096,7 +5097,8 @@
     "CHO|SF|pts"
    ],
    "act": 54,
-   "res": "W"
+   "res": "W",
+   "jug": true
   }
  ]
 }
