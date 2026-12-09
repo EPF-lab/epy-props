@@ -5120,14 +5120,14 @@
    "f": "2026-12-10",
    "pl": "Dejounte Murray",
    "k": "ast",
-   "m": 3.4,
-   "lo": 2.5,
-   "hi": 4.5,
+   "m": 4.0,
+   "lo": 3.0,
+   "hi": 5.0,
    "vs": "Oklahoma City Thunder",
    "ln": 3.5,
    "od": "-143",
-   "pr": 0.47,
-   "nota": "Debut con PHO tras un mes fuera (tobillo), sin confirmar; minutos inciertos. OKC vs PG ast x0,88 (28.º), últ. 8 x0,84; DvP PG 27.º. 4+ en 19/23 antes. ~47 %, EV -20 %. Cuota justa +113.",
+   "pr": 0.56,
+   "nota": "Revisado con @sacstim: base pura junto a Booker (25-26: 6,4 ast en 28 min); línea bajó de O4.5 a O3.5. Pero OKC vs PG ast x0,88 (28.º), últ. 8 x0,84 (Gillespie 2 ast vs OKC el 26-oct); debut sin confirmar, 24-28 min. ~56 %, EV -6 % a -143. Cuota justa -127.",
    "tab": [
     "OKC|PG|ast"
    ]
