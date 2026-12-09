@@ -5102,6 +5102,23 @@
   },
   {
    "f": "2026-12-10",
+   "pl": "Dillon Brooks",
+   "k": "tpm",
+   "m": 2.3,
+   "lo": 1.8,
+   "hi": 2.8,
+   "vs": "Oklahoma City Thunder",
+   "ln": 1.5,
+   "od": "-162",
+   "pr": 0.62,
+   "nota": "OKC 1.º vs SF en triples (x1,46, últ. 8 x1,76; intentos x1,24); DvP SF x1,05. 14/22 sobre 1,5 (43 % de acierto), 37/56 en 25-26, 7/8 vs OKC. ~62 %: a -162 EV ~0 %. Cuota justa -163, sin valor.",
+   "tab": [
+    "OKC|SF|tpm",
+    "OKC|SF|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-10",
    "pl": "Miles Bridges",
    "k": "tpm",
    "m": 1.9,
@@ -5109,9 +5126,9 @@
    "hi": 2.5,
    "vs": "Oklahoma City Thunder",
    "ln": 1.5,
-   "od": "-155",
+   "od": "-112",
    "pr": 0.57,
-   "nota": "OKC vs SF triples x1.46 (1.o, ult 8 x1.76), vs PF intentos x1.29 (1.o); DvP clasico PF 1.o x1.09. Pero tira poco: 32% (36/113), ult 5 intentos 5,3,5,2,4. Temporada 13/22 sobre 1.5, 2025-26 38/77. OKC sin Chet, JDub ni Wallace; PHO sin Murray ni M. Williams. Modelo 51-59%. A -155 EV -6%: minimo -133.",
+   "nota": "Sella 2+ a -112. OKC 1.º vs SF (x1,46) y vs PF en intentos (x1,29); DvP PF 1.º. 13/22 sobre 1,5; tira 32 %. ~57 %, EV ~+8 % (borde). Cuota mínima -133.",
    "tab": [
     "OKC|PF|tpm",
     "OKC|PF|3pa",
