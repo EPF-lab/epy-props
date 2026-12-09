@@ -5118,6 +5118,22 @@
   },
   {
    "f": "2026-12-10",
+   "pl": "Daniss Jenkins",
+   "k": "pts",
+   "m": 15.2,
+   "lo": 11.0,
+   "hi": 19.5,
+   "vs": "Philadelphia 76ers",
+   "ln": 15.5,
+   "od": "-115",
+   "pr": 0.43,
+   "nota": "Sella 16+ a -115. Sin Cade (rol nuevo): 14,9 pts y 16+ en 3/7 esta temporada (12/18 en 25-26). PHI vs PG x1,05 (8.º); DvP clásico 23.º. DET rotación variable. ~43 %, EV -20 %. Cuota justa +133.",
+   "tab": [
+    "PHI|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-10",
    "pl": "Dejounte Murray",
    "k": "ast",
    "m": 4.0,
@@ -5199,6 +5215,22 @@
     "CHI|SG|3pa",
     "CHI|PG|tpm",
     "CHI|PG|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-10",
+   "pl": "Joel Embiid",
+   "k": "reb",
+   "m": 9.8,
+   "lo": 7.0,
+   "hi": 12.5,
+   "vs": "Detroit Pistons",
+   "ln": 9.5,
+   "od": "-137",
+   "pr": 0.5,
+   "nota": "Sella 10+ a -137. DET vs C reb x1,19 (2.º), últ. 8 x1,17; DET sin Duren ni Reed. Pero DvP clásico 23.º; 10+ en 8/17 (4/10 últ. 10), 10/38 en 25-26. ~50 %, EV -14 %. Cuota justa +100.",
+   "tab": [
+    "DET|C|reb"
    ]
   },
   {
