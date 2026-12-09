@@ -5102,6 +5102,22 @@
   },
   {
    "f": "2026-12-10",
+   "pl": "Alperen Şengün",
+   "k": "pts",
+   "m": 24.0,
+   "lo": 19.0,
+   "hi": 29.0,
+   "vs": "Los Angeles Clippers",
+   "ln": 20.5,
+   "od": "-114",
+   "pr": 0.58,
+   "nota": "Sella. LAC vs C pts x1,16 (5.º), últ. 8 x1,02. Modelo 73 % pero 11/21 sobre 20,5 y 43 % en 25-26. ~58 %, EV +9 %. Puntos sin rol nuevo: no oficial.",
+   "tab": [
+    "LAC|C|pts"
+   ]
+  },
+  {
+   "f": "2026-12-10",
    "pl": "Dejounte Murray",
    "k": "ast",
    "m": 3.4,
@@ -5163,6 +5179,60 @@
    "nota": "Sella -130. MIL vs C P+R x1,19 (1.º), reb x1,24 (1.º), últ. 8 x1,18; DvP clásico neutral. Sin RJ: 30 min, 21,6 P+R, 20+ en 4/8. Vs MIL 30 y 25. ~58 % sin RJ: EV +2,6 %; con RJ ~52 %: EV -8 %. Cuota justa -138; oficial solo a -115 o mejor.",
    "tab": [
     "MIL|C|pr"
+   ]
+  },
+  {
+   "f": "2026-12-10",
+   "pl": "Jalen Suggs",
+   "k": "tpm",
+   "m": 1.2,
+   "sd": "U",
+   "lo": 0.5,
+   "hi": 2.0,
+   "vs": "Chicago Bulls",
+   "ln": 1.5,
+   "od": "-112",
+   "pr": 0.59,
+   "nota": "Sella. CHI vs SG triples x0,75 e intentos x0,85 (30.º), últ. 8 x0,65; DvP clásico neutral. 8/13 bajo 1,5 (L10 5/10). ~59 %, EV +12 %. Cuota mínima -144.",
+   "tab": [
+    "CHI|SG|tpm",
+    "CHI|SG|3pa",
+    "CHI|PG|tpm",
+    "CHI|PG|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-10",
+   "pl": "Josh Giddey",
+   "k": "reb",
+   "m": 8.0,
+   "lo": 6.0,
+   "hi": 10.0,
+   "vs": "Orlando Magic",
+   "ln": 6.5,
+   "od": "-115",
+   "pr": 0.61,
+   "nota": "Sella. ORL vs PG reb x1,34 (1.º), últ. 8 x1,19; DvP clásico 20.º. 10/20 sobre 6,5, L10 6/10. Probable (isquio); CHI rotación variable. ~61 %, EV +14 %. Cuota mínima -156.",
+   "tab": [
+    "ORL|PG|reb"
+   ]
+  },
+  {
+   "f": "2026-12-10",
+   "pl": "Matas Buzelis",
+   "k": "reb",
+   "m": 5.0,
+   "sd": "U",
+   "lo": 3.5,
+   "hi": 6.5,
+   "vs": "Orlando Magic",
+   "ln": 5.5,
+   "od": "-130",
+   "pr": 0.63,
+   "nota": "Sella. ORL vs SF reb x0,79 (30.º) pero vs PF x1,04 (13.º); DvP clásico SF 3.º. Sin Caleb Wilson: 5,3 reb, 8/12 bajo 5,5. ~63 %, EV +11,5 % (rebotes piden 12 %). Cuota mínima -170.",
+   "tab": [
+    "ORL|PF|reb",
+    "ORL|SF|reb"
    ]
   },
   {
