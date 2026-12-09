@@ -5099,6 +5099,42 @@
    "act": 54,
    "res": "W",
    "jug": true
+  },
+  {
+   "f": "2026-12-10",
+   "pl": "Miles Bridges",
+   "k": "tpm",
+   "m": 1.9,
+   "lo": 1.5,
+   "hi": 2.5,
+   "vs": "Oklahoma City Thunder",
+   "ln": 1.5,
+   "od": "-155",
+   "pr": 0.57,
+   "nota": "OKC vs SF triples x1.46 (1.o, ult 8 x1.76), vs PF intentos x1.29 (1.o); DvP clasico PF 1.o x1.09. Pero tira poco: 32% (36/113), ult 5 intentos 5,3,5,2,4. Temporada 13/22 sobre 1.5, 2025-26 38/77. OKC sin Chet, JDub ni Wallace; PHO sin Murray ni M. Williams. Modelo 51-59%. A -155 EV -6%: minimo -133.",
+   "tab": [
+    "OKC|PF|tpm",
+    "OKC|PF|3pa",
+    "OKC|SF|tpm",
+    "OKC|SF|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-10",
+   "pl": "Trae Young",
+   "k": "tpm",
+   "m": 2.5,
+   "lo": 2.0,
+   "hi": 3.0,
+   "vs": "Indiana Pacers",
+   "ln": 2.5,
+   "od": "122",
+   "pr": 0.49,
+   "nota": "IND vs PG triples x1.44 (1.o), intentos x1.16 (1.o) pero ult 8 x1.13; DvP clasico PG 15.o x0.99. Temporada 11/23 sobre 2.5 (54/151, 36%), ult 5: 1,4,5,3,2. 33 min, ~6.8 intentos proyectados. Vs IND 11-nov: 3/8. Modelo 51%, sin tabla 38%. Cuota +122: EV ~+9%, justa +104. Cuota positiva: no pasa la compuerta.",
+   "tab": [
+    "IND|PG|tpm",
+    "IND|PG|3pa"
+   ]
   }
  ]
 }
