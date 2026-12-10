@@ -5482,6 +5482,22 @@
   {
    "f": "2026-12-10",
    "pl": "Zion Williamson",
+   "k": "ast",
+   "m": 3.7,
+   "lo": 2.5,
+   "hi": 5.0,
+   "vs": "Brooklyn Nets",
+   "ln": 3.5,
+   "od": "-130",
+   "pr": 0.48,
+   "nota": "Pick de X, Sella -130. Temporada 4+ en 8/21 (prom 3,0); sin Dejounte (desde el 11-nov) 5/10; últimos 4: 5, 5, 5, 3 (el técnico quiere darle más balón). BRK vs PF ast x1,15 (5.º) pero últ. 8 x1,00; DvP PF 6.º. Vs BRK: 2 y 2. NOP rotación variable. ~48 %: EV -15 %. Cuota justa +108. Su línea de puntos (O22.5) tenía más valor.",
+   "tab": [
+    "BRK|PF|ast"
+   ]
+  },
+  {
+   "f": "2026-12-10",
+   "pl": "Zion Williamson",
    "k": "pts",
    "m": 24.5,
    "lo": 19.5,
