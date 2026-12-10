@@ -961,7 +961,7 @@ $("#aap").innerHTML=`<thead><tr><th>Jugador</th><th>Canastas</th><th>% asistidas
 if(!OO)ooLoad().then(()=>{if(AAE===t)aaPl()})}
 /*ROE*/
 /*DL*/ // Enlaces directos (10-dic). Ej.: ?j=Scoot Henderson&k=pts&vs=DAL&l=14.5&n=10&sin=Damian Lillard · ?t=oo&eq=POR&fuera=Lillard,Holiday&en=Morant · ?t=mx&eq=UTA&pos=SG&st=pts · con &cap=1 abre la tarjeta para captura (la usa /post)
-function capEl(html,tit,sub){const lg=$(".lg")?$(".lg").src:"";document.body.insertAdjacentHTML("beforeend",`<div class="capo" id="capo" role="dialog" aria-label="Captura"><button class="capx" type="button" aria-label="Cerrar">×</button><div class="capc"><div><h2 style="margin:0;font-size:24px;font-weight:750;letter-spacing:-.02em">${tit}</h2>${sub?`<div class="hint" style="margin-top:4px">${sub}</div>`:""}</div>${html}<div class="capb">${lg?`<img src="${lg}" alt="">`:""}<span><b>El Profe Yenkins</b><small>epf-lab.github.io/epy-props</small></span></div></div></div>`);const o=$("#capo");$("#capo .capx").onclick=()=>o.parentNode.removeChild(o)}
+function capEl(html,tit,sub){const lg=$(".lg")?$(".lg").src:"";document.body.insertAdjacentHTML("beforeend",`<div class="capo" id="capo" role="dialog" aria-label="Captura"><button class="capx" type="button" aria-label="Cerrar">×</button><div class="capc"><div><h2 style="margin:0;font-size:24px;font-weight:750;letter-spacing:-.02em">${tit}</h2>${sub?`<div class="hint" style="margin-top:4px">${sub}</div>`:""}</div>${html}<div class="capb">${lg?`<img src="${lg}" alt="">`:""}<span><b>El Profe Yenkins</b><small>epf-lab.github.io/epy-props</small></span></div></div></div>`);const o=$("#capo");$$("#capo img").forEach(i=>i.loading="eager");$("#capo .capx").onclick=()=>o.parentNode.removeChild(o)}
 async function deepLink(){const q=new URLSearchParams(location.search);if(!q.get("j")&&!q.get("t"))return;const cap=q.get("cap")==="1";if(cap)document.body.classList.add("capmode");
 const tm=v=>{if(!v)return null;const u=v.toUpperCase();return Object.keys(D.teams).find(t=>t===v||D.teams[t][1]===u||normKey(t)===normKey(v))||null},pl=v=>PL.find(p=>normKey(p[0])===normKey(v||""));
 if(q.get("j")){const p0=pl(q.get("j"));if(!p0)return;S.p=p0;$("#pl").value=p0[0];const op=tm(q.get("vs"));if(op){$("#op").value=op;S.op=op}tab("calc");render();
@@ -1117,7 +1117,7 @@ ${an?`<p class="why" style="margin:4px 0 0">Proyección EPY: <b>${f1(an.m)} ${CO
 <div class="capb">${lg?`<img src="${lg}" alt="">`:""}<span><b>El Profe Yenkins</b><small>t.me/elprofeyenkins</small></span></div></div>
 <p class="hint caph">Haz tu captura (Windows: Win + Shift + S) y toca × para volver.</p></div>`);
 const close=()=>{const o=$("#capo");if(o)o.remove();removeEventListener("keydown",esc)},esc=e=>{if(e.key==="Escape")close()};
-$("#capo .capx").onclick=close;addEventListener("keydown",esc)}
+$("#capo .capx").onclick=close;addEventListener("keydown",esc);$$("#capo img").forEach(i=>i.loading="eager")}
 /*CAPE*/
 function detRender(){const d=DT,el=$("#dtc");if(!el)return;
 if(!HIST){el.innerHTML='<div class="panel" style="margin:0"><b>Todavía no hay historial cargado</b><p class="hint" style="margin:6px 0 10px">1) En tu computadora corre <code>py fetch_gamelogs.py</code> (está en la carpeta de scripts). 2) Carga aquí el archivo <code>historial.json</code> que crea.</p><label class="btn s lf">Cargar historial.json<input type="file" id="hf" accept=".json,application/json" hidden></label><p class="hint" id="hm" style="margin:8px 0 0"></p></div>';["#dsm","#dHw","#dAw"].forEach(q=>$(q).textContent="");return}
