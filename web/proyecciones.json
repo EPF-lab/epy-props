@@ -5477,7 +5477,8 @@
    "nota": "15+ a -130. Rol nuevo: sin Lillard ni Holiday (Sharpe también fuera). Sin Lillard 15+ en 4/5 (18, 20, 11, 26, 15); por minutos en cancha sin Lillard ~19 por 36: ~17,7 en 33 min. DAL vs PG pts x1,03 (12.º), DvP 6.º. On/Off (método validado): 0,69 → suma. Riesgo sin validar: con Morant en cancha su USG cae a 17,9 % (61 min); el 5-dic, mismo escenario, 15 pts. ~63 %: EV +11,5 %. Cuota justa -170; oficial hasta -140. (16+ a -106: ~58 %, EV +12,7 %.)",
    "tab": [
     "DAL|PG|pts"
-   ]
+   ],
+   "jug": true
   },
   {
    "f": "2026-12-10",
