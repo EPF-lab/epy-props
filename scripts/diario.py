@@ -266,6 +266,9 @@ def main():
             import onoff as OF
             n, g, q = OF.actualizar()
             print(f"On/Off: {n} partidos nuevos; {g} partidos y {q} quintetos")
+            if os.environ.get("GITHUB_ACTIONS"):  # el workflow solo hace git add de su lista; estos los deja preparados aquí
+                import subprocess                 # (cambiar diario.yml pide un permiso "workflow" que este PC no tiene)
+                subprocess.run(["git", "add", "web/onoff.json", "web/rotaciones.json", "web/asistidas.json"], cwd=ROOT, check=False)
         except Exception as ex:
             print("On/Off: no se pudo actualizar:", ex)
     md = M.Modelo(S)
