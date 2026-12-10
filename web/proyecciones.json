@@ -5216,6 +5216,23 @@
   },
   {
    "f": "2026-12-10",
+   "pl": "Collin Sexton",
+   "k": "pts",
+   "m": 12.5,
+   "lo": 9.0,
+   "hi": 16.0,
+   "vs": "Utah Jazz",
+   "ln": 13.5,
+   "od": "-114",
+   "pr": 0.43,
+   "nota": "Sin Luka: 21 y 17 pts (21-24 min), pero Grimes absorbe 32-38 min. 5/22 sobre 13.5; vs UTA 0/3 (13,12,12); ult. 5: 12,6 min. UTA 9.º vs SG (x1,05), DvP 4.º. On/Off 12,4 en 22 min. EV -18 %; over pide +148. Pasar.",
+   "tab": [
+    "UTA|SG|pts",
+    "UTA|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-10",
    "pl": "Daniss Jenkins",
    "k": "pts",
    "m": 15.2,
