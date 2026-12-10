@@ -5118,6 +5118,22 @@
   },
   {
    "f": "2026-12-10",
+   "pl": "Ausar Thompson",
+   "k": "ra",
+   "m": 13.6,
+   "lo": 10.5,
+   "hi": 17.0,
+   "vs": "Philadelphia 76ers",
+   "ln": 13.5,
+   "od": "-130",
+   "pr": 0.5,
+   "nota": "Pick de X, Sella -130. Fuera Cade, Duren (casi toda la temporada), Green y Reed. Sin Cade: 14+ en 3/7 (11, 17, 10, 14, 9, 10, 23; prom 13,4). Temporada 11/21; vs PHI 20 el 4-nov. PHI vs SF reb x1,00 (15.º), ast x0,89 (23.º); vs PF ast x0,88; DvP SF reb 13.º, ast 8.º. Embiid juega. DET rotación variable. ~50 %: EV -12 %. Cuota justa -100.",
+   "tab": [
+    "PHI|SF|ra"
+   ]
+  },
+  {
+   "f": "2026-12-10",
    "pl": "Brandon Ingram",
    "k": "pts",
    "m": 19.6,
