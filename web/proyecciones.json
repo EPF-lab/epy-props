@@ -5143,7 +5143,7 @@
    "ln": 22.5,
    "od": "-114",
    "pr": 0.6,
-   "nota": "Pick de PropsMadness, Sella -114. Rol nuevo: sin LaMelo (y Edwards fuera desde octubre). Sin LaMelo: 23+ PRA en 5/5 (24, 23, 29, 37, 26; prom 27,8) con 22-28 min; con LaMelo 3/19. SAC vs PG PRA x1,04 (8.º); SAC sin LaVine ni Simmons. Riesgo: suplente, minutos 22-28; vuelve McDaniels. ~60 %: EV +12,6 %. Cuota justa -150; oficial hasta -125.",
+   "nota": "Pick de PropsMadness, Sella -114. Rol nuevo: sin LaMelo (y Edwards fuera desde octubre). Sin LaMelo: 23+ PRA en 5/5 (24, 23, 29, 37, 26; prom 27,8) con 22-28 min; con LaMelo 3/19. SAC vs PG PRA x1,04 (8.º); SAC sin LaVine ni Simmons. Riesgo: suplente, minutos 22-28; vuelve McDaniels. ~60 %: EV +12,6 %. Cuota justa -150; oficial hasta -125. On/Off por minutos: sin Ball, Edwards ni Clark 34,9 PRA por 36 (295 min) → ~24,3 en 25 min (~59 %): lo confirma. Minutos últ. 5: 28 25 22 24 28.",
    "tab": [
     "SAC|PG|pra"
    ]
@@ -5184,14 +5184,14 @@
    "f": "2026-12-10",
    "pl": "Coby White",
    "k": "pts",
-   "m": 21.5,
+   "m": 22.0,
    "lo": 17.5,
    "hi": 25.5,
    "vs": "New York Knicks",
    "ln": 19.5,
    "od": "-104",
-   "pr": 0.57,
-   "nota": "Sella -104 (antes -106). Sella -106. Rol nuevo: segunda opción con minutos completos (30-31 en 5 seguidos) tras la restricción, sin Knueppel. Con 27+ min y Miller y Reid: 5/5 (21, 37, 32, 25, 20) con 18-22 FGA; con Schroder de vuelta 20 pts y 22 FGA. Rival malo: NYK vs PG pts x0,94 (25.º), DvP 28.º. Anunoby dudoso. ~57 %: EV +11 %. Cuota justa -133; oficial hasta -112.",
+   "pr": 0.6,
+   "nota": "Sella -104 (antes -106). Sella -106. Rol nuevo: segunda opción con minutos completos (30-31 en 5 seguidos) tras la restricción, sin Knueppel. Con 27+ min y Miller y Reid: 5/5 (21, 37, 32, 25, 20) con 18-22 FGA; con Schroder de vuelta 20 pts y 22 FGA. Rival malo: NYK vs PG pts x0,94 (25.º), DvP 28.º. Anunoby dudoso. ~57 %: EV +11 %. Cuota justa -133; oficial hasta -112. On/Off por minutos: USG 32,6 %, 26,3 pts por 36 (333 min) → ~22 en 30 min; Schroder no comparte cancha con él (escalonados). Minutos últ. 5: 31 30 31 31 25. Sube a ~60 %: EV +17,7 %. Oficial hasta -125.",
    "tab": [
     "NYK|PG|pts"
    ]
@@ -5281,14 +5281,14 @@
    "f": "2026-12-10",
    "pl": "Franz Wagner",
    "k": "ra",
-   "m": 15.3,
+   "m": 15.6,
    "lo": 12.0,
    "hi": 18.5,
    "vs": "Chicago Bulls",
    "ln": 13.5,
    "od": "-114",
-   "pr": 0.6,
-   "nota": "Sella -114 (antes -112). Pick de X a -112 (FD). Sin Paolo: 14+ en 13/19 (15,3); con Suggs de vuelta y sin Paolo 8/11 (15,9), pero últimos 7: 4/7 (13,7; ast bajaron a 6,4). CHI vs SF reb x1,11 (5.º) y ast x1,11 (6.º), DvP SF reb 1.º y ast 8.º; 2.ª mitad reb x0,97, últ. 8 ast x1,13. CHI ritmo alto; Giddey probable. 36 min. ~60 %: EV +13 %. Cuota justa -150; oficial hasta -125.",
+   "pr": 0.62,
+   "nota": "Sella -114 (antes -112). Pick de X a -112 (FD). Sin Paolo: 14+ en 13/19 (15,3); con Suggs de vuelta y sin Paolo 8/11 (15,9), pero últimos 7: 4/7 (13,7; ast bajaron a 6,4). CHI vs SF reb x1,11 (5.º) y ast x1,11 (6.º), DvP SF reb 1.º y ast 8.º; 2.ª mitad reb x0,97, últ. 8 ast x1,13. CHI ritmo alto; Giddey probable. 36 min. ~60 %: EV +13 %. Cuota justa -150; oficial hasta -125. On/Off por minutos: sin Paolo y con Suggs en cancha 15,6 R+A por 36 (261 min) → ~15,6 en 36 min; minutos últ. 5: 37 37 37 30 38. CHI concede pocas canastas asistidas (26.º), leve freno a sus ast. Sube a ~62 %: EV +16,4 %. Oficial hasta -135.",
    "tab": [
     "CHI|SF|ra"
    ]
@@ -5450,14 +5450,14 @@
    "f": "2026-12-10",
    "pl": "Scoot Henderson",
    "k": "pts",
-   "m": 17.7,
+   "m": 17.0,
    "lo": 14.0,
    "hi": 21.5,
    "vs": "Dallas Mavericks",
    "ln": 15.5,
    "od": "-106",
-   "pr": 0.58,
-   "nota": "Sella 16+ a -106 (el 15+ se retiró). Rol nuevo: sin Lillard ni Holiday (Sharpe también fuera). Por minutos en cancha sin Lillard (387 min) sube su uso y anota ~19 por 36: ~17,7 en 33 min. Sin Lillard por partidos: 16+ en 3/5 (18, 20, 11, 26, 15). DAL vs PG pts x1,03 (12.º), DvP 6.º; vs SG x1,06. ~58 %: EV +12,7 %. Cuota justa -138; oficial hasta -116.",
+   "pr": 0.55,
+   "nota": "Sella 16+ a -106 (el 15+ se retiró). Rol nuevo: sin Lillard ni Holiday (Sharpe también fuera). Por minutos en cancha sin Lillard (387 min) sube su uso y anota ~19 por 36: ~17,7 en 33 min. Sin Lillard por partidos: 16+ en 3/5 (18, 20, 11, 26, 15). DAL vs PG pts x1,03 (12.º), DvP 6.º; vs SG x1,06. ~58 %: EV +12,7 %. Cuota justa -138; oficial hasta -116. On/Off por minutos (ESPN): con Morant en cancha su USG cae a 17,9 % y anota 14,1 por 36 (61 min); sin Morant 20,6 por 36. Sin Holiday compartirá más minutos con Morant (22 de 34 el 5-dic, 15 pts): ~15-17 pts. Baja a ~55 %: EV +6,9 %. Oficial hasta -104.",
    "tab": [
     "DAL|PG|pts"
    ]
