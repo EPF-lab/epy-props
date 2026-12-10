@@ -5134,6 +5134,23 @@
   },
   {
    "f": "2026-12-10",
+   "pl": "Austin Reaves",
+   "k": "pts",
+   "m": 27.5,
+   "lo": 22.0,
+   "hi": 33.0,
+   "vs": "Utah Jazz",
+   "ln": 29.5,
+   "od": "-106",
+   "pr": 0.42,
+   "nota": "Pick de @ThePropAnt, -106. Luka fuera: rol de primera opción. Sin Luka en cancha (223 min) su USG sube a 31,6 % y tira 18,3 FGA por 36, pero anota 23,9 por 36, igual que con Luka: la eficiencia cae. Sin Luka esta temporada: 43 (37 min) y 16 (31 min); 25-26 con minutos completos 51, 41, 28, 44, 36 (otro equipo). UTA vs SG pts x1,05 (9.º), vs PG x1,07 (7.º); DvP clásico SG 3.º y PG 1.º. UTA sin Markkanen ni Jaren Jackson: riesgo de paliza y menos minutos. On/Off 0,28 → resta. ~42 %: EV -18 %. Cuota justa +138. No oficial. 27+ sería ~55 %.",
+   "tab": [
+    "UTA|SG|pts",
+    "UTA|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-10",
    "pl": "Bones Hyland",
    "k": "pra",
    "m": 26.5,
