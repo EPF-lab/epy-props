@@ -5215,6 +5215,22 @@
   {
    "f": "2026-12-10",
    "pl": "Dillon Brooks",
+   "k": "pts",
+   "m": 17.5,
+   "lo": 14.0,
+   "hi": 21.0,
+   "vs": "Oklahoma City Thunder",
+   "ln": 15.5,
+   "od": "-108",
+   "pr": 0.57,
+   "nota": "Pick de @PeakyProps a -108. OKC vs SF pts x1,13 (2.º; 2.ª mitad x1,31, últ. 8 x1,29, con OKC sin Holmgren, J. Williams ni Wallace), pero DvP clásico 28.º. Con 25+ min 9/19 (prom 17,2); vs OKC 16+ en 7/8 (16, 22, 23, 19 las últimas). Sin Green: 20 y 32 (14 y 24 FGA); debuta Murray. ~57 %: EV +10 %. Cuota justa -133; EV 8 % hasta -112. Sin rol nuevo por bajas: no oficial.",
+   "tab": [
+    "OKC|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-10",
+   "pl": "Dillon Brooks",
    "k": "tpm",
    "m": 2.4,
    "lo": 1.8,
