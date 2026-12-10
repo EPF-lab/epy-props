@@ -169,6 +169,7 @@ body.so .ov{opacity:1;pointer-events:auto}body.so #psh{transform:none}
 .mf summary{cursor:pointer;color:var(--acc);font-weight:600;margin:2px 0 10px}
 </style><style id="liquid-glass">
 [hidden]{display:none!important}
+body.capmode .capx,body.capmode .caph,body.capmode .capc .tbr{display:none!important}body.capmode .capo{justify-content:center}
 .capo{position:fixed;inset:0;z-index:60;overflow:auto;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:10px;padding:16px;background:radial-gradient(60vw 60vh at -5% 0%,var(--glow-1),transparent 70%),radial-gradient(50vw 55vh at 105% 15%,var(--glow-2),transparent 70%),radial-gradient(55vw 50vh at 85% 105%,var(--glow-3),transparent 70%),var(--bg)}
 .capc{width:min(560px,100%);display:grid;gap:12px;padding:20px;border-radius:28px;background:var(--glass-strong);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--glass-edge);box-shadow:inset 0 1px 0 var(--glass-hi),var(--glass-shadow)}
 .capc .kv{margin:0}.caphit{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-radius:18px;background:var(--fill);border:1px solid var(--glass-edge);box-shadow:inset 0 1px 0 var(--glass-hi)}.caphit small{display:block;color:var(--muted);font-size:12px;margin-bottom:2px}.caphit b{font-size:22px;font-weight:750;letter-spacing:-.02em}.caphit .chip{font-size:14px;padding:6px 12px}.caphit .capctx{margin:3px 0 0;font-size:12px}
@@ -959,6 +960,33 @@ $("#aapw").hidden=false;$("#aapt").textContent=`${t}: cuánto depende cada jugad
 $("#aap").innerHTML=`<thead><tr><th>Jugador</th><th>Canastas</th><th>% asistidas</th><th>% creadas solo</th></tr></thead><tbody>${ids.map(a=>{const x=P[a],p=x.a/x.c;return`<tr><td><b>${nm(a)}</b></td><td>${x.c}</td><td>${f1(p*100)}%</td><td>${f1((1-p)*100)}%</td></tr>`}).join("")}</tbody>`;
 if(!OO)ooLoad().then(()=>{if(AAE===t)aaPl()})}
 /*ROE*/
+/*DL*/ // Enlaces directos (10-dic). Ej.: ?j=Scoot Henderson&k=pts&vs=DAL&l=14.5&n=10&sin=Damian Lillard · ?t=oo&eq=POR&fuera=Lillard,Holiday&en=Morant · ?t=mx&eq=UTA&pos=SG&st=pts · con &cap=1 abre la tarjeta para captura (la usa /post)
+function capEl(html,tit,sub){const lg=$(".lg")?$(".lg").src:"";document.body.insertAdjacentHTML("beforeend",`<div class="capo" id="capo" role="dialog" aria-label="Captura"><button class="capx" type="button" aria-label="Cerrar">×</button><div class="capc"><div><h2 style="margin:0;font-size:24px;font-weight:750;letter-spacing:-.02em">${tit}</h2>${sub?`<div class="hint" style="margin-top:4px">${sub}</div>`:""}</div>${html}<div class="capb">${lg?`<img src="${lg}" alt="">`:""}<span><b>El Profe Yenkins</b><small>epf-lab.github.io/epy-props</small></span></div></div></div>`);const o=$("#capo");$("#capo .capx").onclick=()=>o.parentNode.removeChild(o)}
+async function deepLink(){const q=new URLSearchParams(location.search);if(!q.get("j")&&!q.get("t"))return;const cap=q.get("cap")==="1";if(cap)document.body.classList.add("capmode");
+const tm=v=>{if(!v)return null;const u=v.toUpperCase();return Object.keys(D.teams).find(t=>t===v||D.teams[t][1]===u||normKey(t)===normKey(v))||null},pl=v=>PL.find(p=>normKey(p[0])===normKey(v||""));
+if(q.get("j")){const p0=pl(q.get("j"));if(!p0)return;S.p=p0;$("#pl").value=p0[0];const op=tm(q.get("vs"));if(op){$("#op").value=op;S.op=op}tab("calc");render();
+const k=q.get("k")||"pts",card=$(`#cards .card[data-s="${k}"]`);if(!card)return;const l=q.get("l");if(l)card.querySelector(".ln").value=l.replace(".",",");openCalcDet(k,card);
+const n=q.get("n");if(n){DT.N=n==="all"?"all":+n;$$("#dN button").forEach(z=>z.classList.toggle("on",z.dataset.n===n))}
+const mt=pl(q.get("sin")||q.get("con"));if(mt&&$("#dMt").querySelector(`option[value="${mt[10]}"]`)){$("#dMt").value=mt[10];$("#dMw").value=q.get("sin")?"sin":"con";DT.mate=String(mt[10]);DT.mw=$("#dMw").value}
+if(q.get("riv")==="1"){$("#dRv").value=1;DT.onlyRival=1}if(q.get("mn")){DT.mn=+q.get("mn")}
+detRender();if(cap){capOpen();const c=$("#capo .capc .chip"),od=q.get("od");if(c&&od)c.insertAdjacentHTML("afterend",` <span class="chip" style="margin-top:6px">Cuota ${od.replace(/^(\d)/,"+$1")}${q.get("u")?" · "+q.get("u")+(q.get("u")==="1"?" unidad":" unidades"):""}</span>`)}return}
+const t=q.get("t");
+if(t==="oo"){tab("oo");await ooOpen();const eq=(q.get("eq")||"").toUpperCase();if(OO&&OO.t[eq]){$("#oot").value=eq;for(const k in OOF)delete OOF[k]}
+const pick=(s,v)=>(s||"").split(",").map(x=>x.trim()).filter(Boolean).forEach(nm=>{const id=Object.keys(OO.n).find(a=>OO.e[a]===$("#oot").value&&normKey(OO.n[a]).includes(normKey(nm)));if(id)OOF[id]=v});
+pick(q.get("en"),1);pick(q.get("fuera"),-1);if(q.get("ord"))$("#oos").value=q.get("ord");ooDraw();
+if(cap){const sol=q.get("solo"),tb=$("#ootb").cloneNode(true),quita=n=>n.parentNode.removeChild(n);if(sol){const ns=sol.split(",").map(normKey);[...tb.querySelectorAll("tbody tr")].forEach(r=>{if(!ns.some(x=>normKey(r.cells[0].textContent).includes(x)))quita(r)})}
+const cols=(q.get("cols")||"MIN,USG%,PTS,REB,AST,3PM,PRA").toUpperCase().split(","),ths=[...tb.querySelectorAll("thead th")].map(h=>h.textContent.trim().toUpperCase()),fuera=ths.map((h,i)=>i&&!cols.includes(h)?i:-1).filter(i=>i>0).reverse();
+[...tb.querySelectorAll("tr")].forEach(r=>fuera.forEach(i=>{if(r.cells[i])quita(r.cells[i])}));
+capEl(`<div class="tw">${tb.outerHTML}</div><p class="hint" style="margin:0">Por 36 minutos en cancha. En color, el cambio frente a toda la temporada.</p>`,"On/Off · "+$("#oot").value,$("#oof").textContent.replace(" · Quitar",""))}return}
+if(t==="mx"){tab("mx");const eq=(q.get("eq")||"").toUpperCase();if(DF&&DF.eq){mxTab();if(eq)$("#xt").value=eq;if(q.get("pos"))$("#xp").value=q.get("pos").toUpperCase();if(q.get("st"))$("#xs").value=q.get("st");mxTab();
+if(cap){const w=document.createElement("div"),nf=+(q.get("filas")||10);w.innerHTML=$("#xo").innerHTML;w.querySelectorAll("tbody").forEach(b=>{const rs=[...b.rows];rs.slice(0,-1).forEach((r,i)=>{if(i>=nf&&!/total/i.test(r.textContent))b.removeChild(r)})});
+const pj=q.get("j2");if(pj)w.querySelectorAll("tbody tr").forEach(r=>{if(normKey(r.textContent).includes(normKey(pj)))r.style.background="color-mix(in srgb,var(--tint) 22%,transparent)"});
+capEl(w.innerHTML+(nf<99?`<p class="hint" style="margin:0">Últimos ${nf} casos; el total y el factor son de toda la temporada.</p>`:""),`${eq} contra ${POSN[$("#xp").value]||$("#xp").value}`,`${$("#xs").selectedOptions[0].text} · tabla de defensas de EPY`)}}return}
+if(t==="rc"){tab("rc");if(!ANA)return;ofiRC();const d=q.get("d")||today(),L=RC.filter(e=>e.d===d),A=RC.filter(e=>e.d<=d&&e.rs),cu=x=>x.filter(e=>e.rs==="W").length+"-"+x.filter(e=>e.rs==="L").length,pf=x=>x.reduce((s,e)=>s+(e.rs?rcPf(e):0),0);
+if(cap)capEl(`<div class="lp">${L.map(ofRow).join("")||'<p class="hint">Sin jugadas oficiales ese día.</p>'}</div><div class="kv" style="margin:0"><span>Resultado del día</span><b class="${pf(L)>0?"pos":pf(L)<0?"neg":""}">${cu(L)} · ${su(pf(L))}</b><span>Récord oficial acumulado</span><b class="${pf(A)>0?"pos":"neg"}">${cu(A)} · ${su(pf(A))}</b></div>`,"Resultados del "+d.split("-").reverse().slice(0,2).join("/"),"Jugadas oficiales · 1 unidad por jugada");return}
+if(t&&$("#"+t))tab(t)}
+/*DLE*/
+
 
 
 
@@ -1160,7 +1188,7 @@ try{const r=await fetch("diario.json",{cache:"no-store"});if(r.ok){DY=await r.js
 try{const r=await fetch("movimientos.json");if(r.ok){MOV=await r.json();if(!$("#pk").hidden)picks()}}catch(e){}
 try{const r=await fetch("defensas.json",{cache:"no-store"});if(r.ok){DF=await r.json();if(!$("#pk").hidden)picks();try{mxTab()}catch(e){}if(!$("#sg").hidden)senales()}}catch(e){}
 try{const r=await fetch("registro.json",{cache:"no-store"});if(r.ok){MDL=await r.json();mdlRender();if(!$("#pk").hidden)picks()}}catch(e){}
-try{const r=await fetch("historial.json",{cache:"no-store"});if(r.ok){const h=await r.json();if(h&&h.v===1&&(!HIST||String(h.asof||"")>=String(HIST.asof||"")))HIST=h}}catch(e){} /* el publicado (con la temporada nueva) gana al guardado en el navegador si es más reciente */})();
+try{const r=await fetch("historial.json",{cache:"no-store"});if(r.ok){const h=await r.json();if(h&&h.v===1&&(!HIST||String(h.asof||"")>=String(HIST.asof||"")))HIST=h}}catch(e){} /* el publicado (con la temporada nueva) gana al guardado en el navegador si es más reciente */try{await deepLink()}catch(e){console.error(e)}})();
 </script>
 <script>
 /* ---------- Pestaña Partidos: enfrentamiento, plantillas y gráfico por jugador ---------- */
