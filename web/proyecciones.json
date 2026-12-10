@@ -5311,6 +5311,22 @@
   },
   {
    "f": "2026-12-10",
+   "pl": "Jalen Green",
+   "k": "pts",
+   "m": 14.2,
+   "lo": 10.5,
+   "hi": 18.0,
+   "vs": "Brooklyn Nets",
+   "ln": 13.5,
+   "od": "-114",
+   "pr": 0.53,
+   "nota": "Pick de X, Sella -114. Temporada 14+ en 10/21 (prom 13,8 en 27 min); debut en NOP: 19 pts en 28 min desde el banco (12 FGA). BRK vs SG pts x1,06 (7.º), DvP 12.º. Mathurin dudoso (si falta, más tiros). NOP rotación variable. ~53 %: EV -1 %. Cuota justa -113. Sin rol nuevo por bajas: no oficial.",
+   "tab": [
+    "BRK|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-10",
    "pl": "Jalen Suggs",
    "k": "tpm",
    "m": 1.3,
