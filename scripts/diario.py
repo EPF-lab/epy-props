@@ -262,6 +262,12 @@ def main():
             print(f"Tiros: {n} partidos nuevos; {g} partidos y {k} tiros")
         except Exception as ex:
             print("Tiros: no se pudieron actualizar:", ex)
+        try:                                      # On/Off por minutos en cancha y USG% (web/onoff.json, ESPN)
+            import onoff as OF
+            n, g, q = OF.actualizar()
+            print(f"On/Off: {n} partidos nuevos; {g} partidos y {q} quintetos")
+        except Exception as ex:
+            print("On/Off: no se pudo actualizar:", ex)
     md = M.Modelo(S)
     data = {"v": 1, "fecha": hoy, "generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "fuente": "demo" if a.demo else "the-odds-api", "juegos": [], "lineas": {}, "creditos": None, "nota": ""}
