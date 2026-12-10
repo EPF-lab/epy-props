@@ -5321,6 +5321,22 @@
   {
    "f": "2026-12-10",
    "pl": "Scoot Henderson",
+   "k": "pra",
+   "m": 24.5,
+   "lo": 20.0,
+   "hi": 29.0,
+   "vs": "Dallas Mavericks",
+   "ln": 24.5,
+   "od": "+170",
+   "pr": 0.42,
+   "nota": "Sella +170. Sin Lillard ni Holiday: 25+ PRA 3/5 (31, 29, 16, 31, 21), con Morant 2/4. Reb 4,0 y ast 3,6: depende de ~18 pts. DAL vs PG reb x1,18 (4.º), DvP 1.º; ast PG x0,96 (19.º) ajustada pero DvP 6.º; como SG: ast x1,20 (3.º), reb x0,91 (27.º). ~42 %: EV +13 %. Cuota justa +138. Cuota positiva: no oficial.",
+   "tab": [
+    "DAL|PG|pra"
+   ]
+  },
+  {
+   "f": "2026-12-10",
+   "pl": "Scoot Henderson",
    "k": "pts",
    "m": 17.0,
    "lo": 13.5,
