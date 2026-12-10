@@ -5118,6 +5118,22 @@
   },
   {
    "f": "2026-12-10",
+   "pl": "Brandon Ingram",
+   "k": "pts",
+   "m": 19.6,
+   "lo": 16.0,
+   "hi": 23.5,
+   "vs": "Houston Rockets",
+   "ln": 19.5,
+   "od": "-118",
+   "pr": 0.51,
+   "nota": "Pick de X, Sella -118. En LAC 1/6 sobre 19,5 (16, 18, 15, 8, 18, 35): 17 FGA por partido pero 39 % en tiros de campo. HOU vs SF x1,04 (15.º; últ. 8 x1,15), DvP 20.º: neutral. Vs HOU el 23-nov: 16 con 6/18. 25-26 (TOR) 45/77. LAC rotación variable. ~51 %: EV -6 %. Cuota justa -104.",
+   "tab": [
+    "HOU|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-10",
    "pl": "Coby White",
    "k": "ast",
    "m": 4.0,
