@@ -5118,6 +5118,22 @@
   },
   {
    "f": "2026-12-10",
+   "pl": "Coby White",
+   "k": "ast",
+   "m": 4.0,
+   "lo": 3.0,
+   "hi": 5.0,
+   "vs": "New York Knicks",
+   "ln": 3.5,
+   "od": "-141",
+   "pr": 0.53,
+   "nota": "Pick de @sacstim, Sella -141. NYK frena a los bases en asistencias: tabla x0,94 (24.º), DvP 28.º; solo últ. 8 x1,10. Con 25+ min 5/8 (prom 4,2); últimos 4 con 30+ min: 4, 2, 4, 3; con Schroder de vuelta, 3. Knueppel fuera. ~53 %: EV -9 %. Cuota justa -113.",
+   "tab": [
+    "NYK|PG|ast"
+   ]
+  },
+  {
+   "f": "2026-12-10",
    "pl": "Daniss Jenkins",
    "k": "pts",
    "m": 15.2,
