@@ -5114,7 +5114,9 @@
    "nota": "Sella. LAC vs C pts x1,16 (5.º), últ. 8 x1,02. Modelo 73 % pero 11/21 sobre 20,5 y 43 % en 25-26. ~58 %, EV +9 %. Puntos sin rol nuevo: no oficial.",
    "tab": [
     "LAC|C|pts"
-   ]
+   ],
+   "act": 21,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5130,7 +5132,9 @@
    "nota": "Pick de X, Sella -130. Fuera Cade, Duren (casi toda la temporada), Green y Reed. Sin Cade: 14+ en 3/7 (11, 17, 10, 14, 9, 10, 23; prom 13,4). Temporada 11/21; vs PHI 20 el 4-nov. PHI vs SF reb x1,00 (15.º), ast x0,89 (23.º); vs PF ast x0,88; DvP SF reb 13.º, ast 8.º. Embiid juega. DET rotación variable. ~50 %: EV -12 %. Cuota justa -100.",
    "tab": [
     "PHI|SF|ra"
-   ]
+   ],
+   "act": 18,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5147,7 +5151,9 @@
    "tab": [
     "UTA|SG|pts",
     "UTA|PG|pts"
-   ]
+   ],
+   "act": 34,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5164,7 +5170,9 @@
    "tab": [
     "SAC|PG|pra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 25,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5180,7 +5188,9 @@
    "nota": "Pick de X, Sella -118. En LAC 1/6 sobre 19,5 (16, 18, 15, 8, 18, 35): 17 FGA por partido pero 39 % en tiros de campo. HOU vs SF x1,04 (15.º; últ. 8 x1,15), DvP 20.º: neutral. Vs HOU el 23-nov: 16 con 6/18. 25-26 (TOR) 45/77. LAC rotación variable. ~51 %: EV -6 %. Cuota justa -104.",
    "tab": [
     "HOU|SF|pts"
-   ]
+   ],
+   "act": 18,
+   "res": "L"
   },
   {
    "f": "2026-12-10",
@@ -5196,7 +5206,9 @@
    "nota": "Pick de @sacstim, Sella -141. NYK frena a los bases en asistencias: tabla x0,94 (24.º), DvP 28.º; solo últ. 8 x1,10. Con 25+ min 5/8 (prom 4,2); últimos 4 con 30+ min: 4, 2, 4, 3; con Schroder de vuelta, 3. Knueppel fuera. ~53 %: EV -9 %. Cuota justa -113.",
    "tab": [
     "NYK|PG|ast"
-   ]
+   ],
+   "act": 9,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5212,7 +5224,9 @@
    "nota": "Sella -115 (antes -104). Sella -104 (antes -106). Sella -106. Rol nuevo: segunda opción con minutos completos (30-31 en 5 seguidos) tras la restricción, sin Knueppel. Con 27+ min y Miller y Reid: 5/5 (21, 37, 32, 25, 20) con 18-22 FGA; con Schroder de vuelta 20 pts y 22 FGA. Rival malo: NYK vs PG pts x0,94 (25.º), DvP 28.º. Anunoby dudoso. ~57 %: EV +11 %. Cuota justa -133; oficial hasta -112. On/Off: 0,62 → suma (USG 32,6 %, 26,3 pts por 36; Schroder no comparte cancha con él). ~57 %: a -115 EV +6,6 %, bajo el 8 %: no oficial. Oficial hasta -112.",
    "tab": [
     "NYK|PG|pts"
-   ]
+   ],
+   "act": 21,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5229,7 +5243,9 @@
    "tab": [
     "UTA|SG|pts",
     "UTA|PG|pts"
-   ]
+   ],
+   "act": 16,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5245,7 +5261,9 @@
    "nota": "Sella 16+ a -115. Sin Cade (rol nuevo): 14,9 pts y 16+ en 3/7 esta temporada (12/18 en 25-26). PHI vs PG x1,05 (8.º); DvP clásico 23.º. DET rotación variable. ~43 %, EV -20 %. Cuota justa +133.",
    "tab": [
     "PHI|PG|pts"
-   ]
+   ],
+   "act": 20,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5261,7 +5279,9 @@
    "nota": "Revisado con @sacstim: base pura junto a Booker (25-26: 6,4 ast en 28 min); línea bajó de O4.5 a O3.5. Pero OKC vs PG ast x0,88 (28.º), últ. 8 x0,84 (Gillespie 2 ast vs OKC el 26-oct); debut sin confirmar, 24-28 min. ~56 %, EV -6 % a -143. Cuota justa -127.",
    "tab": [
     "OKC|PG|ast"
-   ]
+   ],
+   "act": 2,
+   "res": "L"
   },
   {
    "f": "2026-12-10",
@@ -5277,7 +5297,9 @@
    "nota": "6+ en 9/22 (mediana 5). vs OKC 6+ en 4/6 (6, 9, 7 los últimos). OKC vs SG ast x1,08 (9.º); DvP SG x0,99 (18.º). Debuta Dejounte de base: le quita balón. ~42 %, EV -10 %. Cuota justa +138.",
    "tab": [
     "OKC|SG|ast"
-   ]
+   ],
+   "act": 7,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5293,7 +5315,9 @@
    "nota": "Sella -121 (el pick de @PeakyProps era a -108). OKC vs SF pts x1,13 (2.º; 2.ª mitad x1,31, últ. 8 x1,29, con OKC sin Holmgren, J. Williams ni Wallace), pero DvP clásico 28.º. Con 25+ min 9/19 (prom 17,2); vs OKC 16+ en 7/8. Sin Green: 20 y 32 (14 y 24 FGA); debuta Murray. ~57 %: EV +4 %. Cuota justa -133. Sin rol nuevo por bajas: no oficial.",
    "tab": [
     "OKC|SF|pts"
-   ]
+   ],
+   "act": 33,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5310,7 +5334,9 @@
    "tab": [
     "OKC|SF|tpm",
     "OKC|SF|3pa"
-   ]
+   ],
+   "act": 5,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5327,7 +5353,9 @@
    "tab": [
     "CHI|SF|ra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 12,
+   "res": "L"
   },
   {
    "f": "2026-12-10",
@@ -5343,7 +5371,9 @@
    "nota": "Pick de X, Sella -134. Sin Chet, Jalen Williams ni Wallace (desde el 26-oct): 15+ en 10/20 (prom 15,6), últimos 10 3/10 (13, 14, 14 los últimos). Sin Jaylin Williams ni Sorber: 30+ min. PHO vs C reb x1,08 (6.º), ast x1,04 (14.º); DvP C reb 11.º, ast 9.º; PHO sin Mark Williams. Vs PHO el 26-oct: 16. ~55 %: EV -4 %. Cuota justa -122; oficial desde -104.",
    "tab": [
     "PHO|C|ra"
-   ]
+   ],
+   "act": 14,
+   "res": "L"
   },
   {
    "f": "2026-12-10",
@@ -5359,7 +5389,9 @@
    "nota": "Sella -130. MIL vs C P+R x1,19 (1.º), reb x1,24 (1.º), últ. 8 x1,18; DvP clásico neutral. Sin RJ: 30 min, 21,6 P+R, 20+ en 4/8. Vs MIL 30 y 25. ~58 % sin RJ: EV +2,6 %; con RJ ~52 %: EV -8 %. Cuota justa -138; oficial solo a -115 o mejor.",
    "tab": [
     "MIL|C|pr"
-   ]
+   ],
+   "act": 19,
+   "res": "L"
   },
   {
    "f": "2026-12-10",
@@ -5375,7 +5407,9 @@
    "nota": "Pick de X, Sella -114. Temporada 14+ en 10/21 (prom 13,8 en 27 min); debut en NOP: 19 pts en 28 min desde el banco (12 FGA). BRK vs SG pts x1,06 (7.º), DvP 12.º. Mathurin dudoso (si falta, más tiros). NOP rotación variable. ~53 %: EV -1 %. Cuota justa -113. Sin rol nuevo por bajas: no oficial.",
    "tab": [
     "BRK|SG|pts"
-   ]
+   ],
+   "act": 12,
+   "res": "L"
   },
   {
    "f": "2026-12-10",
@@ -5395,7 +5429,9 @@
     "CHI|SG|3pa",
     "CHI|PG|tpm",
     "CHI|PG|3pa"
-   ]
+   ],
+   "act": 1,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5411,7 +5447,9 @@
    "nota": "Sella 10+ a -137. DET vs C reb x1,19 (2.º), últ. 8 x1,17; DET sin Duren ni Reed. Pero DvP clásico 23.º; 10+ en 8/17 (4/10 últ. 10), 10/38 en 25-26. ~50 %, EV -14 %. Cuota justa +100.",
    "tab": [
     "DET|C|reb"
-   ]
+   ],
+   "act": 8,
+   "res": "L"
   },
   {
    "f": "2026-12-10",
@@ -5427,7 +5465,9 @@
    "nota": "Sella. ORL vs PG reb x1,34 (1.º), últ. 8 x1,19; DvP clásico 20.º. 10/20 sobre 6,5, L10 6/10. Probable (isquio); CHI rotación variable. ~61 %, EV +14 %. Cuota mínima -156.",
    "tab": [
     "ORL|PG|reb"
-   ]
+   ],
+   "act": 8,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5445,7 +5485,9 @@
    "tab": [
     "ORL|PF|reb",
     "ORL|SF|reb"
-   ]
+   ],
+   "act": 2,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5464,7 +5506,9 @@
     "OKC|PF|3pa",
     "OKC|SF|tpm",
     "OKC|SF|3pa"
-   ]
+   ],
+   "act": 1,
+   "res": "L"
   },
   {
    "f": "2026-12-10",
@@ -5480,7 +5524,9 @@
    "nota": "Sin Luka: 38 y 32 min (23 y 12 pts). Con estrella fuera 4/7 sobre 14.5; con las dos 0/14. 4/21 en la temporada; vs UTA 1/3. Proy. 33 min. UTA 9.º vs SG (x1,05), DvP 4.º. On/Off 16,0 (suma). EV -9 %; over pide -111 en 13.5. Pasar.",
    "tab": [
     "UTA|SG|pts"
-   ]
+   ],
+   "act": 24,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5496,7 +5542,9 @@
    "nota": "Sella +170. Sin Lillard ni Holiday: 25+ PRA 3/5 (31, 29, 16, 31, 21), con Morant 2/4. Reb 4,0 y ast 3,6: depende de ~18 pts. DAL vs PG reb x1,18 (4.º), DvP 1.º; ast PG x0,96 (19.º) ajustada pero DvP 6.º; como SG: ast x1,20 (3.º), reb x0,91 (27.º). ~42 %: EV +13 %. Cuota justa +138. Cuota positiva: no oficial.",
    "tab": [
     "DAL|PG|pra"
-   ]
+   ],
+   "act": 15,
+   "res": "L"
   },
   {
    "f": "2026-12-10",
@@ -5513,7 +5561,9 @@
    "tab": [
     "DAL|PG|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 9,
+   "res": "L"
   },
   {
    "f": "2026-12-10",
@@ -5530,7 +5580,9 @@
    "tab": [
     "IND|PG|tpm",
     "IND|PG|3pa"
-   ]
+   ],
+   "act": 5,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5546,7 +5598,9 @@
    "nota": "Pick de X, Sella -130. Temporada 4+ en 8/21 (prom 3,0); sin Dejounte (desde el 11-nov) 5/10; últimos 4: 5, 5, 5, 3 (el técnico quiere darle más balón). BRK vs PF ast x1,15 (5.º) pero últ. 8 x1,00; DvP PF 6.º. Vs BRK: 2 y 2. NOP rotación variable. ~48 %: EV -15 %. Cuota justa +108. Su línea de puntos (O22.5) tenía más valor.",
    "tab": [
     "BRK|PF|ast"
-   ]
+   ],
+   "act": 6,
+   "res": "W"
   },
   {
    "f": "2026-12-10",
@@ -5562,7 +5616,9 @@
    "nota": "Pick de @sloprules; Sella 23+ a -104 (21+ a -193). BRK vs PF pts x1,13 (2.º), 2.ª mitad x1,25, últ. 8 x1,12; DvP clásico 9.º. 12/21 23+ (6/10 últ. 10); 25 y 29 vs BRK. Con Jalen Green (1 partido): 29 pts, 17 tiros. ~56 %, EV +10 %. Puntos sin rol nuevo: no oficial.",
    "tab": [
     "BRK|PF|pts"
-   ]
+   ],
+   "act": 31,
+   "res": "W"
   }
  ]
 }
