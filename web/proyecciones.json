@@ -5811,6 +5811,22 @@
     "CHI|SF|tpm",
     "CHI|SF|3pa"
    ]
+  },
+  {
+   "f": "2026-12-13",
+   "pl": "Zion Williamson",
+   "k": "ast",
+   "m": 3.8,
+   "lo": 2.8,
+   "hi": 4.8,
+   "vs": "Sacramento Kings",
+   "ln": 3.5,
+   "od": "100",
+   "pr": 0.48,
+   "nota": "Murray se fue hace un mes (ultimo partido 11-nov), no es nuevo. Sin el 6/11 sobre 3.5; ult 5 4/5 (5-5-5-3-6) con 18 FGA; temporada 9/22. SAC vs PF ast x1.05 (12.o), 2a mitad x1.22, ult 8 x1.25; DvP clasico PF 7.o. Vs SAC 5-3-2-5. Hoy debuta Porter Jr.; se fueron Murphy y Poole. Modelo 42% (ritmo temporada), ritmo sin Murray ~55%: 48%. EV -4%; cuota justa +108; EV 8% a +125. On/Off 0,39 RESTA. Critico 3/5: no oficial",
+   "tab": [
+    "SAC|PF|ast"
+   ]
   }
  ]
 }
