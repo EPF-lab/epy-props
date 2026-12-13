@@ -5631,7 +5631,7 @@
    "ln": 24.5,
    "od": "-114",
    "pr": 0.57,
-   "nota": "Vuelve LaVine (minutos vigilados). Con LaVine 24.5 pts, 22 FGA, 25+ en 7/16; sin el 4/7. Vs NOP 34 y 32 (26 y 25 FGA). NOP vs PG pts x1.19 (1.o, senal over; ult 8 x1.23, 20/28 superaron); DvP clasico 5.o x1.04. 0.666/min x 36 min x 1.11. Total 231.5. Modelo 60%, historial 48%: 57%. EV +7%; cuota justa -133; oficial hasta -112. On/Off 0,35 -> resta (con LaVine y Sabonis en cancha 21,5 pts por 36, USG 29%; sin LaVine 30,6 y USG 35%, 275 min). Puntos sin rol nuevo y EV bajo el 8%: no oficial",
+   "nota": "Vuelve LaVine (minutos vigilados). Con LaVine 24.5 pts, 22 FGA, 25+ en 7/16; sin el 4/7. Vs NOP 34 y 32 (26 y 25 FGA). NOP vs PG pts x1.19 (1.o, senal over; ult 8 x1.23, 20/28 superaron); DvP clasico 5.o x1.04. 0.666/min x 36 min x 1.11. Total 231.5. Modelo 60%, historial 48%: 57%. EV +7%; cuota justa -133; oficial hasta -112. On/Off 0,50 -> RESTA (chequeo; con LaVine y Sabonis en cancha 21,5 pts por 36, USG 29%; sin LaVine 30,6). Critico 2/5: EV 7%, minutos 36 vs 38, puntos sin rol nuevo: no oficial",
    "tab": [
     "NOP|PG|pts"
    ]
@@ -5647,7 +5647,7 @@
    "ln": 7.5,
    "od": "-146",
    "pr": 0.57,
-   "nota": "Rol nuevo: Fox fuera; Harper y Wemby dudas. Sin Fox 3/3 (9, 11, 9), potenciales 17/23/15 (conv 53%). Con Fox y Harper 8+ en 4/19. Ult potenciales 9 y 6. LAC vs PG ast x0.98 (16.o), vs SG x1.14 (8.o); DvP clasico PG 17.o, SG 11.o. 0.235/min x 35 min x 1.02. 57% a -146: EV -4%; cuota justa -133; oficial hasta -112. On/Off 0,62 -> suma (sin Fox, con Harper y Wemby: 8,9 ast por 36 en 129 min; sin Fox ni Harper 10,9; sin los tres 9,4). Si Harper y Wemby fuera ~65%, EV +9%. Pasar a -146",
+   "nota": "Rol nuevo: Fox fuera; Harper y Wemby dudas. Sin Fox 3/3 (9, 11, 9), potenciales 17/23/15 (conv 53%). Con Fox y Harper 8+ en 4/19. Ult potenciales 9 y 6. LAC vs PG ast x0.98 (16.o), vs SG x1.14 (8.o); DvP clasico PG 17.o, SG 11.o. 0.235/min x 35 min x 1.02. 57% a -146: EV -4%; cuota justa -133; oficial hasta -112. On/Off 0,53 -> RESTA (chequeo, sin Fox ni Johnson, 237 min). Critico 4/5 (solo falla EV). Si Harper y Wemby fuera ~65%, EV +9%. Pasar a -146",
    "tab": [
     "LAC|PG|ast",
     "LAC|SG|ast"
