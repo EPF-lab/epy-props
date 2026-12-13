@@ -5672,6 +5672,24 @@
   },
   {
    "f": "2026-12-13",
+   "pl": "Payton Pritchard",
+   "k": "pts",
+   "m": 13.7,
+   "sd": "U",
+   "lo": 11.2,
+   "hi": 16.2,
+   "vs": "Brooklyn Nets",
+   "ln": 15.5,
+   "od": "-110",
+   "pr": 0.57,
+   "nota": "Under. 16/25 bajo 15.5, pero los ult 5 supero en 4 (16-23-20-17-7). Sin George 3/4 bajo (prom 10); George duda. BRK vs PG pts x1.00 (16.o), vs SG x1.06 (11.o); DvP clasico PG 25.o. Vs BRK 4 pts (7 FGA) el 27-oct. 28.8 min; BOS -7.5. Modelo 61%, historial 64% (25-26 43%): 57%. EV +8.8%; cuota justa -133; EV 8% a -112. On/Off 0,61 suma (sin George con White 14.0 pts en 29 min). Critico 4/5: puntos sin rol nuevo, cae en la compuerta",
+   "tab": [
+    "BRK|PG|pts",
+    "BRK|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-13",
    "pl": "Reed Sheppard",
    "k": "pts",
    "m": 10.0,
