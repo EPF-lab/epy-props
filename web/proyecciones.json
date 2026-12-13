@@ -5638,6 +5638,23 @@
   },
   {
    "f": "2026-12-13",
+   "pl": "Reed Sheppard",
+   "k": "pts",
+   "m": 10.0,
+   "lo": 8.4,
+   "hi": 11.6,
+   "vs": "Chicago Bulls",
+   "ln": 8.5,
+   "od": "-114",
+   "pr": 0.57,
+   "nota": "Racha: 4 seguidos 12+ (14.3) con plantilla sana; ritmo L5 0.67/min vs 0.50 temporada (36 % arriba, no se proyecta). 11/21 sobre 8.5; con 15+ min 11/19 (sobre 7.5 13/19, no 76 %). 19.6 min estables. CHI vs PG pts x1.11 (4.o) pero 2a mitad y ult 8 x0.95; vs SG x1.00 (20.o); DvP clasico PG 16.o, SG 3.o. HOU -10.5. Modelo 61%, historial 52%: 57%. EV +7%; cuota justa -133; para EV 8% -112. On/Off 0,59 coincide (USG 20%). Critico 3/5: puntos sin rol nuevo, EV bajo 8%: no oficial",
+   "tab": [
+    "CHI|PG|pts",
+    "CHI|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-13",
    "pl": "Stephon Castle",
    "k": "ast",
    "m": 8.4,
