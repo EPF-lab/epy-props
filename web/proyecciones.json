@@ -5638,6 +5638,22 @@
   },
   {
    "f": "2026-12-13",
+   "pl": "Baylor Scheierman",
+   "k": "pts",
+   "m": 9.3,
+   "lo": 6.5,
+   "hi": 12.0,
+   "vs": "Brooklyn Nets",
+   "ln": 10.5,
+   "od": "-110",
+   "pr": 0.38,
+   "nota": "Escalera 11+ -110. Pritchard fuera (personal); George y Queta duda. Temporada 4/25 con 11+; con 24+ min (desde 25-26) 11/33 con 11+ y 21/33 con 9+. BRK vs SF pts x1.05 (12.o) pero ult 8 x0.80; DvP clasico SF 12.o. On/Off sin Pritchard 14.4 pts/36 (102 min, muestra corta). Ritmo 0.33 pts/min, 26-28 min: 9.3 pts. 11+ 38% (justa +163), EV -27%. 9+ -239: 62-64%, EV -10%. 13+ +142: ~22%, EV -47%. No hay valor en la escalera; el lado bueno seria Under 10.5 (justa -163). Critico: no oficial",
+   "tab": [
+    "BRK|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-13",
    "pl": "Danny Wolf",
    "k": "pa",
    "m": 12.0,
