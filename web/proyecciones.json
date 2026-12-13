@@ -5639,6 +5639,23 @@
   },
   {
    "f": "2026-12-13",
+   "pl": "Danny Wolf",
+   "k": "pts",
+   "m": 10.0,
+   "lo": 7.5,
+   "hi": 12.5,
+   "vs": "Boston Celtics",
+   "ln": 8.5,
+   "od": "-124",
+   "pr": 0.57,
+   "nota": "Con 25+ min 9/10 sobre 8.5 (solo fallo 3 vs OKC); temporada 11/18; ult 5 3-3-11-22-21. BOS vs C pts x0.89 (29.o), vs PF x0.97 (22.o); DvP clasico C 27.o. Vs BOS 0-4-16. Traspaso: se fue Porter Jr. (sin el y sin Wagner 13.5 pts/36, USG 20%) pero llegan Murphy y Poole. Modelo 61% (ya con BOS), historial 61%, -3 por el traspaso: 57%. EV +2.9%; cuota justa -133; EV 8% a -112. Puntos sin rol nuevo: no oficial",
+   "tab": [
+    "BOS|C|pts",
+    "BOS|PF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-13",
    "pl": "Darius Acuff Jr.",
    "k": "pts",
    "m": 26.7,
