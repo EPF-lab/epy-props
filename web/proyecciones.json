@@ -5635,6 +5635,23 @@
    "tab": [
     "NOP|PG|pts"
    ]
+  },
+  {
+   "f": "2026-12-13",
+   "pl": "Stephon Castle",
+   "k": "ast",
+   "m": 8.4,
+   "lo": 7.6,
+   "hi": 9.4,
+   "vs": "Los Angeles Clippers",
+   "ln": 7.5,
+   "od": "-146",
+   "pr": 0.57,
+   "nota": "Fox fuera; Harper y Wemby dudas. Sin Fox 3/3 (9, 11, 9), potenciales 17/23/15 (conv 53%). Con Fox y Harper 8+ en 4/19. Ult potenciales 9 y 6. LAC vs PG ast x0.98 (16.o), vs SG x1.14 (8.o); DvP clasico PG 17.o, SG 11.o. 0.235/min x 35 min x 1.02. 57% a -146: EV -4%, minimo -119. Si Harper y Wemby fuera ~65%, EV +9%. Pasar",
+   "tab": [
+    "LAC|PG|ast",
+    "LAC|SG|ast"
+   ]
   }
  ]
 }
