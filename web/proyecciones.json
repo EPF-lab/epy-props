@@ -5684,7 +5684,8 @@
    "tab": [
     "BOS|C|pts",
     "BOS|PF|pts"
-   ]
+   ],
+   "jug": true
   },
   {
    "f": "2026-12-13",
