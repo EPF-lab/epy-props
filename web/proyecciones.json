@@ -5638,6 +5638,42 @@
   },
   {
    "f": "2026-12-13",
+   "pl": "Jayson Tatum",
+   "k": "ast",
+   "m": 7.7,
+   "lo": 6.2,
+   "hi": 9.2,
+   "vs": "Brooklyn Nets",
+   "ln": 6.5,
+   "od": "110",
+   "pr": 0.58,
+   "nota": "BRK vs SF y PF ast x1.17 (3.o) pero ult 8 x1.01; DvP clasico SF 3.o. 13/23 sobre 6.5, L10 5/10; vs BRK 6-10-8-8. 36 min. 58%: cuota justa -138, EV 8% a -116. Cuota positiva: fuera de la compuerta. On/Off 0,53 RESTA. Critico 4/5",
+   "tab": [
+    "BRK|SF|ast",
+    "BRK|PF|ast"
+   ]
+  },
+  {
+   "f": "2026-12-13",
+   "pl": "Jordan Poole",
+   "k": "tpm",
+   "m": 2.1,
+   "lo": 1.3,
+   "hi": 2.9,
+   "vs": "Sacramento Kings",
+   "ln": 1.5,
+   "od": "-105",
+   "pr": 0.6,
+   "nota": "Senal: SAC vs SG triples x1.32 (1.o), intentos x1.14 (2.o), ult 8 x1.35; vs PG x0.98. L10 8/10 con 2+, 10/19; vs SAC 3-2-2. 20.8 min. Modelo 61%, historial 53%: 60%. Cuota justa -150; EV 8% a -125; 4/5 con EV 17% a -105 o mejor. Sin linea al analizar: cuota objetivo. On/Off 0,50 RESTA (sin Mathurin). NOP rotacion variable. Critico 4/5 (prop sola sin rol nuevo)",
+   "tab": [
+    "SAC|SG|tpm",
+    "SAC|SG|3pa",
+    "SAC|PG|tpm",
+    "SAC|PG|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-13",
    "pl": "Reed Sheppard",
    "k": "pts",
    "m": 10.0,
@@ -5655,6 +5691,23 @@
   },
   {
    "f": "2026-12-13",
+   "pl": "Scottie Barnes",
+   "k": "pts",
+   "m": 27.0,
+   "lo": 23.0,
+   "hi": 31.0,
+   "vs": "Oklahoma City Thunder",
+   "ln": 25.5,
+   "od": "-103",
+   "pr": 0.53,
+   "nota": "Volvio Barrett (10-dic): con el 6/11 sobre 25.5 (18 FGA), sin el 6/6 (27 FGA). OKC vs PF x0.99 (19.o), vs SF x1.15 (2.o); DvP clasico PF 18.o. OKC sin J. Williams, Holmgren ni Wallace. Vs OKC 12-21-10-15. EV +4.5%; cuota justa -113. On/Off 0,72 suma pero mezcla minutos sin Barrett. Critico 3/5: no oficial",
+   "tab": [
+    "OKC|PF|pts",
+    "OKC|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-13",
    "pl": "Stephon Castle",
    "k": "ast",
    "m": 8.4,
@@ -5668,6 +5721,26 @@
    "tab": [
     "LAC|PG|ast",
     "LAC|SG|ast"
+   ]
+  },
+  {
+   "f": "2026-12-13",
+   "pl": "Tari Eason",
+   "k": "tpm",
+   "m": 1.0,
+   "sd": "U",
+   "lo": 0.4,
+   "hi": 1.6,
+   "vs": "Chicago Bulls",
+   "ln": 1.5,
+   "od": "-139",
+   "pr": 0.68,
+   "nota": "Senal: CHI vs SF triples x0.77 e intentos x0.82 (29.o); vs PF x0.98 (18.o). 16/24 bajo 1.5, L10 7/10; vs CHI 0 y 0. 22 min estables; HOU -10.5. Modelo 72%, historial 67%: 68%. Cuota justa -208; EV 8% a -167; 4/5 con EV 17% (publicar) a -139 o mejor. Sin linea al analizar: cuota objetivo. On/Off 0,72 suma. Critico 4/5 (prop sola sin rol nuevo)",
+   "tab": [
+    "CHI|PF|tpm",
+    "CHI|PF|3pa",
+    "CHI|SF|tpm",
+    "CHI|SF|3pa"
    ]
   }
  ]
