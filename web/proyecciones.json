@@ -5672,6 +5672,23 @@
   },
   {
    "f": "2026-12-13",
+   "pl": "Kevin Huerter",
+   "k": "pts",
+   "m": 10.5,
+   "lo": 7.5,
+   "hi": 13.5,
+   "vs": "Indiana Pacers",
+   "ln": 13.5,
+   "od": "-125",
+   "pr": 0.22,
+   "nota": "NO VALE. 3/22 sobre 13.5; sin Cade ni Duren 0/6 (13-6-12-6-9-9) con 27-31 min. El 15.3 del tweet es P+R por 30 min, no puntos. IND vs SG pts x0.98 (25.o), vs SF x1.07 (11.o); DvP clasico SG 11.o. On/Off sin Cade ni Duren 11.0 pts en 29 min (34%). Modelo 25%, historial 14%: 22%; EV -60%. Si fuera P+R 13.5: ~55%, cuota justa -122, sin valor a -125. DET rotacion variable",
+   "tab": [
+    "IND|SG|pts",
+    "IND|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-13",
    "pl": "Payton Pritchard",
    "k": "pts",
    "m": 13.7,
