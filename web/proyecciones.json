@@ -5757,6 +5757,23 @@
   },
   {
    "f": "2026-12-13",
+   "pl": "Kenrich Williams",
+   "k": "pts",
+   "m": 9.8,
+   "lo": 7.3,
+   "hi": 12.3,
+   "vs": "Toronto Raptors",
+   "ln": 7.5,
+   "od": "-130",
+   "pr": 0.62,
+   "nota": "SOLO SI Hartenstein no juega (ESPN no lo da fuera; lo dice el usuario). Sin Hartenstein en cancha 15.7 pts/36 y USG 17.8 (209 min) frente a 12.1 con el: 10 pts en 23 min. 13/15 sin Jaylin, pero Jaylin vuelve hoy (con el 3/6). 25 min (media 5 23.4). TOR vs PF pts x1.01 (14.o), DvP 23.o; vs C x0.95; TOR frena triples de grandes (PF 3pa x0.89, C x0.84) y Kenrich tira 5-6. 62%, EV +9.7%, justa -163. Si juega Hartenstein: ~50%, no vale. Critico 5/5 (con Hartenstein fuera)",
+   "tab": [
+    "TOR|PF|pts",
+    "TOR|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-13",
    "pl": "Kevin Huerter",
    "k": "pts",
    "m": 10.5,
