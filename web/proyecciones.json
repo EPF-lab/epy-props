@@ -5688,6 +5688,25 @@
   },
   {
    "f": "2026-12-13",
+   "pl": "Danny Wolf",
+   "k": "tpm",
+   "m": 2.3,
+   "lo": 1.4,
+   "hi": 3.2,
+   "vs": "Boston Celtics",
+   "ln": 1.5,
+   "od": "-129",
+   "pr": 0.59,
+   "nota": "2+ triples. Con 25+ min 7/10, con menos 3/8; P(25+) ~70%: 59%. Intentos 6-8-10 en los ult 3. BOS vs C intentos x1.07 (11.o), metidos x0.98 (18.o); vs PF intentos x1.17 (2.o); DvP clasico C triples 1.o. Vs BOS 0-0-2 (otro rol). EV +4.7%, justa -144; EV 8% a -117. On/Off 0,66 suma. Critico 4/5: no oficial. Una sola jugada por jugador: la de puntos (5/5) es mejor",
+   "tab": [
+    "BOS|C|tpm",
+    "BOS|C|3pa",
+    "BOS|PF|tpm",
+    "BOS|PF|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-13",
    "pl": "Darius Acuff Jr.",
    "k": "pts",
    "m": 26.7,
