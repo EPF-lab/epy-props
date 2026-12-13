@@ -5619,6 +5619,22 @@
    ],
    "act": 31,
    "res": "W"
+  },
+  {
+   "f": "2026-12-13",
+   "pl": "Darius Acuff Jr.",
+   "k": "pts",
+   "m": 26.7,
+   "lo": 24.0,
+   "hi": 29.0,
+   "vs": "New Orleans Pelicans",
+   "ln": 24.5,
+   "od": "-114",
+   "pr": 0.57,
+   "nota": "Vuelve LaVine (minutos vigilados). Con LaVine 24.5 pts, 22 FGA, 25+ en 7/16; sin el 4/7. Vs NOP 34 y 32 (26 y 25 FGA). NOP vs PG pts x1.19 (1.o, senal over; ult 8 x1.23, 20/28 superaron); DvP clasico 5.o x1.04. 0.666/min x 36 min x 1.11. Total 231.5. Modelo 60%, historial 48%: 57%. EV +7%; minimo -119",
+   "tab": [
+    "NOP|PG|pts"
+   ]
   }
  ]
 }
