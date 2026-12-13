@@ -5724,6 +5724,25 @@
   },
   {
    "f": "2026-12-13",
+   "pl": "RJ Barrett",
+   "k": "tpm",
+   "m": 1.5,
+   "lo": 0.8,
+   "hi": 2.3,
+   "vs": "Oklahoma City Thunder",
+   "ln": 1.5,
+   "od": "-108",
+   "pr": 0.47,
+   "nota": "Senal fuerte: OKC vs SF triples x1.46 (2.o) e intentos x1.23 (1.o), ult 8 x1.55; DvP clasico SF 4.o. 7/15 con 2+; con Barnes y Quickley 6/9. Pero vuelve del isquio: 23 min el jueves con restriccion (2-5 en triples); hoy ~27 min frente a 33.4 de media. Ritmo 0.048 tpm/min. 47%: cuota justa +113; EV -9.5% a -108. Con 33 min ~55% (EV +6%). On/Off 0,34 RESTA. Critico 2/5 (minutos 6 por debajo de su media): no oficial",
+   "tab": [
+    "OKC|SF|tpm",
+    "OKC|SF|3pa",
+    "OKC|SG|tpm",
+    "OKC|SG|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-13",
    "pl": "Reed Sheppard",
    "k": "pts",
    "m": 10.0,
