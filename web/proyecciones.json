@@ -5999,6 +5999,22 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "Norman Powell",
+   "k": "pts",
+   "m": 19.6,
+   "lo": 15.5,
+   "hi": 23.7,
+   "vs": "Miami Heat",
+   "ln": 18.5,
+   "od": "-125",
+   "pr": 0.55,
+   "nota": "19+ a -125 (Sella). Vuelve del isquio: 14 pts en 26 min el jueves, descanso ayer; ESPN no descarta restriccion. 6/14 con 19+, L10 4/10. Sin Wilson (fuera desde el 13-nov) 27.8 pts/36 (21 en 28 min, como dice el tweet) pero 3/6 con 19+. MIA vs SG pts x1.01 (14.o), ult 8 x0.84; DvP clasico SG 1.o. Modelo 61% con 29.5 min, 53% con 27: 55%. EV -1%, justa -122. Critico 2/5: minutos por debajo de su media y puntos sin rol nuevo",
+   "tab": [
+    "MIA|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Tristan Da Silva",
    "k": "tpm",
    "m": 3.4,
