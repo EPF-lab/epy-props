@@ -5965,6 +5965,23 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "Jaime Jaquez Jr.",
+   "k": "pts",
+   "m": 15.8,
+   "lo": 12.0,
+   "hi": 19.6,
+   "vs": "Dallas Mavericks",
+   "ln": 13.5,
+   "od": "-114",
+   "pr": 0.6,
+   "nota": "15/24, L5 4/5 (19-20-22 sin Turner). Turner fuera desde el 2-dic (no es nuevo): sin el 4/6. Kuzma duda: On/Off sin Turner con Kuzma 18.2 pts/36 (14.7 en 29 min), sin los dos 20.5 (16.5). DAL vs SF pts x1.12 (5.o), 2a mitad x1.25, ult 8 x1.31; vs SG x1.07; DvP clasico SF 17.o. DAL -7.5: riesgo de paliza. Modelo 65%: 60%. EV +12.6%, justa -150. Critico 4/5 (puntos sin rol nuevo); si Kuzma queda fuera, rol nuevo: 5/5",
+   "tab": [
+    "DAL|SF|pts",
+    "DAL|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Jalen Suggs",
    "k": "ast",
    "m": 4.0,
