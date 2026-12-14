@@ -5929,6 +5929,23 @@
     "PHI|PG|ast",
     "PHI|SG|ast"
    ]
+  },
+  {
+   "f": "2026-12-14",
+   "pl": "Jalen Suggs",
+   "k": "ast",
+   "m": 4.0,
+   "lo": 3.0,
+   "hi": 5.0,
+   "vs": "Philadelphia 76ers",
+   "ln": 4.5,
+   "od": "-170",
+   "pr": 0.4,
+   "nota": "Escalera 5+ -170, 4+ -435, 6+ +125: todas caras. Temporada 6/15 con 5+, L10 3/10. Sin Franz la temporada pasada 3.1 ast y 3/10 sobre 3.5 (dato del usuario). On/Off: con Black en cancha 3.4-5.2 ast/36; solo sin Black sube. Modelo 38%, combinada 42%: 5+ a -170 EV -33%. El lado bueno es el Under 4.5 (justa -150): con EV 8% desde -117 o mejor. Over: no",
+   "tab": [
+    "PHI|SG|ast",
+    "PHI|PG|ast"
+   ]
   }
  ]
 }
