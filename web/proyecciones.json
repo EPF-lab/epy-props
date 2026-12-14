@@ -6068,6 +6068,22 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "John Collins",
+   "k": "pts",
+   "m": 15.6,
+   "lo": 11.4,
+   "hi": 19.8,
+   "vs": "Brooklyn Nets",
+   "ln": 14.5,
+   "od": "-114",
+   "pr": 0.57,
+   "nota": "Sin Duren ni Reed juega de pivot: 33-18-19 con 30-24-33 min (3/3 sobre 14.5); temporada 8/23. Ritmo 0.48 pts por min, 30 min. BRK vs PF pts x1.14 (1.o), vs C x1.14 (7.o); DvP C 7.o, PF 6.o. BRK sin Wagner (solo Sharpe y Wolf): PF x1.20, C x1.08. BRK si frena rebotes de C: x0.84 (29.o). Reb 5.5: 50%, sin valor. PRA 21.5 a -106: 53%, EV +3%. Triples 1.5 a +102: cuota positiva. 57%, EV +7.0%, justa -133; EV 8% a -112. On/Off 60%: coincide. Critico 4/5: no oficial",
+   "tab": [
+    "BRK|PF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Kevin Porter Jr.",
    "k": "pts",
    "m": 12.6,
