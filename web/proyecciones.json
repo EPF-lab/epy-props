@@ -6057,12 +6057,13 @@
    "hi": 8.3,
    "vs": "Miami Heat",
    "ln": 4.5,
-   "od": "-115",
+   "od": "-121",
    "pr": 0.6,
-   "nota": "Con Powell y sin Caleb Wilson 6/6 (5-11-8-7-8-5), 32 min de media; sin Wilson 9/13; temporada 12/23. R+A 0.20 por min sin Wilson, 29 min. MIA vs SF R+A x1.10 (4.o), ult. 8 x1.18; DvP SF reb 16.o, ast 19.o. Riesgo: Powell vuelve de isquio y CHI es rotacion variable (minutos de Okoro 18-42). On/Off 58%: coincide. 60%, EV +12.2%, justa -150; EV 8% hasta -129. Critico 5/5: PUBLICAR",
+   "nota": "Con Powell y sin Caleb Wilson 6/6 (5-11-8-7-8-5), siempre con 25+ min (32 de media). Suelo: 3+ reb y 1+ ast casi siempre con 25+ min. MIA vs SF R+A x1.10 (4.o), ult. 8 x1.18 (reb x1.17, ast x1.21). Riesgo: Powell vuelve de isquio y CHI es rotacion variable. On/Off 58%: coincide. 60%, EV +9.6%, justa -150. Critico 5/5",
    "tab": [
     "MIA|SF|ra"
-   ]
+   ],
+   "jug": true
   },
   {
    "f": "2026-12-14",
@@ -6155,12 +6156,13 @@
    "hi": 33.8,
    "vs": "Phoenix Suns",
    "ln": 21.5,
-   "od": "-104",
+   "od": "-108",
    "pr": 0.6,
-   "nota": "Jugable en lugar del P+A (la casa del usuario solo da PRA). Misma lectura: sin JJ ni McCollum, P+A 21.4 en 34 min (partidos sin JJ ajustados por rival: WAS x1.04 dos veces, POR x0.91 con 33). Rebotes 0.12 por min y PHX vs PG reb x1.24 (2.o), ult. 8 x1.40: 4.8. PRA 26.2; sin JJ 21-18-37 (2/3). PHX vs PG PRA x1.05 (6.o). Riesgo: ast a PG ult. 8 x0.83 y rebotes de base volatiles. On/Off 64%: SUMA. 60%, EV +17.7% (sospechosa: mismo valor que el P+A a mejor cuota), justa -150. Critico 5/5: PUBLICAR",
+   "nota": "Sin Jalen Johnson ni McCollum (y sin Dort, Gueye, Newell): titular, 34 min. Sin JJ 2/3 en P+A (18-17-33), ajustado por rival (WAS x1.04 dos veces, POR x0.91 con 33). On/Off sin JJ 23.7 P+A/36 frente a 14.3. PHX vs PG PRA x1.05 (6.o), reb x1.24 (2.o), ult. 8 x1.40; ast x0.95 y ult. 8 x0.83 (riesgo). PRA 26.2. On/Off 64%: SUMA. 60%, EV +15.6% (sospechosa), justa -150. Critico 5/5",
    "tab": [
     "PHO|PG|pra"
-   ]
+   ],
+   "jug": true
   },
   {
    "f": "2026-12-14",
@@ -6202,14 +6204,15 @@
    "lo": 22.0,
    "hi": 39.0,
    "vs": "Charlotte Hornets",
-   "ln": 26.5,
-   "od": "-106",
-   "pr": 0.64,
-   "nota": "Escalera 27+ (-106). Barrett fuera hoy; con el (10 y 13-dic) 27 y 24. Sin Barrett 6/6 sobre 25.5 (29-31-34-41-39-54), ~30 tiros. Vs CHA el 7-dic: 54. CHA vs PF pts x1.06 (8.o), ult. 8 x1.23; DvP 12.o. Frenan: 2.o de back-to-back y total 211.5. Kawhi en la G League. Media 30.5 con 37 min. 25+ (-159) 72%, EV +17%; 27+ 64%, EV +24%; 29+ (+122) ~57% y mas arriba con cuota positiva (fuera). On/Off sin Barrett 34.2 pts/36, aviso 80%: SUMA. EV >15%: sospechosa (la casa ve una mediana de ~27.5). Critico 5/5",
+   "ln": 24.5,
+   "od": "-159",
+   "pr": 0.72,
+   "nota": "25+ (-159). Barrett fuera; con el (10 y 13-dic) 27 y 24. Sin Barrett 6/6 sobre 25.5 (29-31-34-41-39-54), ~30 tiros. Vs CHA el 7-dic: 54. CHA vs PF pts x1.06 (8.o), ult. 8 x1.23; DvP 12.o. Frenan: 2.o de back-to-back y total 211.5. Kawhi en la G League. 30.5 en 37 min. On/Off sin Barrett 34.2 pts/36, USG 38%: SUMA (80%). 72%, EV +17% (sospechosa), justa -257. Critico 5/5",
    "tab": [
     "CHO|PF|pts",
     "CHO|SF|pts"
-   ]
+   ],
+   "jug": true
   },
   {
    "f": "2026-12-14",
