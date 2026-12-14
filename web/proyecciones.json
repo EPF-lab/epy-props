@@ -6064,6 +6064,22 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "Kingston Flemings",
+   "k": "pra",
+   "m": 26.2,
+   "lo": 18.6,
+   "hi": 33.8,
+   "vs": "Phoenix Suns",
+   "ln": 21.5,
+   "od": "-104",
+   "pr": 0.6,
+   "nota": "Jugable en lugar del P+A (la casa del usuario solo da PRA). Misma lectura: sin JJ ni McCollum, P+A 21.4 en 34 min (partidos sin JJ ajustados por rival: WAS x1.04 dos veces, POR x0.91 con 33). Rebotes 0.12 por min y PHX vs PG reb x1.24 (2.o), ult. 8 x1.40: 4.8. PRA 26.2; sin JJ 21-18-37 (2/3). PHX vs PG PRA x1.05 (6.o). Riesgo: ast a PG ult. 8 x0.83 y rebotes de base volatiles. On/Off 64%: SUMA. 60%, EV +17.7% (sospechosa: mismo valor que el P+A a mejor cuota), justa -150. Critico 5/5: PUBLICAR",
+   "tab": [
+    "PHO|PG|pra"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Norman Powell",
    "k": "pts",
    "m": 19.6,
