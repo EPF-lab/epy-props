@@ -6048,6 +6048,22 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "Kingston Flemings",
+   "k": "pa",
+   "m": 21.4,
+   "lo": 16.3,
+   "hi": 26.5,
+   "vs": "Phoenix Suns",
+   "ln": 17.5,
+   "od": "-120",
+   "pr": 0.61,
+   "nota": "Sin Jalen Johnson (tobillo) ni McCollum, Dort, Gueye y Newell: minutos de titular (34 proy.). Sin JJ 2/3 (18-17-33). Ajustado por rival: WAS x1.04 (8.o vs PG en P+A) dos veces con McCollum, y POR x0.91 (30.o, la peor) con 33 en 39 min sin JJ ni McCollum. Ritmo neutro 0.80 por min, encogido a 0.63; PHX x1.03 (10.o): 21.4 en 34 min. Con JJ y sin McCollum 0/7. Riesgo: PHX ast a PG x0.95 (21.o) y ult. 8 x0.83. On/Off sin JJ en cancha 23.7 P+A/36 frente a 14.3 con el; aviso oficial 66%: SUMA. 61%, EV +11.8%, justa -156; EV 8% hasta -129. Critico 5/5: PUBLICAR",
+   "tab": [
+    "PHO|PG|pa"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Norman Powell",
    "k": "pts",
    "m": 19.6,
