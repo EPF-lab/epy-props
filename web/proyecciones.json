@@ -6064,6 +6064,22 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "Quentin Grimes",
+   "k": "pts",
+   "m": 17.4,
+   "lo": 12.8,
+   "hi": 22.0,
+   "vs": "New Orleans Pelicans",
+   "ln": 16.5,
+   "od": "-118",
+   "pr": 0.55,
+   "nota": "Luka fuera (pantorrilla, desde el 10-dic). Sin Luka 2/3 (23-12-24) con 38-32-39 min y 15-12-17 tiros (datos del tweet correctos). On/Off sin Luka en cancha 19.7 pts/36 (218 min) frente a 13.6 con el; encogido 18.1/36: 17.6 en 35 min. Temporada 5/22, 25-26 21/75. NOP vs SG pts x0.995 (22.o), 3pa x1.12 (3.o), DvP clasico SG 3.o; NOP en 2o de back-to-back y con plantilla nueva. 55%, EV +1.6%, justa -122; EV 8% a -103. Critico 4/5: no oficial",
+   "tab": [
+    "NOP|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Tristan Da Silva",
    "k": "tpm",
    "m": 3.4,
