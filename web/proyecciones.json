@@ -5946,6 +5946,25 @@
     "PHI|SG|ast",
     "PHI|PG|ast"
    ]
+  },
+  {
+   "f": "2026-12-14",
+   "pl": "Tristan Da Silva",
+   "k": "tpm",
+   "m": 3.4,
+   "lo": 2.4,
+   "hi": 4.4,
+   "vs": "Philadelphia 76ers",
+   "ln": 2.5,
+   "od": "-124",
+   "pr": 0.62,
+   "nota": "Escalera 3+ -124. 14/21 con 3+, L10 7/10, L5 4/5. 9.7 intentos/36 al 44.6% (insostenible; lo bajo a ~39%). Franz fuera (nuevo): sin el en cancha FGA/36 15.1 frente a 11.7 y 5.1 triples/36. 31 min. PHI vs SF intentos x0.96 (19.o), metidos x0.99, DvP 10.o. Vs PHI 2 y 5. Modelo 67%, combinada 59%: 62%. EV +12%, justa -163. 4+ +160 ~44% (EV +14% pero cuota positiva: fuera de compuerta); 5+ +309 ~26% (EV +6%). On/Off 0,75 suma. Riesgo: su tiro bajara. Critico 5/5",
+   "tab": [
+    "PHI|SF|tpm",
+    "PHI|SF|3pa",
+    "PHI|PF|tpm",
+    "PHI|PF|3pa"
+   ]
   }
  ]
 }
