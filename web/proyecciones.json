@@ -5965,6 +5965,23 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "Cedric Coward",
+   "k": "pts",
+   "m": 18.5,
+   "sd": "U",
+   "lo": 14.5,
+   "hi": 22.5,
+   "vs": "Golden State Warriors",
+   "ln": 19.5,
+   "od": "-110",
+   "pr": 0.56,
+   "nota": "Under. 18/25 bajo 19.5, L10 6/10. Sin Jerome 4/7 bajo (dato del tweet, correcto). Pero hoy faltan Jerome Y Boozer: On/Off sin los dos 23.1 pts/36, USG 27.1 (19.3 en 30 min, 277 min de muestra); los 2 partidos sin los dos: 17 y 25. GSW vs SF pts x1.11 (6.o), 3pa x1.15; DvP clasico SF 20.o. Modelo 62% (proy 17.5, no ve la doble baja); la combinada (70%) pesa la temporada pasada. 56%, EV +6.9%, justa -127; EV 8% a -107. Critico: no oficial",
+   "tab": [
+    "GSW|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Jaime Jaquez Jr.",
    "k": "pts",
    "m": 15.8,
