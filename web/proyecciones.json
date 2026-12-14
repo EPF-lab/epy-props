@@ -5912,6 +5912,23 @@
    "tab": [
     "SAC|PF|ast"
    ]
+  },
+  {
+   "f": "2026-12-14",
+   "pl": "Anthony Black",
+   "k": "ast",
+   "m": 5.4,
+   "lo": 4.4,
+   "hi": 6.4,
+   "vs": "Philadelphia 76ers",
+   "ln": 4.5,
+   "od": "-137",
+   "pr": 0.6,
+   "nota": "Franz fuera (nuevo, tobillo) y Banchero fuera. Con Suggs de vuelta 8/11 sobre 4.5; temporada 14/19, L10 7/10. Minutos bajaron (L5 27.2); sin Franz proyecto 32. On/Off: 7.0 ast/36 con Suggs en banca y 3.4 con Suggs en cancha; la baja de Franz no cambia su ritmo (7.0 vs 7.1). PHI vs PG ast x1.02 (12.o), DvP 18.o; vs SG x0.92. Vs PHI 6 y 6. 60%, EV +3.8%, justa -150; EV 8% a -125. Critico 4/5: no oficial",
+   "tab": [
+    "PHI|PG|ast",
+    "PHI|SG|ast"
+   ]
   }
  ]
 }
