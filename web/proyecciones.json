@@ -5999,6 +5999,25 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "Danny Wolf",
+   "k": "tpm",
+   "m": 2.4,
+   "lo": 1.5,
+   "hi": 3.3,
+   "vs": "Detroit Pistons",
+   "ln": 1.5,
+   "od": "-137",
+   "pr": 0.6,
+   "nota": "Con 25+ min 8/11 con 2+. Intentos ult. 4: 6-8-10-6. Mete el 50.6% de triple (insostenible; calculo con 38%). Murphy fuera: ~6.5 intentos. DET vs C 3pa x0.98 (17.o), vs PF x0.93 (23.o); sin Duren ni Reed C x1.06, PF x0.90 (3 rivales). 60%, EV +3.8%, justa -150; EV 8% a -125. Peor que los 9+ puntos (65%): una sola jugada",
+   "tab": [
+    "DET|C|tpm",
+    "DET|C|3pa",
+    "DET|PF|tpm",
+    "DET|PF|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Dillon Brooks",
    "k": "pts",
    "m": 20.5,
