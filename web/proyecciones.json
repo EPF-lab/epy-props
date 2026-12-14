@@ -5634,7 +5634,9 @@
    "nota": "4 seguidos con 37+ (38-37-55-42); temporada 13/22, 25-26 26/72. CHI vs C PRA x1.04 (12.o), ult 8 x1.18; pts x1.07 (8.o); DvP clasico C pts 2.o, reb 4.o. Vs CHI 41-43-41-56. HOU -10.5: con 31 min o menos solo 3/31 sobre 37.5; proyecto 33 min (media 35.2). Modelo 65% con 34.5 min; con paliza: 55%. EV +3%; cuota justa -122; EV 8% a -104. On/Off 0,55 coincide. Critico 3/5: no oficial",
    "tab": [
     "CHI|C|pra"
-   ]
+   ],
+   "act": 37,
+   "res": "L"
   },
   {
    "f": "2026-12-13",
@@ -5650,7 +5652,9 @@
    "nota": "Escalera 11+ -110. Pritchard fuera (personal); George y Queta duda. Temporada 4/25 con 11+; con 24+ min (desde 25-26) 11/33 con 11+ y 21/33 con 9+. BRK vs SF pts x1.05 (12.o) pero ult 8 x0.80; DvP clasico SF 12.o. On/Off sin Pritchard 14.4 pts/36 (102 min, muestra corta). Ritmo 0.33 pts/min, 26-28 min: 9.3 pts. 11+ 38% (justa +163), EV -27%. 9+ -239: 62-64%, EV -10%. 13+ +142: ~22%, EV -47%. No hay valor en la escalera; el lado bueno seria Under 10.5 (justa -163). Critico: no oficial",
    "tab": [
     "BRK|SF|pts"
-   ]
+   ],
+   "act": 12,
+   "res": "W"
   },
   {
    "f": "2026-12-13",
@@ -5667,7 +5671,9 @@
    "tab": [
     "BOS|C|pa",
     "BOS|PF|pa"
-   ]
+   ],
+   "act": 12,
+   "res": "W"
   },
   {
    "f": "2026-12-13",
@@ -5685,7 +5691,9 @@
     "BOS|C|pts",
     "BOS|PF|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 8,
+   "res": "L"
   },
   {
    "f": "2026-12-13",
@@ -5704,7 +5712,9 @@
     "BOS|C|3pa",
     "BOS|PF|tpm",
     "BOS|PF|3pa"
-   ]
+   ],
+   "act": 2,
+   "res": "W"
   },
   {
    "f": "2026-12-13",
@@ -5720,7 +5730,9 @@
    "nota": "Vuelve LaVine (minutos vigilados). Con LaVine 24.5 pts, 22 FGA, 25+ en 7/16; sin el 4/7. Vs NOP 34 y 32 (26 y 25 FGA). NOP vs PG pts x1.19 (1.o, senal over; ult 8 x1.23, 20/28 superaron); DvP clasico 5.o x1.04. 0.666/min x 36 min x 1.11. Total 231.5. Modelo 60%, historial 48%: 57%. EV +7%; cuota justa -133; oficial hasta -112. On/Off 0,50 -> RESTA (chequeo; con LaVine y Sabonis en cancha 21,5 pts por 36, USG 29%; sin LaVine 30,6). Critico 2/5: EV 7%, minutos 36 vs 38, puntos sin rol nuevo: no oficial",
    "tab": [
     "NOP|PG|pts"
-   ]
+   ],
+   "act": 36,
+   "res": "W"
   },
   {
    "f": "2026-12-13",
@@ -5736,7 +5748,9 @@
    "nota": "10/19 sobre 24.5, L10 6/10; 27 min (media 5 27.8). DET vs C PRA x1.01 (13.o): reb x1.18 (2.o), pts x0.94 (21.o), ast x0.82 (28.o); DvP clasico C pts 24.o, reb 23.o. DET sin Paul Reed, su ultimo pivot (Duren fuera casi toda la temporada): +1 en rebotes. Vs DET 33-36-24. IND -1.5. Modelo 49%, +Reed fuera: 55%. EV +2%; cuota justa -122; EV 8% a -104. On/Off 0,50. Critico 4/5 (EV): no oficial",
    "tab": [
     "DET|C|pra"
-   ]
+   ],
+   "act": 47,
+   "res": "W"
   },
   {
    "f": "2026-12-13",
@@ -5753,7 +5767,9 @@
    "tab": [
     "BRK|SF|ast",
     "BRK|PF|ast"
-   ]
+   ],
+   "act": 11,
+   "res": "W"
   },
   {
    "f": "2026-12-13",
@@ -5770,7 +5786,9 @@
    "tab": [
     "TOR|PF|pts",
     "TOR|SF|pts"
-   ]
+   ],
+   "act": 6,
+   "res": "L"
   },
   {
    "f": "2026-12-13",
@@ -5787,7 +5805,9 @@
    "tab": [
     "IND|SG|pts",
     "IND|SF|pts"
-   ]
+   ],
+   "act": 10,
+   "res": "L"
   },
   {
    "f": "2026-12-13",
@@ -5805,7 +5825,8 @@
    "tab": [
     "BRK|PG|pts",
     "BRK|SG|pts"
-   ]
+   ],
+   "res": "NJ"
   },
   {
    "f": "2026-12-13",
@@ -5824,7 +5845,9 @@
     "OKC|SF|3pa",
     "OKC|SG|tpm",
     "OKC|SG|3pa"
-   ]
+   ],
+   "act": 2,
+   "res": "W"
   },
   {
    "f": "2026-12-13",
@@ -5841,7 +5864,9 @@
    "tab": [
     "CHI|PG|pts",
     "CHI|SG|pts"
-   ]
+   ],
+   "act": 0,
+   "res": "L"
   },
   {
    "f": "2026-12-13",
@@ -5858,7 +5883,9 @@
    "tab": [
     "OKC|PF|pts",
     "OKC|SF|pts"
-   ]
+   ],
+   "act": 24,
+   "res": "L"
   },
   {
    "f": "2026-12-13",
@@ -5875,7 +5902,9 @@
    "tab": [
     "LAC|PG|ast",
     "LAC|SG|ast"
-   ]
+   ],
+   "act": 6,
+   "res": "L"
   },
   {
    "f": "2026-12-13",
@@ -5895,7 +5924,9 @@
     "CHI|PF|3pa",
     "CHI|SF|tpm",
     "CHI|SF|3pa"
-   ]
+   ],
+   "act": 0,
+   "res": "W"
   },
   {
    "f": "2026-12-13",
@@ -5911,7 +5942,9 @@
    "nota": "Murray se fue hace un mes (ultimo partido 11-nov), no es nuevo. Sin el 6/11 sobre 3.5; ult 5 4/5 (5-5-5-3-6) con 18 FGA; temporada 9/22. SAC vs PF ast x1.05 (12.o), 2a mitad x1.22, ult 8 x1.25; DvP clasico PF 7.o. Vs SAC 5-3-2-5. Hoy debuta Porter Jr.; se fueron Murphy y Poole. Modelo 42% (ritmo temporada), ritmo sin Murray ~55%: 48%. EV -4%; cuota justa +108; EV 8% a +125. On/Off 0,39 RESTA. Critico 3/5: no oficial",
    "tab": [
     "SAC|PF|ast"
-   ]
+   ],
+   "act": 3,
+   "res": "L"
   },
   {
    "f": "2026-12-14",
@@ -5964,7 +5997,8 @@
     "PHI|SF|3pa",
     "PHI|PF|tpm",
     "PHI|PF|3pa"
-   ]
+   ],
+   "jug": true
   }
  ]
 }
