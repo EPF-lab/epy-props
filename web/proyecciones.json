@@ -5982,6 +5982,22 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "Dillon Brooks",
+   "k": "pts",
+   "m": 20.5,
+   "lo": 16.3,
+   "hi": 24.7,
+   "vs": "Atlanta Hawks",
+   "ln": 17.5,
+   "od": "-112",
+   "pr": 0.6,
+   "nota": "Rol nuevo por el traspaso de Green (2-dic): sin el 4/4 (20-32-33-28) con 18.5 tiros; con Murray (desde 10-dic) 33 y 28. On/Off sin Green en cancha 24.0 pts/36 y 20.2 FGA/36 (271 min) frente a 19.2 con el; el aviso automatico RESTA no ve el traspaso. Linea 17.5 = su media de temporada. Ritmo encogido a 0.65 pts/min, 32 min: 20.5. ATL vs SF pts x1.02 (16.o), DvP 5.o; ATL sin Dort ni Jalen Johnson (sin muestra: x1.00). Modelo 56%: 60%. EV +13.6%, justa -150. 20+ a +138 ~52% (cuota positiva). Critico 5/5 (rol nuevo con criterio del usuario)",
+   "tab": [
+    "ATL|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Jaime Jaquez Jr.",
    "k": "pts",
    "m": 15.8,
