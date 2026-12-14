@@ -6196,6 +6196,23 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "Scottie Barnes",
+   "k": "pts",
+   "m": 30.5,
+   "lo": 22.0,
+   "hi": 39.0,
+   "vs": "Charlotte Hornets",
+   "ln": 26.5,
+   "od": "-106",
+   "pr": 0.64,
+   "nota": "Escalera 27+ (-106). Barrett fuera hoy; con el (10 y 13-dic) 27 y 24. Sin Barrett 6/6 sobre 25.5 (29-31-34-41-39-54), ~30 tiros. Vs CHA el 7-dic: 54. CHA vs PF pts x1.06 (8.o), ult. 8 x1.23; DvP 12.o. Frenan: 2.o de back-to-back y total 211.5. Kawhi en la G League. Media 30.5 con 37 min. 25+ (-159) 72%, EV +17%; 27+ 64%, EV +24%; 29+ (+122) ~57% y mas arriba con cuota positiva (fuera). On/Off sin Barrett 34.2 pts/36, aviso 80%: SUMA. EV >15%: sospechosa (la casa ve una mediana de ~27.5). Critico 5/5",
+   "tab": [
+    "CHO|PF|pts",
+    "CHO|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Tristan Da Silva",
    "k": "tpm",
    "m": 3.4,
