@@ -5948,6 +5948,22 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "AJ Dybantsa",
+   "k": "reb",
+   "m": 9.2,
+   "lo": 6.4,
+   "hi": 12.0,
+   "vs": "Boston Celtics",
+   "ln": 7.5,
+   "od": "109",
+   "pr": 0.6,
+   "nota": "Ult. 10: 8/10 (9.5); temporada 11/21. 0.245 reb por min en 35 min. BOS vs SF reb x1.12 (3.o), vs PF x1.07 (9.o); DvP SF 12.o. BOS en 2.o de back-to-back sin Tatum, Robinson (descanso) ni Pritchard: SF x1.11, PF x1.24 encogidos. Vs BOS 11 reb en 41 min. On/Off 51%: RESTA. 60%, EV +25% (sospechosa). Cuota positiva: fuera de la compuerta. Critico 5/5: no oficial",
+   "tab": [
+    "BOS|SF|reb"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Anthony Black",
    "k": "ast",
    "m": 5.4,
