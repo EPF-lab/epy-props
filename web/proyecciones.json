@@ -5982,6 +5982,23 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "Danny Wolf",
+   "k": "pts",
+   "m": 12.0,
+   "lo": 8.6,
+   "hi": 15.4,
+   "vs": "Detroit Pistons",
+   "ln": 8.5,
+   "od": "-140",
+   "pr": 0.65,
+   "nota": "Cuota supuesta -140 (falta la real). Ayer vs BOS 32 min y 8 pts (3-8, sin tiros libres): los minutos se sostuvieron, fallo el tiro. Hoy Trey Murphy fuera (nuevo) = mas tiros. Con 25+ min 9/11 con 9+. Ritmo 0.43 por min; DET vs C pts x0.94 (21.o), ult. 8 x0.86; vs PF x0.94 (24.o), ult. 8 x0.78; DvP C 24.o y PF 28.o. DET sin Duren ni Reed (3 rivales): C x1.00, PF x0.67. 12.0 en 30 min. 65%, justa -186; EV 8% hasta -151. On/Off 70%: SUMA. Critico 5/5",
+   "tab": [
+    "DET|C|pts",
+    "DET|PF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Dillon Brooks",
    "k": "pts",
    "m": 20.5,
