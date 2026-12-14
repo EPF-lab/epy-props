@@ -6032,6 +6032,22 @@
   },
   {
    "f": "2026-12-14",
+   "pl": "Kevin Porter Jr.",
+   "k": "pts",
+   "m": 12.6,
+   "lo": 8.5,
+   "hi": 16.7,
+   "vs": "Philadelphia 76ers",
+   "ln": 11.5,
+   "od": "-114",
+   "pr": 0.55,
+   "nota": "4 partidos en ORL: 0-5-24-14 con 13-14-22-17 min. Franz fuera (nuevo). On/Off sin Franz 34.4 pts/36 y USG 35% pero en solo 18 min; encogido 22.4/36. Con Franz 19.5/36, USG 24%. Todo depende de los minutos: 16 min ~42%, 20 min ~55%, 24 min ~68%: 55%. PHI vs PG pts x1.06 (6.o), DvP 23.o; vs SG x1.06. EV +3.2%, justa -122; EV 8% a -104. Critico 4/5: no oficial",
+   "tab": [
+    "PHI|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-14",
    "pl": "Norman Powell",
    "k": "pts",
    "m": 19.6,
