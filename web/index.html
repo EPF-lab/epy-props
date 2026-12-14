@@ -1069,12 +1069,15 @@ function abN(ab){if(!AB2N){AB2N={};Object.entries(D.teams).forEach(([n,v])=>AB2N
 function rkOf(ab,pos,mk){const key=ab+pos+mk;if(key in rkC)return rkC[key];const n=abN(ab);return rkC[key]=n?rank(n,pos,MK[mk].i):null}
 const NUEVA=20261001; // partidos desde esta fecha = temporada 2026-27
 const tempDe=dt=>{const y=Math.floor(dt/10000),m=Math.floor(dt/100)%100,a=m>=10?y:y-1;return a+"-"+String(a+1).slice(2)}; // AAAAMMDD -> "2025-26"
+// partidos que un compañero jugó de verdad: si salió antes de tiempo (lesión en el 1er cuarto) cuenta como "sin él".
+// Umbral: menos de 10 min y menos de la mitad de sus minutos de media.
+function jugoDe(mr){const av=mr.reduce((a,r)=>a+r[5],0)/(mr.length||1),u=Math.min(10,av/2);return new Set(mr.filter(r=>r[5]>=u).map(r=>r[0]))}
 function detRows(){const d=DT,id=d.x.p[10],h=HIST&&HIST.p[id];if(!h)return null;let rows=h.slice().sort((a,b)=>a[1]-b[1]);
 if(d.se&&d.se!=="all")rows=rows.filter(r=>tempDe(r[1])===d.se);
 if(d.mn)rows=rows.filter(r=>r[5]>=d.mn); // minutos mínimos
 if(d.onlyRival){const ab=D.teams[d.x.op][1];rows=rows.filter(r=>r[3]===ab)}
 if(d.rkR!=="all"){const q=d.rkR.split("-").map(Number);rows=rows.filter(r=>{const k=rkOf(r[3],d.x.p[3],d.rkMk);return k!=null&&k>=q[0]&&k<=q[1]})}
-if(d.mate&&HIST.p[d.mate]){const win={};HIST.p[d.mate].forEach(r=>{const w=win[r[2]]=win[r[2]]||{lo:r[1],hi:r[1],g:new Set()};w.lo=Math.min(w.lo,r[1]);w.hi=Math.max(w.hi,r[1]);w.g.add(r[0])});
+if(d.mate&&HIST.p[d.mate]){const win={},jg=jugoDe(HIST.p[d.mate]);HIST.p[d.mate].forEach(r=>{const w=win[r[2]]=win[r[2]]||{lo:r[1],hi:r[1],g:new Set()};w.lo=Math.min(w.lo,r[1]);w.hi=Math.max(w.hi,r[1]);if(jg.has(r[0]))w.g.add(r[0])});
 const ult=HIST.p[d.mate].reduce((m,r)=>r[1]>m[1]?r:m);win[ult[2]].hi=Infinity; // en su equipo actual la ventana sigue abierta: cuentan los partidos que se está perdiendo ahora (lesión)
 rows=rows.filter(r=>{const w=win[r[2]];if(!w)return false;const c=w.g.has(r[0]);return d.mw==="con"?c:(!c&&r[1]>=w.lo&&r[1]<=w.hi)})}
 return d.N==="all"?rows:rows.slice(-d.N)}
@@ -1274,7 +1277,7 @@ if(VS.se!=="all")rows=rows.filter(r=>tempDe(r[1])===VS.se);
 if(VS.ha!=="all")rows=rows.filter(r=>VS.ha==="h"?r[4]:!r[4]);
 if(VS.mn)rows=rows.filter(r=>r[5]>=VS.mn);
 if(VS.riv)rows=rows.filter(r=>r[3]===opp);
-Object.entries(VS.mates).forEach(([mid,w])=>{const mr=HIST.p[mid];if(!mr)return;const pl=new Set(mr.map(r=>r[0])),on=new Set(mr.map(r=>tempDe(r[1])+r[2]));
+Object.entries(VS.mates).forEach(([mid,w])=>{const mr=HIST.p[mid];if(!mr)return;const pl=jugoDe(mr),on=new Set(mr.map(r=>tempDe(r[1])+r[2]));
 rows=rows.filter(r=>on.has(tempDe(r[1])+r[2])&&(w==="con"?pl.has(r[0]):!pl.has(r[0])))});
 return rows}
 
