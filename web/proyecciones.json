@@ -5999,6 +5999,23 @@
     "PHI|PF|3pa"
    ],
    "jug": true
+  },
+  {
+   "f": "2026-12-14",
+   "pl": "Tyrese Maxey",
+   "k": "pts",
+   "m": 23.6,
+   "lo": 19.6,
+   "hi": 27.6,
+   "vs": "Orlando Magic",
+   "ln": 23.5,
+   "od": "-104",
+   "pr": 0.5,
+   "nota": "17/25 en la temporada pero L10 4/10. Brown fuera desde el 21-nov (no es nuevo): sin Brown 4/9. On/Off sin Brown y con Embiid: 21.1 pts/36 (USG 26.7) frente a 25.6 con los dos. ORL vs PG pts x0.94 (27.o), ult 8 x0.97; vs SG x1.06 pero ult 8 x0.89; DvP clasico PG 11.o. Vs ORL 29 (12-dic, 18 TL). Modelo 52%; la combinada (60%) pesa la temporada pasada (50/70). 50%, EV -2%, justa -100. Critico 3/5: no oficial",
+   "tab": [
+    "ORL|PG|pts",
+    "ORL|SG|pts"
+   ]
   }
  ]
 }
