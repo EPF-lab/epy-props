@@ -6288,6 +6288,40 @@
   },
   {
    "f": "2026-12-15",
+   "pl": "Deni Avdija",
+   "k": "pts",
+   "m": 26.8,
+   "lo": 21.0,
+   "hi": 32.5,
+   "vs": "Denver Nuggets",
+   "ln": 24.5,
+   "od": "-140",
+   "pr": 0.62,
+   "nota": "Sin Lillard ni Holiday 2/3 (23, 27, 25) con 20.3 tiros en 35.7 min; sin Lillard 4/6. Temporada 11/23, varias en 23-24. 28 a DEN el 2-nov. DEN vs SF pts x1.12 y PF x1.10 (5.o las dos), ult. 8 x1.31 y x1.33; DvP clasico 6.o y 3.o. On/Off sin los dos: 27.4 por 36. 62%: EV +6.3%, justa -163, minima -134. A -140 no pasa la compuerta (EV < 8%).",
+   "tab": [
+    "DEN|SF|pts",
+    "DEN|PF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-15",
+   "pl": "Devin Vassell",
+   "k": "pts",
+   "m": 13.2,
+   "lo": 9.5,
+   "hi": 17.0,
+   "vs": "Cleveland Cavaliers",
+   "ln": 11.5,
+   "od": "-112",
+   "pr": 0.6,
+   "nota": "Sin Fox ni Keldon Johnson; Harper en duda. Sin Fox 12+ en 3/4 (6, 16, 18, 12), sin Fox ni Harper 3/3. De visita 8/11 (14.5), local 5/14 (9.9). Temporada 13/25. CLE vs SG pts x1.01 (17.o), intentos de 3 x0.92 (25.o); DvP clasico 17.o x1.00. 35 min. Riesgo: margen corto y 37% en tiros sin Fox. 60%: EV +13.6%, justa -150, minima -125. Critico 5/5.",
+   "tab": [
+    "CLE|SG|pts",
+    "CLE|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-15",
    "pl": "Donovan Clingan",
    "k": "pr",
    "m": 25.0,
