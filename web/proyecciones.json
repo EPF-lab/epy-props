@@ -5960,7 +5960,9 @@
    "nota": "Ult. 10: 8/10 (9.5); temporada 11/21. 0.245 reb por min en 35 min. BOS vs SF reb x1.12 (3.o), vs PF x1.07 (9.o); DvP SF 12.o. BOS en 2.o de back-to-back sin Tatum, Robinson (descanso) ni Pritchard: SF x1.11, PF x1.24 encogidos. Vs BOS 11 reb en 41 min. On/Off 51%: RESTA. 60%, EV +25% (sospechosa). Cuota positiva: fuera de la compuerta. Critico 5/5: no oficial",
    "tab": [
     "BOS|SF|reb"
-   ]
+   ],
+   "act": 4,
+   "res": "L"
   },
   {
    "f": "2026-12-14",
@@ -5977,7 +5979,9 @@
    "tab": [
     "PHI|PG|ast",
     "PHI|SG|ast"
-   ]
+   ],
+   "act": 8,
+   "res": "W"
   },
   {
    "f": "2026-12-14",
@@ -5994,7 +5998,9 @@
    "nota": "Under. 18/25 bajo 19.5, L10 6/10. Sin Jerome 4/7 bajo (dato del tweet, correcto). Pero hoy faltan Jerome Y Boozer: On/Off sin los dos 23.1 pts/36, USG 27.1 (19.3 en 30 min, 277 min de muestra); los 2 partidos sin los dos: 17 y 25. GSW vs SF pts x1.11 (6.o), 3pa x1.15; DvP clasico SF 20.o. Modelo 62% (proy 17.5, no ve la doble baja); la combinada (70%) pesa la temporada pasada. 56%, EV +6.9%, justa -127; EV 8% a -107. Critico: no oficial",
    "tab": [
     "GSW|SF|pts"
-   ]
+   ],
+   "act": 44,
+   "res": "L"
   },
   {
    "f": "2026-12-14",
@@ -6011,7 +6017,9 @@
    "tab": [
     "DET|C|pts",
     "DET|PF|pts"
-   ]
+   ],
+   "act": 0,
+   "res": "L"
   },
   {
    "f": "2026-12-14",
@@ -6030,7 +6038,9 @@
     "DET|C|3pa",
     "DET|PF|tpm",
     "DET|PF|3pa"
-   ]
+   ],
+   "act": 0,
+   "res": "L"
   },
   {
    "f": "2026-12-14",
@@ -6046,7 +6056,9 @@
    "nota": "Rol nuevo por el traspaso de Green (2-dic): sin el 4/4 (20-32-33-28) con 18.5 tiros; con Murray (desde 10-dic) 33 y 28. On/Off sin Green en cancha 24.0 pts/36 y 20.2 FGA/36 (271 min) frente a 19.2 con el; el aviso automatico RESTA no ve el traspaso. Linea 17.5 = su media de temporada. Ritmo encogido a 0.65 pts/min, 32 min: 20.5. ATL vs SF pts x1.02 (16.o), DvP 5.o; ATL sin Dort ni Jalen Johnson (sin muestra: x1.00). Modelo 56%: 60%. EV +13.6%, justa -150. 20+ a +138 ~52% (cuota positiva). Critico 5/5 (rol nuevo con criterio del usuario)",
    "tab": [
     "ATL|SF|pts"
-   ]
+   ],
+   "act": 16,
+   "res": "L"
   },
   {
    "f": "2026-12-14",
@@ -6063,7 +6075,9 @@
    "tab": [
     "MIA|SF|ra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 6,
+   "res": "W"
   },
   {
    "f": "2026-12-14",
@@ -6080,7 +6094,8 @@
    "tab": [
     "DAL|SF|pts",
     "DAL|SG|pts"
-   ]
+   ],
+   "res": "NJ"
   },
   {
    "f": "2026-12-14",
@@ -6097,7 +6112,9 @@
    "tab": [
     "PHI|SG|ast",
     "PHI|PG|ast"
-   ]
+   ],
+   "act": 7,
+   "res": "W"
   },
   {
    "f": "2026-12-14",
@@ -6113,7 +6130,9 @@
    "nota": "Sin Duren ni Reed juega de pivot: 33-18-19 con 30-24-33 min (3/3 sobre 14.5); temporada 8/23. Ritmo 0.48 pts por min, 30 min. BRK vs PF pts x1.14 (1.o), vs C x1.14 (7.o); DvP C 7.o, PF 6.o. BRK sin Wagner (solo Sharpe y Wolf): PF x1.20, C x1.08. BRK si frena rebotes de C: x0.84 (29.o). Reb 5.5: 50%, sin valor. PRA 21.5 a -106: 53%, EV +3%. Triples 1.5 a +102: cuota positiva. 57%, EV +7.0%, justa -133; EV 8% a -112. On/Off 60%: coincide. Critico 4/5: no oficial",
    "tab": [
     "BRK|PF|pts"
-   ]
+   ],
+   "act": 8,
+   "res": "L"
   },
   {
    "f": "2026-12-14",
@@ -6129,7 +6148,9 @@
    "nota": "4 partidos en ORL: 0-5-24-14 con 13-14-22-17 min. Franz fuera (nuevo). On/Off sin Franz 34.4 pts/36 y USG 35% pero en solo 18 min; encogido 22.4/36. Con Franz 19.5/36, USG 24%. Todo depende de los minutos: 16 min ~42%, 20 min ~55%, 24 min ~68%: 55%. PHI vs PG pts x1.06 (6.o), DvP 23.o; vs SG x1.06. EV +3.2%, justa -122; EV 8% a -104. Critico 4/5: no oficial",
    "tab": [
     "PHI|PG|pts"
-   ]
+   ],
+   "act": 10,
+   "res": "L"
   },
   {
    "f": "2026-12-14",
@@ -6145,7 +6166,9 @@
    "nota": "Sin Jalen Johnson (tobillo) ni McCollum, Dort, Gueye y Newell: minutos de titular (34 proy.). Sin JJ 2/3 (18-17-33). Ajustado por rival: WAS x1.04 (8.o vs PG en P+A) dos veces con McCollum, y POR x0.91 (30.o, la peor) con 33 en 39 min sin JJ ni McCollum. Ritmo neutro 0.80 por min, encogido a 0.63; PHX x1.03 (10.o): 21.4 en 34 min. Con JJ y sin McCollum 0/7. Riesgo: PHX ast a PG x0.95 (21.o) y ult. 8 x0.83. On/Off sin JJ en cancha 23.7 P+A/36 frente a 14.3 con el; aviso oficial 66%: SUMA. 61%, EV +11.8%, justa -156; EV 8% hasta -129. Critico 5/5: PUBLICAR",
    "tab": [
     "PHO|PG|pa"
-   ]
+   ],
+   "act": 24,
+   "res": "W"
   },
   {
    "f": "2026-12-14",
@@ -6162,7 +6185,9 @@
    "tab": [
     "PHO|PG|pra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 26,
+   "res": "W"
   },
   {
    "f": "2026-12-14",
@@ -6178,7 +6203,9 @@
    "nota": "19+ a -125 (Sella). Vuelve del isquio: 14 pts en 26 min el jueves, descanso ayer; ESPN no descarta restriccion. 6/14 con 19+, L10 4/10. Sin Wilson (fuera desde el 13-nov) 27.8 pts/36 (21 en 28 min, como dice el tweet) pero 3/6 con 19+. MIA vs SG pts x1.01 (14.o), ult 8 x0.84; DvP clasico SG 1.o. Modelo 61% con 29.5 min, 53% con 27: 55%. EV -1%, justa -122. Critico 2/5: minutos por debajo de su media y puntos sin rol nuevo",
    "tab": [
     "MIA|SG|pts"
-   ]
+   ],
+   "act": 34,
+   "res": "W"
   },
   {
    "f": "2026-12-14",
@@ -6194,7 +6221,9 @@
    "nota": "Luka fuera (pantorrilla, desde el 10-dic). Sin Luka 2/3 (23-12-24) con 38-32-39 min y 15-12-17 tiros (datos del tweet correctos). On/Off sin Luka en cancha 19.7 pts/36 (218 min) frente a 13.6 con el; encogido 18.1/36: 17.6 en 35 min. Temporada 5/22, 25-26 21/75. NOP vs SG pts x0.995 (22.o), 3pa x1.12 (3.o), DvP clasico SG 3.o; NOP en 2o de back-to-back y con plantilla nueva. 55%, EV +1.6%, justa -122; EV 8% a -103. Critico 4/5: no oficial",
    "tab": [
     "NOP|SG|pts"
-   ]
+   ],
+   "act": 19,
+   "res": "W"
   },
   {
    "f": "2026-12-14",
@@ -6212,7 +6241,9 @@
     "CHO|PF|pts",
     "CHO|SF|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 29,
+   "res": "W"
   },
   {
    "f": "2026-12-14",
@@ -6232,7 +6263,9 @@
     "PHI|PF|tpm",
     "PHI|PF|3pa"
    ],
-   "jug": true
+   "jug": true,
+   "act": 3,
+   "res": "W"
   },
   {
    "f": "2026-12-14",
@@ -6249,7 +6282,9 @@
    "tab": [
     "ORL|PG|pts",
     "ORL|SG|pts"
-   ]
+   ],
+   "act": 15,
+   "res": "L"
   },
   {
    "f": "2026-12-15",
