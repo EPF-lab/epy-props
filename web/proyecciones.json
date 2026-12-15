@@ -6254,6 +6254,22 @@
   {
    "f": "2026-12-15",
    "pl": "Donovan Clingan",
+   "k": "pr",
+   "m": 25.0,
+   "lo": 19.0,
+   "hi": 31.0,
+   "vs": "Denver Nuggets",
+   "ln": 24.5,
+   "od": "-110",
+   "pr": 0.51,
+   "nota": "Vs DEN 25+ en 5/8 (5, 28, 37, 20, 24, 31, 30, 35), todos con Jokic. Sin Lillard 25+ en 2/7 (22, 24, 30, 27, 18, 16, 22) y sin Lillard ni Holiday 0/3. DEN vs C P+R x1.05 (9.o), ult. 8 x1.15; DvP clasico pts 15.o, reb 21.o. 30 min. 51%: EV -2.6%, justa -104, minima +112. No pasa la compuerta. Mejor linea: 22+ hasta -150.",
+   "tab": [
+    "DEN|C|pr"
+   ]
+  },
+  {
+   "f": "2026-12-15",
+   "pl": "Donovan Clingan",
    "k": "pts",
    "m": 13.0,
    "lo": 9.0,
