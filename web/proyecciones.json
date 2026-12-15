@@ -6250,6 +6250,22 @@
     "ORL|PG|pts",
     "ORL|SG|pts"
    ]
+  },
+  {
+   "f": "2026-12-15",
+   "pl": "Scoot Henderson",
+   "k": "pts",
+   "m": 14.8,
+   "lo": 11.0,
+   "hi": 18.5,
+   "vs": "Denver Nuggets",
+   "ln": 13.5,
+   "od": "-125",
+   "pr": 0.58,
+   "nota": "Holiday fuera y Lillard dudoso. Sin Lillard 14+ en 5/7 (18, 20, 11, 26, 15, 9, 19), 29.4 min; sin los dos 2/3 (15, 9, 19) en 26.7 min. DEN vs PG pts x0.88 (30.o, ult. 8 x0.83), vs SG x1.00 (21.o); DvP clasico PG 24.o x0.97, SG 15.o. Contra DEN el 2-nov: 8 en 26 min. On/Off sin los dos: 23.1 por 36 (158 min). Morant jugo 39 min el ultimo. 58%: EV +4.4%, justa -138, minima -115. No pasa la compuerta (EV < 8%).",
+   "tab": [
+    "DEN|PG|pts"
+   ]
   }
  ]
 }
