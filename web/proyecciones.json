@@ -6253,6 +6253,22 @@
   },
   {
    "f": "2026-12-15",
+   "pl": "Donovan Clingan",
+   "k": "pts",
+   "m": 13.0,
+   "lo": 9.0,
+   "hi": 17.0,
+   "vs": "Denver Nuggets",
+   "ln": 12.5,
+   "od": "-110",
+   "pr": 0.52,
+   "nota": "Vs DEN 13+ en 6/8 (3, 21, 17, 5, 15, 18, 18, 17), todos con Jokic. Pero sin Lillard 13+ en 2/7 (10, 11, 17, 13, 12, 6, 10) y sin Lillard ni Holiday 0/3 (12, 6, 10). Temporada 8/25. DEN vs C pts x1.05 (11.o), ult. 8 x1.19; DvP clasico 15.o x0.99. 30 min. Sus bajas no le suben el rol. 52%: EV -0.7%, justa -108, minima +108. No pasa la compuerta.",
+   "tab": [
+    "DEN|C|pts"
+   ]
+  },
+  {
+   "f": "2026-12-15",
    "pl": "Scoot Henderson",
    "k": "pts",
    "m": 14.8,
