@@ -6472,6 +6472,22 @@
   },
   {
    "f": "2026-12-16",
+   "pl": "Brice Sensabaugh",
+   "k": "pts",
+   "m": 14.0,
+   "lo": 8.0,
+   "hi": 20.0,
+   "vs": "Chicago Bulls",
+   "ln": 9.5,
+   "od": "-139",
+   "pr": 0.72,
+   "nota": "10+ en 16/27 (media 12.1), L10 8/10. Con 22+ min 10/12 (17.8); con menos de 18, 3/12. Sin Peterson (30.6 min) ni Green proyecto 26 min; el 14-dic, con Peterson 10 min, jugo 22 e hizo 6. Sin Peterson en cancha 22.8 por 36 (con el, 19.4). CHI pts vs SF x1.05 (12.o); DvP clasico 10.o; frena los triples (x0.78, 28.o). On/Off 83%: suma. 72%: EV +23.8%, justa -257, minima -200. Critico 4/5 (minutos).",
+   "tab": [
+    "CHI|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-16",
    "pl": "Cedric Coward",
    "k": "pts",
    "m": 22.0,
