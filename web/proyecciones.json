@@ -6619,6 +6619,22 @@
   },
   {
    "f": "2026-12-16",
+   "pl": "LaMelo Ball",
+   "k": "ast",
+   "m": 6.4,
+   "lo": 4.0,
+   "hi": 9.0,
+   "vs": "Los Angeles Lakers",
+   "ln": 5.5,
+   "od": "-136",
+   "pr": 0.59,
+   "nota": "6+ en 13/20 (media 5.8), L10 6/10. Sin Edwards 10/16 (5.7); con 28+ min 9/13. LAL ast vs PG x1.10 (7.o), DvP clasico 2.o: 14 de 20 organizadores llegaron a 6+. Con Dosunmu en cancha 6.0 por 36 (378 min); sin Dosunmu ni Hyland 10.0. Sin Edwards reparte menos (6.7-8.1 por 36) que con el (9.6). Volvio el 14-dic tras 19 dias: 7 en 30 min. Doncic en duda. 59%: EV +2.4%, justa -144, minima -120. No pasa el 8%.",
+   "tab": [
+    "LAL|PG|ast"
+   ]
+  },
+  {
+   "f": "2026-12-16",
    "pl": "Moussa Diabaté",
    "k": "ast",
    "m": 2.7,
