@@ -6715,6 +6715,22 @@
    "tab": [
     "CHO|PF|pts"
    ]
+  },
+  {
+   "f": "2026-12-16",
+   "pl": "Zaccharie Risacher",
+   "k": "pra",
+   "m": 17.2,
+   "lo": 10.0,
+   "hi": 24.0,
+   "vs": "Brooklyn Nets",
+   "ln": 14.5,
+   "od": "-130",
+   "pr": 0.63,
+   "nota": "15+ en 13/24 (media 14.4), L5 1/5. Sin Washington (fuera hoy, dedo) 2/2: 19 y 25, titular, 28-29 min. Con 24+ min 11/13; con menos 2/11. BRK PRA vs SF x1.03 (11.o), vs PF x1.12 (1.o); DvP clasico neutro (9.o en puntos). Irving disponible. Ante BRK el 8-nov: 18 en 16 min. Riesgo: minutos (15 el 10-dic), Dallas rotacion variable. 63%: EV +11.5%, justa -170, minima -140.",
+   "tab": [
+    "BRK|SF|pra"
+   ]
   }
  ]
 }
