@@ -6488,6 +6488,23 @@
   },
   {
    "f": "2026-12-16",
+   "pl": "De'Andre Hunter",
+   "k": "tpm",
+   "m": 2.4,
+   "lo": 1.0,
+   "hi": 4.0,
+   "vs": "Oklahoma City Thunder",
+   "ln": 1.5,
+   "od": "-170",
+   "pr": 0.67,
+   "nota": "2+ en 14/22, L10 6/10, L5 3/5. OKC triples vs SF x1.47 (1.o) e intentos x1.23 (1.o), ult. 8 x1.70; DvP clasico 4.o. SF con 28+ min ante OKC: 2+ en 23/25. Riesgo: OKC -14.5 y LaVine de vuelta (con el en cancha 1.9 por 36; sin el 2.4). 67%: EV +6.4%, justa -203, minima -163. No llega al 8%.",
+   "tab": [
+    "OKC|SF|tpm",
+    "OKC|SF|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-16",
    "pl": "Dejounte Murray",
    "k": "ast",
    "m": 3.7,
@@ -6496,9 +6513,9 @@
    "hi": 5.7,
    "vs": "Detroit Pistons",
    "ln": 4.5,
-   "od": "120",
+   "od": "104",
    "pr": 0.6,
-   "nota": "Con PHO 2, 4 y 1 en 18-20 min. Temporada 4 o menos en 8/12. Sin Gillespie (29 min) ni Kennard proyecto 28 min; el mercado va al over (-135 a -147). DET ast vs PG x0.90 (28.o), ult. 8 x0.97; DvP clasico 30.o. On/Off 64%: suma. 60%: EV +32%, justa -150. No pasa la compuerta: cuota positiva. Alternativa: menos de 5.5 hasta -209 (73%).",
+   "nota": "Con PHO 2, 4 y 1 en 18-20 min. Temporada 4 o menos en 8/12. Sin Gillespie (29 min) ni Kennard proyecto 28 min; el mercado va al over (-135 a -147). DET ast vs PG x0.90 (28.o), ult. 8 x0.97; DvP clasico 30.o. On/Off 64%: suma. 60%: EV +22%, justa -150. No pasa la compuerta: cuota positiva. Alternativa: menos de 5.5 hasta -209 (73%).",
    "tab": [
     "DET|PG|ast"
    ]
