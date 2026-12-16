@@ -6472,6 +6472,22 @@
   },
   {
    "f": "2026-12-16",
+   "pl": "Brandon Ingram",
+   "k": "pts",
+   "m": 20.6,
+   "lo": 14.0,
+   "hi": 27.0,
+   "vs": "Charlotte Hornets",
+   "ln": 19.5,
+   "od": "-125",
+   "pr": 0.56,
+   "nota": "20+ en 2/8 (media 18.8). Ult. 4 ya sin restriccion: 34-41 min, 23.3 de media, pero 20+ en 2/4 (18, 35, 18, 22) y 16.5 tiros. 2025-26: 20+ en 38/54 con 33+ min. CHO pts vs SF x0.94 (22.o), ult. 8 x0.85; DvP clasico 23.o. Con Garland en cancha 18.2 por 36; sin el 30.9 (50 min). 56%: EV +0.8%, justa -127, minima -108. No llega al 8%.",
+   "tab": [
+    "CHO|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-16",
    "pl": "Brice Sensabaugh",
    "k": "pts",
    "m": 14.0,
