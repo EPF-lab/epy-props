@@ -6618,6 +6618,22 @@
     "MIL|PG|pra",
     "MIL|SG|pra"
    ]
+  },
+  {
+   "f": "2026-12-16",
+   "pl": "Rui Hachimura",
+   "k": "pts",
+   "m": 14.6,
+   "lo": 9.0,
+   "hi": 20.0,
+   "vs": "Charlotte Hornets",
+   "ln": 13.5,
+   "od": "105",
+   "pr": 0.56,
+   "nota": "14+ en 14/21 (media 14.4), L10 9/10; con 28+ min 12/15, con menos 2/6. CHO pts vs PF x1.05 (10.o), ult. 8 x1.20; DvP clasico 12.o; frena los triples (x0.79, 27.o) y sus intentos (x0.82, 29.o). Ante CHO el 15-nov: 4 puntos en 22 min. Desde que volvio Ingram 7/8 (15.0). 56%: EV +14.8%, justa -127. No pasa: cuota positiva y sin rol nuevo.",
+   "tab": [
+    "CHO|PF|pts"
+   ]
   }
  ]
 }
