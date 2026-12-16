@@ -6455,6 +6455,21 @@
   },
   {
    "f": "2026-12-16",
+   "pl": "Cedric Coward",
+   "k": "pts",
+   "m": 22.0,
+   "lo": 14.0,
+   "hi": 30.0,
+   "vs": "Miami Heat",
+   "ln": 19.5,
+   "pr": 0.62,
+   "nota": "Sin Jerome ni Boozer 2/3 (17, 25, 44) con 20 tiros y 33 min. Con 16+ tiros 6/7 (25.4). Temporada 8/26, L10 4/10. MIA pts vs SF x1.15 (2.o), ult. 8 x1.16; triples vs SF x1.40 (2.o), ult. 8 x1.76; DvP clasico 13.o en SF y 1.o en SG. On/Off sin ambos 25.5 por 36. 62%: justa -163, minima -135. Falta la cuota.",
+   "tab": [
+    "MIA|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-16",
    "pl": "Isaiah Joe",
    "k": "ast",
    "m": 4.0,
