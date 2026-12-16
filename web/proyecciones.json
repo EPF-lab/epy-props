@@ -6301,7 +6301,9 @@
    "tab": [
     "DEN|SF|ast",
     "DEN|PF|ast"
-   ]
+   ],
+   "act": 6,
+   "res": "L"
   },
   {
    "f": "2026-12-15",
@@ -6318,7 +6320,9 @@
    "tab": [
     "DEN|SF|pa",
     "DEN|PF|pa"
-   ]
+   ],
+   "act": 31,
+   "res": "L"
   },
   {
    "f": "2026-12-15",
@@ -6335,7 +6339,9 @@
    "tab": [
     "DEN|SF|pra",
     "DEN|PF|pra"
-   ]
+   ],
+   "act": 34,
+   "res": "L"
   },
   {
    "f": "2026-12-15",
@@ -6352,7 +6358,9 @@
    "tab": [
     "DEN|SF|pts",
     "DEN|PF|pts"
-   ]
+   ],
+   "act": 25,
+   "res": "W"
   },
   {
    "f": "2026-12-15",
@@ -6369,7 +6377,9 @@
    "tab": [
     "CLE|SG|pts",
     "CLE|SF|pts"
-   ]
+   ],
+   "act": 16,
+   "res": "W"
   },
   {
    "f": "2026-12-15",
@@ -6385,7 +6395,9 @@
    "nota": "Vs DEN 25+ en 5/8 (5, 28, 37, 20, 24, 31, 30, 35), todos con Jokic. Sin Lillard 25+ en 2/7 (22, 24, 30, 27, 18, 16, 22) y sin Lillard ni Holiday 0/3. DEN vs C P+R x1.05 (9.o), ult. 8 x1.15; DvP clasico pts 15.o, reb 21.o. 30 min. 51%: EV -2.6%, justa -104, minima +112. No pasa la compuerta. Mejor linea: 22+ hasta -150.",
    "tab": [
     "DEN|C|pr"
-   ]
+   ],
+   "act": 21,
+   "res": "L"
   },
   {
    "f": "2026-12-15",
@@ -6401,7 +6413,9 @@
    "nota": "Vs DEN 13+ en 6/8 (3, 21, 17, 5, 15, 18, 18, 17), todos con Jokic. Pero sin Lillard 13+ en 2/7 (10, 11, 17, 13, 12, 6, 10) y sin Lillard ni Holiday 0/3 (12, 6, 10). Temporada 8/25. DEN vs C pts x1.05 (11.o), ult. 8 x1.19; DvP clasico 15.o x0.99. 30 min. Sus bajas no le suben el rol. 52%: EV -0.7%, justa -108, minima +108. No pasa la compuerta.",
    "tab": [
     "DEN|C|pts"
-   ]
+   ],
+   "act": 13,
+   "res": "W"
   },
   {
    "f": "2026-12-15",
@@ -6417,7 +6431,9 @@
    "nota": "Vs POR 34+ en 7/8 (42, 48, 36, 30, 39, 36, 48, 34). Temporada 10/23, L10 3/10 y L5 1/5 (33, 29, 40, 25, 29); 32 y 30 min los dos ultimos. POR P+A vs C x1.19 (1.o), ult. 8 x1.30; DvP clasico pts 3.o, ast 8.o. On/Off 39% (no cuenta el rival): resta. 57%: EV +4.5%, justa -133, minima -112. No pasa la compuerta. Mejor linea: 32.5 hasta -130.",
    "tab": [
     "POR|C|pa"
-   ]
+   ],
+   "act": 36,
+   "res": "W"
   },
   {
    "f": "2026-12-15",
@@ -6433,7 +6449,9 @@
    "nota": "Holiday fuera y Lillard dudoso. Sin Lillard 14+ en 5/7 (18, 20, 11, 26, 15, 9, 19), 29.4 min; sin los dos 2/3 (15, 9, 19) en 26.7 min. DEN vs PG pts x0.88 (30.o, ult. 8 x0.83), vs SG x1.00 (21.o); DvP clasico PG 24.o x0.97, SG 15.o. Contra DEN el 2-nov: 8 en 26 min. On/Off sin los dos: 23.1 por 36 (158 min). Morant jugo 39 min el ultimo. 58%: EV +4.4%, justa -138, minima -115. No pasa la compuerta (EV < 8%).",
    "tab": [
     "DEN|PG|pts"
-   ]
+   ],
+   "act": 11,
+   "res": "L"
   }
  ]
 }
