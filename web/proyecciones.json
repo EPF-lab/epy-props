@@ -6601,6 +6601,23 @@
     "SAS|SF|ast",
     "SAS|SG|ast"
    ]
+  },
+  {
+   "f": "2026-12-16",
+   "pl": "Reed Sheppard",
+   "k": "pra",
+   "m": 13.6,
+   "lo": 7.0,
+   "hi": 20.0,
+   "vs": "Milwaukee Bucks",
+   "ln": 12.5,
+   "od": "-115",
+   "pr": 0.57,
+   "nota": "13+ en 13/23 (media 13.0, mediana 14), L10 6/10; ultimos dos: 2 y 1 con 0/5 en tiros. Con 18+ min 11/14; con menos de 18, 2/9. Palizas de HOU (15+): 6/8, media 15.9; hoy HOU -14.5. MIL PRA vs PG x1.04 (9.o) y SG x1.06 (4.o); DvP clasico pts 4.o. Sengun en duda: On/Off sin el 46%, con el 56%. 57%: EV +6.6%, justa -133, minima -112. No llega al 8%.",
+   "tab": [
+    "MIL|PG|pra",
+    "MIL|SG|pra"
+   ]
   }
  ]
 }
