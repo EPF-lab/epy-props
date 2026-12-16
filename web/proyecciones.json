@@ -6488,6 +6488,23 @@
   },
   {
    "f": "2026-12-16",
+   "pl": "Dejounte Murray",
+   "k": "ast",
+   "m": 3.7,
+   "sd": "U",
+   "lo": 1.7,
+   "hi": 5.7,
+   "vs": "Detroit Pistons",
+   "ln": 4.5,
+   "od": "120",
+   "pr": 0.6,
+   "nota": "Con PHO 2, 4 y 1 en 18-20 min. Temporada 4 o menos en 8/12. Sin Gillespie (29 min) ni Kennard proyecto 28 min; el mercado va al over (-135 a -147). DET ast vs PG x0.90 (28.o), ult. 8 x0.97; DvP clasico 30.o. On/Off 64%: suma. 60%: EV +32%, justa -150. No pasa la compuerta: cuota positiva. Alternativa: menos de 5.5 hasta -209 (73%).",
+   "tab": [
+    "DET|PG|ast"
+   ]
+  },
+  {
+   "f": "2026-12-16",
    "pl": "Isaiah Joe",
    "k": "ast",
    "m": 4.0,
