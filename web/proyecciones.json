@@ -6452,6 +6452,88 @@
    ],
    "act": 11,
    "res": "L"
+  },
+  {
+   "f": "2026-12-16",
+   "pl": "Isaiah Joe",
+   "k": "ast",
+   "m": 4.0,
+   "lo": 1.7,
+   "hi": 6.3,
+   "vs": "Phoenix Suns",
+   "ln": 2.5,
+   "od": "-154",
+   "pr": 0.66,
+   "nota": "Sin Cade ni Duren: 3+ en 7 de las ult. 10 (3, 0, 3, 4, 10, 1, 0, 8, 4, 7). PHO ast vs SG x1.04 (13.o), ult. 8 x1.25; DvP clasico 29.o. On/Off 73%: suma. Aviso: DET rotacion variable. 66%: EV +8.9%, justa -194, minima -157. Critico 5/5.",
+   "tab": [
+    "PHO|SG|ast"
+   ]
+  },
+  {
+   "f": "2026-12-16",
+   "pl": "Jonathan Kuminga",
+   "k": "ast",
+   "m": 2.6,
+   "lo": 1.2,
+   "hi": 4.0,
+   "vs": "Los Angeles Lakers",
+   "ln": 1.5,
+   "od": "-161",
+   "pr": 0.69,
+   "nota": "Sin Edwards 2+ en 16/22; temporada 18/26, L10 7/10. LAL ast vs PF x0.86 (26.o) y SF x1.09 (8.o); DvP clasico 25.o y 14.o. On/Off 71%: coincide. 69%: EV +11.9%, justa -223, minima -177.",
+   "tab": [
+    "LAL|PF|ast",
+    "LAL|SF|ast"
+   ]
+  },
+  {
+   "f": "2026-12-16",
+   "pl": "Kyshawn George",
+   "k": "ast",
+   "m": 4.5,
+   "lo": 2.5,
+   "hi": 6.5,
+   "vs": "Boston Celtics",
+   "ln": 3.5,
+   "od": "-161",
+   "pr": 0.65,
+   "nota": "4+ en 17/26 y en 11 de las ult. 14; vs BOS esta temporada 3 y 4. BOS ast vs SF x1.06 (12.o), ult. 8 x1.21; DvP clasico 30.o. BOS favorito por 12.5. On/Off 61%: resta. 65%: EV +5.4%, justa -186, minima -151. No pasa la compuerta.",
+   "tab": [
+    "BOS|SF|ast"
+   ]
+  },
+  {
+   "f": "2026-12-16",
+   "pl": "Moussa Diabaté",
+   "k": "ast",
+   "m": 2.7,
+   "lo": 1.3,
+   "hi": 4.1,
+   "vs": "Los Angeles Clippers",
+   "ln": 1.5,
+   "od": "-164",
+   "pr": 0.74,
+   "nota": "2+ en 18/21 y en 13 de las ult. 14. 31 min fijos. LAC ast vs C x1.24 (3.o), ult. 8 x1.34; DvP clasico 20.o. On/Off 66%: resta. 74%: EV +19.1%, justa -285, minima -217. Critico 4/5.",
+   "tab": [
+    "LAC|C|ast"
+   ]
+  },
+  {
+   "f": "2026-12-16",
+   "pl": "RJ Barrett",
+   "k": "ast",
+   "m": 3.7,
+   "lo": 1.9,
+   "hi": 5.5,
+   "vs": "San Antonio Spurs",
+   "ln": 2.5,
+   "od": "-185",
+   "pr": 0.72,
+   "nota": "3+ en 14/16. Volvio el 10-dic con 23 y 29 min: proyecto 29. SAS ast vs SF x1.03 (13.o) y SG x0.84 (27.o); DvP clasico 12.o y 26.o. On/Off 70%: coincide. 72%: EV +10.9%, justa -257, minima -200. No pasa la compuerta por minutos.",
+   "tab": [
+    "SAS|SF|ast",
+    "SAS|SG|ast"
+   ]
   }
  ]
 }
