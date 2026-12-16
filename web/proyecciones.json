@@ -6570,6 +6570,23 @@
   },
   {
    "f": "2026-12-16",
+   "pl": "Jalen Suggs",
+   "k": "ra",
+   "m": 11.1,
+   "lo": 7.0,
+   "hi": 15.0,
+   "vs": "Cleveland Cavaliers",
+   "ln": 9.5,
+   "od": "-118",
+   "pr": 0.62,
+   "nota": "10+ en 7/16 (media 10.1), L10 3/10. Sin Paolo ni Franz (fuera los dos hoy) 1/1: 17 en 31 min. Con 28+ min 6/9; con menos 1/7. CLE R+A vs SG x1.00 (14.o), vs PG x1.12 (1.o); DvP clasico neutro en SG. CLE en 2.o dia seguido. Ante CLE el 6-dic: 6 en 27 min, con Franz. Riesgo: minutos (21, 27, 23 hace poco). 62%: EV +14.5%, justa -163, minima -135.",
+   "tab": [
+    "CLE|SG|ra",
+    "CLE|PG|ra"
+   ]
+  },
+  {
+   "f": "2026-12-16",
    "pl": "Jonathan Kuminga",
    "k": "ast",
    "m": 2.6,
