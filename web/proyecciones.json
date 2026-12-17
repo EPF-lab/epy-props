@@ -6812,8 +6812,8 @@
    "vs": "Denver Nuggets",
    "ln": 2.5,
    "od": "-122",
-   "pr": 0.6,
-   "nota": "3+ triples 15/25 (2.8 de 7 intentos); con 26+ min 10/14; fuera 7/14. Sin Jalen Johnson ni McCollum, unos 30 min. DEN intentos vs SG x1.05 (9.o), vs SF x1.18 (4.o); DvP clasico neutro. Denver suma a Dunn y Derrick Jones (por confirmar). 60%: EV +9.2%, justa -150, minima -125.",
+   "pr": 0.61,
+   "nota": "Los tres nuevos de Denver no debutan y faltan Gordon y S. Jones. 3+ triples 15/25 (2.8 de 7 intentos); con 26+ min 10/14; fuera 7/14. Sin Johnson ni McCollum, unos 30 min. DEN intentos vs SF x1.18 (4.º) y vs SG x1.05 (9.º). EV +11.0 %, mínima -129.",
    "tab": [
     "DEN|SG|tpm",
     "DEN|SG|3pa",
@@ -6848,8 +6848,8 @@
    "vs": "Atlanta Hawks",
    "ln": 12.5,
    "od": "100",
-   "pr": 0.52,
-   "nota": "9/21 esta temporada, 2/7 en casa. Sin Gordon (traspasado) solo un partido: 18 pts en 36 min. ATL vs SF x0.98 (18.º), DvP x1.03 (6.º). EV +4 % y cuota positiva. No pasa.",
+   "pr": 0.53,
+   "nota": "Los tres nuevos no debutan y Gordon ya no esta: unos 30 min (23.8 en los ultimos 5). 13+ en 9/21, en casa 2/7, con 30+ min 4/10. ATL vs SF x0.98 (18.º), DvP x1.03 (6.º). TS% ultimos 5 59.0 vs 57.1: normal. EV +6 % y sin cuota negativa. No pasa.",
    "tab": [
     "ATL|SF|pts",
     "ATL|PF|pts"
