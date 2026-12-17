@@ -6823,6 +6823,57 @@
   },
   {
    "f": "2026-12-17",
+   "pl": "Caleb Martin",
+   "k": "tpm",
+   "m": 1.5,
+   "lo": 0.5,
+   "hi": 2.5,
+   "vs": "Philadelphia 76ers",
+   "ln": 1.5,
+   "od": "190",
+   "pr": 0.42,
+   "nota": "2+ triples 7/18; con 25+ min 5/7. Sin Washington 28 min; ayer jugó 36. PHI intentos vs SF x0.95 (22.º). EV +22 % sospechoso y cuota positiva. No pasa. 3+ (+560): 17 %.",
+   "tab": [
+    "PHI|SF|tpm",
+    "PHI|SF|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-17",
+   "pl": "Cameron Johnson",
+   "k": "pts",
+   "m": 13.1,
+   "lo": 9.0,
+   "hi": 17.0,
+   "vs": "Atlanta Hawks",
+   "ln": 12.5,
+   "od": "100",
+   "pr": 0.52,
+   "nota": "9/21 esta temporada, 2/7 en casa. Sin Gordon (traspasado) solo un partido: 18 pts en 36 min. ATL vs SF x0.98 (18.º), DvP x1.03 (6.º). EV +4 % y cuota positiva. No pasa.",
+   "tab": [
+    "ATL|SF|pts",
+    "ATL|PF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-17",
+   "pl": "Dyson Daniels",
+   "k": "ra",
+   "m": 16.8,
+   "lo": 12.0,
+   "hi": 21.5,
+   "vs": "Denver Nuggets",
+   "ln": 15.5,
+   "od": "105",
+   "pr": 0.56,
+   "nota": "6/25 esta temporada; sin Johnson 3/5 (13, 24, 21, 7 y 26). Sin Johnson ni McCollum, un partido: 26. DEN vs SG x1.13 (4.º), vs SF x0.89 (28.º). EV +15 % con cuota positiva. No pasa.",
+   "tab": [
+    "DEN|SG|ra",
+    "DEN|SF|ra"
+   ]
+  },
+  {
+   "f": "2026-12-17",
    "pl": "Ja Morant",
    "k": "tpm",
    "m": 2.0,
