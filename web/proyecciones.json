@@ -6468,7 +6468,9 @@
    "tab": [
     "CHI|SF|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 14,
+   "res": "W"
   },
   {
    "f": "2026-12-16",
@@ -6484,7 +6486,9 @@
    "nota": "20+ en 2/8 (media 18.8). Ult. 4 ya sin restriccion: 34-41 min, 23.3 de media, pero 20+ en 2/4 (18, 35, 18, 22) y 16.5 tiros. 2025-26: 20+ en 38/54 con 33+ min. CHO pts vs SF x0.94 (22.o), ult. 8 x0.85; DvP clasico 23.o. Con Garland en cancha 18.2 por 36; sin el 30.9 (50 min). 56%: EV +0.8%, justa -127, minima -108. No llega al 8%.",
    "tab": [
     "CHO|SF|pts"
-   ]
+   ],
+   "act": 12,
+   "res": "L"
   },
   {
    "f": "2026-12-16",
@@ -6500,7 +6504,9 @@
    "nota": "10+ en 16/27 (media 12.1), L10 8/10. Con 22+ min 10/12 (17.8); con menos de 18, 3/12. Sin Peterson (30.6 min) ni Green proyecto 26 min; el 14-dic, con Peterson 10 min, jugo 22 e hizo 6. Sin Peterson en cancha 22.8 por 36 (con el, 19.4). CHI pts vs SF x1.05 (12.o); DvP clasico 10.o; frena los triples (x0.78, 28.o). On/Off 83%: suma. 72%: EV +23.8%, justa -257, minima -200. Critico 4/5 (minutos).",
    "tab": [
     "CHI|SF|pts"
-   ]
+   ],
+   "act": 13,
+   "res": "W"
   },
   {
    "f": "2026-12-16",
@@ -6516,7 +6522,9 @@
    "nota": "20+ en 8/26, pero sin Jerome ni Boozer 2/3 (17, 25 y 44) con 20 tiros; con 16+ tiros 6/7. MIA pts vs SF x1.15 (2.o). On/Off 62%: coincide. 62%: justa -163, minima -134. A -159 el EV es +1.0%: no llega al 8%.",
    "tab": [
     "MIA|SF|pts"
-   ]
+   ],
+   "act": 27,
+   "res": "W"
   },
   {
    "f": "2026-12-16",
@@ -6533,7 +6541,9 @@
    "tab": [
     "OKC|SF|tpm",
     "OKC|SF|3pa"
-   ]
+   ],
+   "act": 4,
+   "res": "W"
   },
   {
    "f": "2026-12-16",
@@ -6550,7 +6560,9 @@
    "nota": "Con PHO 2, 4 y 1 en 18-20 min. Temporada 4 o menos en 8/12. Sin Gillespie (29 min) ni Kennard proyecto 28 min; el mercado va al over (-135 a -147). DET ast vs PG x0.90 (28.o), ult. 8 x0.97; DvP clasico 30.o. On/Off 64%: suma. 60%: EV +22%, justa -150. No pasa la compuerta: cuota positiva. Alternativa: menos de 5.5 hasta -209 (73%).",
    "tab": [
     "DET|PG|ast"
-   ]
+   ],
+   "act": 1,
+   "res": "W"
   },
   {
    "f": "2026-12-16",
@@ -6566,7 +6578,8 @@
    "nota": "Sin Cade ni Duren: 3+ en 7 de las ult. 10 (3, 0, 3, 4, 10, 1, 0, 8, 4, 7). PHO ast vs SG x1.04 (13.o), ult. 8 x1.25; DvP clasico 29.o. On/Off 73%: suma. Aviso: DET rotacion variable. 66%: EV +8.9%, justa -194, minima -157. Critico 5/5.",
    "tab": [
     "PHO|SG|ast"
-   ]
+   ],
+   "res": "NJ"
   },
   {
    "f": "2026-12-16",
@@ -6583,7 +6596,9 @@
    "tab": [
     "CLE|SG|ra",
     "CLE|PG|ra"
-   ]
+   ],
+   "act": 10,
+   "res": "W"
   },
   {
    "f": "2026-12-16",
@@ -6600,7 +6615,9 @@
    "tab": [
     "LAL|PF|ast",
     "LAL|SF|ast"
-   ]
+   ],
+   "act": 2,
+   "res": "W"
   },
   {
    "f": "2026-12-16",
@@ -6616,7 +6633,9 @@
    "nota": "23+ en 12/25 (media 22.7), L10 7/10 (25.1). Sin Porter Jr. (traspasado a NOP) 2/3: 22, 26 y 25. Sin los dos (Porter y Traore) en cancha 29.3 por 36 (252 min); con los dos, 18.7. DAL pts vs PF x1.03 (12.o), ult. 8 x0.82; vs SF x1.12 (5.o); DvP clasico 11.o. Washington dudoso. Ante DAL el 8-nov: 13 en 30 min. 56%: EV +7.9%, justa -127, minima -107. Roza el 8% y no llega. Con 22+ era 61% (minima -129).",
    "tab": [
     "DAL|PF|pts"
-   ]
+   ],
+   "act": 28,
+   "res": "W"
   },
   {
    "f": "2026-12-16",
@@ -6632,7 +6651,9 @@
    "nota": "4+ en 17/26 y en 11 de las ult. 14; vs BOS esta temporada 3 y 4. BOS ast vs SF x1.06 (12.o), ult. 8 x1.21; DvP clasico 30.o. BOS favorito por 12.5. On/Off 61%: resta. 65%: EV +5.4%, justa -186, minima -151. No pasa la compuerta.",
    "tab": [
     "BOS|SF|ast"
-   ]
+   ],
+   "act": 1,
+   "res": "L"
   },
   {
    "f": "2026-12-16",
@@ -6648,7 +6669,9 @@
    "nota": "6+ en 13/20 (media 5.8), L10 6/10. Sin Edwards 10/16 (5.7); con 28+ min 9/13. LAL ast vs PG x1.10 (7.o), DvP clasico 2.o: 14 de 20 organizadores llegaron a 6+. Con Dosunmu en cancha 6.0 por 36 (378 min); sin Dosunmu ni Hyland 10.0. Sin Edwards reparte menos (6.7-8.1 por 36) que con el (9.6). Volvio el 14-dic tras 19 dias: 7 en 30 min. Doncic en duda. 59%: EV +2.4%, justa -144, minima -120. No pasa el 8%.",
    "tab": [
     "LAL|PG|ast"
-   ]
+   ],
+   "act": 17,
+   "res": "W"
   },
   {
    "f": "2026-12-16",
@@ -6664,7 +6687,9 @@
    "nota": "2+ en 18/21 y en 13 de las ult. 14. 31 min fijos. LAC ast vs C x1.24 (3.o), ult. 8 x1.34; DvP clasico 20.o. On/Off 66%: resta. 74%: EV +19.1%, justa -285, minima -217. Critico 4/5.",
    "tab": [
     "LAC|C|ast"
-   ]
+   ],
+   "act": 0,
+   "res": "L"
   },
   {
    "f": "2026-12-16",
@@ -6681,7 +6706,9 @@
    "tab": [
     "LAC|C|pr"
    ],
-   "jug": true
+   "jug": true,
+   "act": 20,
+   "res": "W"
   },
   {
    "f": "2026-12-16",
@@ -6698,7 +6725,9 @@
    "tab": [
     "SAS|SF|ast",
     "SAS|SG|ast"
-   ]
+   ],
+   "act": 2,
+   "res": "L"
   },
   {
    "f": "2026-12-16",
@@ -6715,7 +6744,9 @@
    "tab": [
     "MIL|PG|pra",
     "MIL|SG|pra"
-   ]
+   ],
+   "act": 20,
+   "res": "W"
   },
   {
    "f": "2026-12-16",
@@ -6731,7 +6762,9 @@
    "nota": "14+ en 14/21 (media 14.4), L10 9/10; con 28+ min 12/15, con menos 2/6. CHO pts vs PF x1.05 (10.o), ult. 8 x1.20; DvP clasico 12.o; frena los triples (x0.79, 27.o) y sus intentos (x0.82, 29.o). Ante CHO el 15-nov: 4 puntos en 22 min. Desde que volvio Ingram 7/8 (15.0). 56%: EV +12%, justa -127. No pasa: puntos solos sin rol nuevo.",
    "tab": [
     "CHO|PF|pts"
-   ]
+   ],
+   "act": 6,
+   "res": "L"
   },
   {
    "f": "2026-12-16",
@@ -6748,7 +6781,9 @@
    "tab": [
     "BRK|SF|pra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 17,
+   "res": "W"
   }
  ]
 }
