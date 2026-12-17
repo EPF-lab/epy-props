@@ -6924,6 +6924,23 @@
   },
   {
    "f": "2026-12-17",
+   "pl": "Naji Marshall",
+   "k": "pts",
+   "m": 13.0,
+   "lo": 8.0,
+   "hi": 18.0,
+   "vs": "Philadelphia 76ers",
+   "ln": 11.5,
+   "od": "-125",
+   "pr": 0.59,
+   "nota": "Sin Kyrie ni Washington, unos 27 min (18.2 en los ultimos 5). 12+ en 10/22; con 26+ min 7/7; fuera 9/10, en casa 1/12. PHI pts vs SF x1.02 (17.º) y vs PF x1.06 (7.º), DvP 11.º y 16.º; 2.ª que mas puntos concede a 10 pies o menos. TS% ultimos 5 62.2 vs 54.4: caliente. EV +6.2 %: hace falta -120 o mejor.",
+   "tab": [
+    "PHI|SF|pts",
+    "PHI|PF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-17",
    "pl": "Pascal Siakam",
    "k": "pra",
    "m": 29.0,
