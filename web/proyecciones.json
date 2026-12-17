@@ -6823,6 +6823,57 @@
   },
   {
    "f": "2026-12-17",
+   "pl": "Ja Morant",
+   "k": "tpm",
+   "m": 2.0,
+   "lo": 1.0,
+   "hi": 3.0,
+   "vs": "Indiana Pacers",
+   "ln": 1.5,
+   "od": "-125",
+   "pr": 0.58,
+   "nota": "Sin Lillard 2+ en 4/7 (5.6 intentos). IND intentos vs PG x1.20 (1.º). Riesgo: 34 % de acierto y 0/3 fuera. EV +4.4 %: hace falta -116 o mejor.",
+   "tab": [
+    "IND|PG|tpm",
+    "IND|PG|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-17",
+   "pl": "LeBron James",
+   "k": "pra",
+   "m": 31.3,
+   "lo": 27.0,
+   "hi": 36.0,
+   "vs": "Dallas Mavericks",
+   "ln": 28.5,
+   "od": "-120",
+   "pr": 0.62,
+   "nota": "Solo si Jaylen Brown no juega (dudoso). Sin Brown 29+ en 6/9 (30.6); temporada 14/21. DAL PRA vs SF x1.11 (4.º) y vs PF x1.04 (10.º). 33 min. EV +13.7 %, mínimo -135. Con Brown no hay valor. Ultimos 3: 24, 25 y 21.",
+   "tab": [
+    "DAL|SF|pra",
+    "DAL|PF|pra"
+   ]
+  },
+  {
+   "f": "2026-12-17",
+   "pl": "Pascal Siakam",
+   "k": "pra",
+   "m": 29.0,
+   "sd": "U",
+   "lo": 24.0,
+   "hi": 34.0,
+   "vs": "Portland Trail Blazers",
+   "ln": 30.5,
+   "od": "-109",
+   "pr": 0.57,
+   "nota": "Ultimos 10: bajo en 6/10 (28.2) con 29.5 min; temporada bajo en 13/25. Segunda noche seguida. POR PRA vs PF x0.99 (19.º). Riesgo: sin Haliburton promedia 30.4. EV +9.3 %, mínimo -111.",
+   "tab": [
+    "POR|PF|pra"
+   ]
+  },
+  {
+   "f": "2026-12-17",
    "pl": "Scoot Henderson",
    "k": "pra",
    "m": 19.7,
@@ -6869,6 +6920,25 @@
    "tab": [
     "IND|PG|tpm",
     "IND|PG|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-17",
+   "pl": "Toumani Camara",
+   "k": "tpm",
+   "m": 3.2,
+   "lo": 2.0,
+   "hi": 4.5,
+   "vs": "Indiana Pacers",
+   "ln": 2.5,
+   "od": "-136",
+   "pr": 0.61,
+   "nota": "Sin Lillard 3+ en 6/8 (8.6 intentos); sin Holiday tampoco 3/4 (9.2). IND intentos vs PF x1.11 (5.º) y vs SF x1.03 (12.º). 35 min. EV +5.9 %: hace falta -130 o mejor.",
+   "tab": [
+    "IND|SF|tpm",
+    "IND|SF|3pa",
+    "IND|PF|tpm",
+    "IND|PF|3pa"
    ]
   }
  ]
