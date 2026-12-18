@@ -7222,6 +7222,23 @@
   },
   {
    "f": "2026-12-18",
+   "pl": "Jalen Suggs",
+   "k": "pa",
+   "m": 19.6,
+   "lo": 15.5,
+   "hi": 24.0,
+   "vs": "Brooklyn Nets",
+   "ln": 19.5,
+   "od": "-150",
+   "pr": 0.5,
+   "nota": "Rol nuevo sin Franz ni Paolo, pero solo 2 partidos (33 y 18 P+A). Temporada 5/17 (15.2) en 28 min. BRK P+A vs SG x1.05 (8.o), DvP clasico ast 14.o. EV -16.7 % a -150; justa en -100.",
+   "tab": [
+    "BRK|SG|pa",
+    "BRK|PG|pa"
+   ]
+  },
+  {
+   "f": "2026-12-18",
    "pl": "Julius Randle",
    "k": "pts",
    "m": 25.0,
