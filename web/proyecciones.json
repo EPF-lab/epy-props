@@ -7141,6 +7141,22 @@
   },
   {
    "f": "2026-12-18",
+   "pl": "Darius Acuff",
+   "k": "pts",
+   "m": 27.0,
+   "lo": 23.5,
+   "hi": 30.5,
+   "vs": "New Orleans Pelicans",
+   "ln": 24.5,
+   "od": "-137",
+   "pr": 0.6,
+   "nota": "25+ en 12/25 (24.9), L10 4/10; vs NOP 3/3 (34, 32, 36); fuera 3/10 (22.3). Sin Keegan Murray. NOP pts vs PG x1.18 (1.o), DvP clasico 5.o; NOP -8.5. EV +3.8 % a -137, minima -125. Formula 57 %. Critico 3/5 (EV y puntos sin rol nuevo).",
+   "tab": [
+    "NOP|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-18",
    "pl": "Dennis Schröder",
    "k": "ast",
    "m": 4.0,
