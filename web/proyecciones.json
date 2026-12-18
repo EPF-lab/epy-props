@@ -7370,6 +7370,23 @@
   },
   {
    "f": "2026-12-18",
+   "pl": "Max Strus",
+   "k": "pts",
+   "m": 9.0,
+   "lo": 7.0,
+   "hi": 11.0,
+   "vs": "Miami Heat",
+   "ln": 9.5,
+   "od": "-108",
+   "pr": 0.45,
+   "nota": "6/19 superaron (2/9 desde que volvió Ingram, 5,9 de media); 1/5 con 26+ min. 28 min proyectados por el traspaso. Miami concede x1,15 pts a SF (3.º) y x1,04 a SG (12.º). EV -13,3 %: no pasa.",
+   "tab": [
+    "MIA|SF|pts",
+    "MIA|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-18",
    "pl": "Sam Hauser",
    "k": "pts",
    "m": 8.4,
