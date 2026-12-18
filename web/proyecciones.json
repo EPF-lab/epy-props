@@ -7108,6 +7108,55 @@
   },
   {
    "f": "2026-12-18",
+   "pl": "Christian Anderson",
+   "k": "pts",
+   "m": 10.4,
+   "lo": 8.0,
+   "hi": 13.0,
+   "vs": "Oklahoma City Thunder",
+   "ln": 7.5,
+   "od": "-162",
+   "pr": 0.61,
+   "nota": "8+ en 10/16 con 15+ min; ultimos 3: 10, 12, 14. 0.50 pts/min x 22 min. OKC pts vs SG x0.92 (29.o), PG x0.96. EV -1.3 % a -162, minima -132. On/Off 68 %. Critico 4/5.",
+   "tab": [
+    "OKC|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-18",
+   "pl": "Christian Anderson",
+   "k": "tpm",
+   "m": 2.1,
+   "lo": 1.5,
+   "hi": 2.7,
+   "vs": "Oklahoma City Thunder",
+   "ln": 1.5,
+   "od": "-117",
+   "pr": 0.57,
+   "nota": "2+ en 9/26 y 9/16 con 15+ min; ultimos 3 10/15. 41 % (38/93, regresado 37 %). Sin White ni Knueppel ~22 min y 5.5 intentos. OKC intentos vs PG x0.99, SG x1.04; sin Caruso, Wallace ni J. Williams. EV +5.7 %, minima -112. Critico 4/5.",
+   "tab": [
+    "OKC|SG|tpm",
+    "OKC|SG|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-18",
+   "pl": "Dennis Schröder",
+   "k": "ast",
+   "m": 4.0,
+   "lo": 3.0,
+   "hi": 5.0,
+   "vs": "Oklahoma City Thunder",
+   "ln": 4.5,
+   "od": "-110",
+   "pr": 0.42,
+   "nota": "Sin White 5/7 (5.4 en 32 min) pero todo en octubre; vuelve de lesion (16-21 min) y 0/5 en los ultimos 5. OKC ast vs PG x0.89 (28.o). EV -19.8 %; On/Off 38 % resta; formula 24 %. Critico 4/5 (EV).",
+   "tab": [
+    "OKC|PG|ast"
+   ]
+  },
+  {
+   "f": "2026-12-18",
    "pl": "Julius Randle",
    "k": "pts",
    "m": 25.0,
@@ -7120,6 +7169,42 @@
    "nota": "Sin Porter Jr. 4/4 (25.2); L5 5/5; temporada 15/26; 30+ min 15/22; 35 min fijos. ORL vs PF pts x1.03 (13.o) y sin Banchero, Isaac ni F. Wagner encogido x1.08; DvP clasico 29.o. On/Off 65 %, formula 59 %. EV +21.3 % a -108, minima -140. Critico 5/5.",
    "tab": [
     "ORL|PF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-18",
+   "pl": "Sam Hauser",
+   "k": "pts",
+   "m": 8.4,
+   "lo": 6.5,
+   "hi": 10.5,
+   "vs": "Utah Jazz",
+   "ln": 5.5,
+   "od": "-130",
+   "pr": 0.72,
+   "nota": "6+ en 21/28, en casa 11/12; con Pritchard 18/25, sin el 3/3 (14.3); Pritchard duda. UTA pts vs SF x1.02. EV +27.4 % (sospechosa), formula 68 %, On/Off 70 %. Puntos sin rol nuevo: cae en la compuerta. Critico 4/5.",
+   "tab": [
+    "UTA|SF|pts",
+    "UTA|PF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-18",
+   "pl": "Sam Hauser",
+   "k": "tpm",
+   "m": 2.4,
+   "lo": 1.8,
+   "hi": 3.0,
+   "vs": "Utah Jazz",
+   "ln": 1.5,
+   "od": "100",
+   "pr": 0.66,
+   "nota": "2+ en 20/28, en casa 11/12; con Pritchard 17/25. UTA intentos vs SF x0.92 (24.o). EV +32 % a +100; formula 63 %; On/Off 62 % resta. Cuota positiva: cae en la compuerta. Critico 3/5.",
+   "tab": [
+    "UTA|SF|tpm",
+    "UTA|SF|3pa",
+    "UTA|PF|tpm",
+    "UTA|PF|3pa"
    ]
   }
  ]
