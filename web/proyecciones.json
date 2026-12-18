@@ -7189,6 +7189,38 @@
   },
   {
    "f": "2026-12-18",
+   "pl": "Khaman Maluach",
+   "k": "pts",
+   "m": 10.0,
+   "lo": 8.0,
+   "hi": 12.0,
+   "vs": "Milwaukee Bucks",
+   "ln": 8.5,
+   "od": "-104",
+   "pr": 0.62,
+   "nota": "9+ en 12/26; con 21+ min 9/12 (10.1). 0.40-0.43 pts/min x 22.5. MIL pts vs C x1.18 (3.o), DvP clasico 18.o; sin Turner. Cuota de referencia DK -104 (falta Sella): EV +21.6 %. Formula 55 % (pasa). Puntos sin rol nuevo: cae en la compuerta.",
+   "tab": [
+    "MIL|C|pts"
+   ]
+  },
+  {
+   "f": "2026-12-18",
+   "pl": "Khaman Maluach",
+   "k": "reb",
+   "m": 7.6,
+   "lo": 6.0,
+   "hi": 9.0,
+   "vs": "Milwaukee Bucks",
+   "ln": 6.5,
+   "od": "-110",
+   "pr": 0.6,
+   "nota": "7+ en 11/26, L10 7/10; con 21+ min 9/12 (7.3). MIL reb vs C x1.23 (1.o), ultimos 8 x1.07; sin Turner. Fuera solo 5.6 (4/11). Cuota de referencia -110 (falta la real): EV +14.5 %, rebotes piden 12 %. Formula 57 % (pasa). Critico 4/5 (prop sola).",
+   "tab": [
+    "MIL|C|reb"
+   ]
+  },
+  {
+   "f": "2026-12-18",
    "pl": "Sam Hauser",
    "k": "pts",
    "m": 8.4,
