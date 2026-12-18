@@ -7239,6 +7239,23 @@
   },
   {
    "f": "2026-12-18",
+   "pl": "Jalen Suggs",
+   "k": "pts",
+   "m": 13.6,
+   "lo": 10.5,
+   "hi": 17.0,
+   "vs": "Brooklyn Nets",
+   "ln": 14.5,
+   "od": "-102",
+   "pr": 0.45,
+   "nota": "15+ en 3/17 (10.5, TS 48 %). Sin Franz 26 y 11 con 17 y 12 tiros. Ritmo mezclado 0.47 pts/min x 29 = 13.6. BRK pts vs SG x1.06 (7.o). EV -10.9 % a -102. On/Off 41 %, formula 28 %.",
+   "tab": [
+    "BRK|SG|pts",
+    "BRK|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-18",
    "pl": "Julius Randle",
    "k": "pts",
    "m": 25.0,
