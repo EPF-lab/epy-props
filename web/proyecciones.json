@@ -7420,6 +7420,22 @@
     "UTA|PF|tpm",
     "UTA|PF|3pa"
    ]
+  },
+  {
+   "f": "2026-12-18",
+   "pl": "Shai Gilgeous-Alexander",
+   "k": "pts",
+   "m": 32.3,
+   "lo": 29.3,
+   "hi": 35.3,
+   "vs": "Charlotte Hornets",
+   "ln": 30.5,
+   "od": "-128",
+   "pr": 0.6,
+   "nota": "15/25 superaron; sin Jalen Williams 12/14 con 32+ min y 1/8 con menos. Sin Caruso 3/5 (33,6). 35-36 min si el partido es parejo (OKC -3,5). Charlotte concede x1,03 pts a PG (12.º). EV +6,9 %; cuota mínima -125.",
+   "tab": [
+    "CHO|PG|pts"
+   ]
   }
  ]
 }
