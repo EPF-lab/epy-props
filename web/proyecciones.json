@@ -6800,7 +6800,9 @@
    "tab": [
     "DEN|SG|pts",
     "DEN|SF|pts"
-   ]
+   ],
+   "act": 2,
+   "res": "L"
   },
   {
    "f": "2026-12-17",
@@ -6820,7 +6822,9 @@
     "DEN|SF|tpm",
     "DEN|SF|3pa"
    ],
-   "jug": true
+   "jug": true,
+   "act": 0,
+   "res": "L"
   },
   {
    "f": "2026-12-17",
@@ -6837,7 +6841,9 @@
    "tab": [
     "PHI|SF|tpm",
     "PHI|SF|3pa"
-   ]
+   ],
+   "act": 0,
+   "res": "L"
   },
   {
    "f": "2026-12-17",
@@ -6854,7 +6860,9 @@
    "tab": [
     "ATL|SF|pts",
     "ATL|PF|pts"
-   ]
+   ],
+   "act": 8,
+   "res": "L"
   },
   {
    "f": "2026-12-17",
@@ -6872,7 +6880,9 @@
     "PHI|SF|pts",
     "PHI|PF|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 19,
+   "res": "L"
   },
   {
    "f": "2026-12-17",
@@ -6889,7 +6899,9 @@
    "tab": [
     "DEN|SG|ra",
     "DEN|SF|ra"
-   ]
+   ],
+   "act": 19,
+   "res": "W"
   },
   {
    "f": "2026-12-17",
@@ -6905,7 +6917,9 @@
    "nota": "29+ en 7/21 y un 28 justo (mediana 25); con 30+ min 4/7. Últ. 5: 28.4, inflado por un 47. POR concede x1.11 en PRA a los C (3.º): puntos x1.23 (1.º), rebotes x0.97 (19.º). EV -9 %. No pasa.",
    "tab": [
     "POR|C|pra"
-   ]
+   ],
+   "act": 28,
+   "res": "P"
   },
   {
    "f": "2026-12-17",
@@ -6922,7 +6936,9 @@
    "tab": [
     "IND|PG|tpm",
     "IND|PG|3pa"
-   ]
+   ],
+   "act": 1,
+   "res": "L"
   },
   {
    "f": "2026-12-17",
@@ -6939,7 +6955,9 @@
    "tab": [
     "DAL|SF|pra",
     "DAL|PF|pra"
-   ]
+   ],
+   "act": 34,
+   "res": "W"
   },
   {
    "f": "2026-12-17",
@@ -6956,7 +6974,9 @@
    "tab": [
     "PHI|SF|pts",
     "PHI|PF|pts"
-   ]
+   ],
+   "act": 15,
+   "res": "W"
   },
   {
    "f": "2026-12-17",
@@ -6973,7 +6993,9 @@
    "nota": "Ultimos 10: bajo en 6/10 (28.2) con 29.5 min; temporada bajo en 13/25. Segunda noche seguida. POR PRA vs PF x0.99 (19.º). Riesgo: sin Haliburton promedia 30.4. EV +9.3 %, mínimo -111.",
    "tab": [
     "POR|PF|pra"
-   ]
+   ],
+   "act": 22,
+   "res": "W"
   },
   {
    "f": "2026-12-17",
@@ -6990,7 +7012,9 @@
    "nota": "El under de @vanishpicks supone a Lillard sano y esta fuera. Con Lillard 20+ en 2/18 (13.7); sin el 5/8 (23.0). IND PRA vs PG x1.11 (2.o). Under 49%: EV -10.8%. No se juega.",
    "tab": [
     "IND|PG|pra"
-   ]
+   ],
+   "act": 11,
+   "res": "W"
   },
   {
    "f": "2026-12-17",
@@ -7006,7 +7030,9 @@
    "nota": "15+ en 8/26; sin Lillard (fuera) 5/8 (16.1), sin Holiday tampoco 2/4 (13.5); fuera de casa 2/13. Unos 28 min desde el banco. IND pts vs PG x1.17 (2.º), DvP clasico 6.º; sin Haliburton (fuera) x1.13 a x1.24. TS% ultimos 5 60.9 vs 51.1: caliente. EV +5 % y cuota positiva. No pasa.",
    "tab": [
     "IND|PG|pts"
-   ]
+   ],
+   "act": 6,
+   "res": "L"
   },
   {
    "f": "2026-12-17",
@@ -7023,7 +7049,9 @@
    "tab": [
     "IND|PG|tpm",
     "IND|PG|3pa"
-   ]
+   ],
+   "act": 2,
+   "res": "L"
   },
   {
    "f": "2026-12-17",
@@ -7042,7 +7070,9 @@
     "IND|SF|3pa",
     "IND|PF|tpm",
     "IND|PF|3pa"
-   ]
+   ],
+   "act": 6,
+   "res": "W"
   }
  ]
 }
