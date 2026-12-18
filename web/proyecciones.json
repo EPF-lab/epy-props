@@ -7259,13 +7259,13 @@
    "pl": "Julius Randle",
    "k": "pts",
    "m": 25.0,
-   "lo": 22.5,
-   "hi": 27.5,
+   "lo": 21.5,
+   "hi": 28.5,
    "vs": "Orlando Magic",
    "ln": 21.5,
    "od": "-108",
    "pr": 0.63,
-   "nota": "Sin Porter Jr. 4/4 (25.2); L5 5/5; temporada 15/26; 30+ min 15/22; 35 min fijos. ORL vs PF pts x1.03 (13.o) y sin Banchero, Isaac ni F. Wagner encogido x1.08; DvP clasico 29.o. On/Off 65 %, formula 59 %. EV +21.3 % a -108, minima -140. Critico 5/5.",
+   "nota": "Rol nuevo por la baja de Traore (desde 23-nov): 34.7 min, 16.8 tiros, 24.7 pts y 8/12 frente a 33.2, 14.9, 21.4 y 7/14 con el. L5 5/5 (27.0), TS normal. ORL sin Banchero, Isaac ni F. Wagner: PF x1.08 encogido. EV +21.3 % a -108, minima -140. Critico 5/5. On/Off 65 %, formula 59 % (sin senal).",
    "tab": [
     "ORL|PF|pts"
    ]
