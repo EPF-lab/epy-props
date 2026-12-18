@@ -7180,12 +7180,13 @@
    "hi": 26.0,
    "vs": "Milwaukee Bucks",
    "ln": 19.5,
-   "od": "-113",
+   "od": "-110",
    "pr": 0.58,
-   "nota": "Rol nuevo desde el traspaso de Jalen Green: 5 partidos, 33.4 min, 19.4 tiros, 27.4 pts (4/5); antes 29.1 min y 15.5 (5/21). MIL pts vs SF x1.22 (1.o), DvP clasico 5.o; sin Jaquez. EV +9.3 % a -113, minima -138. Critico 5/5. Avisos: On/Off resta (45 %) y TS% caliente (+5.6). Formula 54 %.",
+   "nota": "Rol nuevo desde el traspaso de Jalen Green: 5 partidos, 33.4 min, 19.4 tiros, 27.4 pts (4/5); antes 29.1 min y 15.5 (5/21). MIL pts vs SF x1.22 (1.o), DvP clasico 5.o; sin Jaquez. EV +10.7 % a -110, minima -138. Critico 5/5. Avisos: On/Off resta (45 %) y TS% caliente (+5.6). Formula 54 %.",
    "tab": [
     "MIL|SF|pts"
-   ]
+   ],
+   "jug": true
   },
   {
    "f": "2026-12-18",
