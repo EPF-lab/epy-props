@@ -7353,6 +7353,23 @@
   },
   {
    "f": "2026-12-18",
+   "pl": "Max Strus",
+   "k": "ast",
+   "m": 3.3,
+   "lo": 2.3,
+   "hi": 4.3,
+   "vs": "Miami Heat",
+   "ln": 2.5,
+   "od": "-129",
+   "pr": 0.6,
+   "nota": "12/19 superaron (4/9 desde que volvió Ingram); 7/9 con 24+ min. Clippers sin Hachimura, Jones ni Dunn (traspasados) y Gordon no juega: 28 min proyectados. Miami concede x1,16 ast a SF (3.º) y x1,11 a SG (8.º). EV +6,5 %; cuota mínima -125.",
+   "tab": [
+    "MIA|SF|ast",
+    "MIA|SG|ast"
+   ]
+  },
+  {
+   "f": "2026-12-18",
    "pl": "Sam Hauser",
    "k": "pts",
    "m": 8.4,
