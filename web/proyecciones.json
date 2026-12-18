@@ -7073,6 +7073,54 @@
    ],
    "act": 6,
    "res": "W"
+  },
+  {
+   "f": "2026-12-18",
+   "pl": "Brice Sensabaugh",
+   "k": "pts",
+   "m": 13.5,
+   "lo": 11.0,
+   "hi": 16.0,
+   "vs": "Boston Celtics",
+   "ln": 11.5,
+   "od": "-108",
+   "pr": 0.56,
+   "nota": "12+ en 14/28, L10 8/10; con 23+ min 11/12 (18.3), con menos casi siempre bajo. Sin Peterson ni Green; vuelve JJJ (con el 1/6). BOS vs SF pts x0.92 (25.o) y DvP clasico 30.o; fuera 5/13; BOS -12.5. EV +7.9 % a -108; critico 3/5 (EV y minutos 25 vs 27). On/Off 70 %: suma.",
+   "tab": [
+    "BOS|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-18",
+   "pl": "Cedric Coward",
+   "k": "pts",
+   "m": 23.0,
+   "lo": 20.0,
+   "hi": 26.0,
+   "vs": "Houston Rockets",
+   "ln": 19.5,
+   "od": "-110",
+   "pr": 0.6,
+   "nota": "Sin Jerome ni Boozer 3/4 (28.2 pts, 20.5 tiros); con los dos 1/10; temporada 9/27. 33+ min 5/6; proyecto 33. HOU vs SF pts x1.08 (10.o), DvP clasico 17.o. On/Off 65 %: suma. Cuota de referencia -110 (falta la real): EV +14.5 %, minima -125. Critico 5/5.",
+   "tab": [
+    "HOU|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-18",
+   "pl": "Julius Randle",
+   "k": "pts",
+   "m": 25.0,
+   "lo": 22.5,
+   "hi": 27.5,
+   "vs": "Orlando Magic",
+   "ln": 21.5,
+   "od": "-110",
+   "pr": 0.63,
+   "nota": "Sin Porter Jr. 4/4 (25.2); L5 5/5; temporada 15/26; 30+ min 15/22; 35 min fijos. ORL vs PF pts x1.03 (13.o) y sin Banchero, Isaac ni F. Wagner encogido x1.08; DvP clasico 29.o. On/Off 65 %. Cuota de referencia -110 (falta la real): EV +20.3 %, minima -140. Critico 5/5.",
+   "tab": [
+    "ORL|PF|pts"
+   ]
   }
  ]
 }
