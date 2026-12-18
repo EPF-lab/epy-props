@@ -7222,6 +7222,22 @@
   },
   {
    "f": "2026-12-18",
+   "pl": "Jakob Poeltl",
+   "k": "ast",
+   "m": 2.1,
+   "lo": 1.0,
+   "hi": 3.0,
+   "vs": "Golden State Warriors",
+   "ln": 1.5,
+   "od": "-125",
+   "pr": 0.56,
+   "nota": "2+ en 12/24 (1.8); L5 1/5 (0.8). Sin Barnes 4/6 (2.8), pero sin Barnes y con Barrett 2/4 (1.8): hoy juega Barrett. GSW ast vs C x1.06 (9.o), DvP clasico 6.o. EV +0.8 % a -125, minima -105 para 8 %. On/Off 69 % (suma), formula 57 %.",
+   "tab": [
+    "GSW|C|ast"
+   ]
+  },
+  {
+   "f": "2026-12-18",
    "pl": "Jalen Suggs",
    "k": "pa",
    "m": 21.0,
