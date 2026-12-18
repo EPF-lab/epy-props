@@ -7173,6 +7173,22 @@
   },
   {
    "f": "2026-12-18",
+   "pl": "Dillon Brooks",
+   "k": "pts",
+   "m": 22.3,
+   "lo": 18.5,
+   "hi": 26.0,
+   "vs": "Milwaukee Bucks",
+   "ln": 19.5,
+   "od": "-108",
+   "pr": 0.58,
+   "nota": "Rol nuevo desde el traspaso de Jalen Green: 5 partidos, 33.4 min, 19.4 tiros, 27.4 pts (4/5); antes 29.1 min y 15.5 (5/21). MIL pts vs SF x1.22 (1.o), DvP clasico 5.o; sin Jaquez. EV +11.7 % a -108, minima -138. Critico 5/5. Avisos: On/Off resta (45 %) y TS% caliente (+5.6). Formula 54 %.",
+   "tab": [
+    "MIL|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-18",
    "pl": "Julius Randle",
    "k": "pts",
    "m": 25.0,
