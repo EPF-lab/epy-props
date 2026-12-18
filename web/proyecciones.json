@@ -7173,6 +7173,22 @@
   },
   {
    "f": "2026-12-18",
+   "pl": "Khaman Maluach",
+   "k": "pr",
+   "m": 17.7,
+   "lo": 15.0,
+   "hi": 20.5,
+   "vs": "Milwaukee Bucks",
+   "ln": 16.5,
+   "od": "-125",
+   "pr": 0.57,
+   "nota": "17+ PR en 9/26, L10 5/10; con 21+ min 7/11 (17.4). 22.5 min (L5 23.4). MIL PR vs C x1.20 (1.o) y sin Turner. EV +2.6 % a -125, minima -112. On/Off 49 % resta; formula 50 % con senal a favor. Critico 4/5 (EV).",
+   "tab": [
+    "MIL|C|pr"
+   ]
+  },
+  {
+   "f": "2026-12-18",
    "pl": "Sam Hauser",
    "k": "pts",
    "m": 8.4,
