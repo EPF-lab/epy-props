@@ -7093,6 +7093,22 @@
   {
    "f": "2026-12-18",
    "pl": "Cam Spencer",
+   "k": "pa",
+   "m": 24.4,
+   "lo": 20.0,
+   "hi": 29.0,
+   "vs": "Houston Rockets",
+   "ln": 24.5,
+   "od": "-110",
+   "pr": 0.51,
+   "nota": "Rol nuevo sin Jerome ni Boozer: L5 26.8 P+A (3/5) en 33 min; temporada 7/28; en casa 3/14. HOU P+A vs SG x0.99 (24.o), ast x0.98 (18.o), DvP clasico ast 22.o. EV -2.6 % a -110, linea en su media.",
+   "tab": [
+    "HOU|SG|pa"
+   ]
+  },
+  {
+   "f": "2026-12-18",
+   "pl": "Cam Spencer",
    "k": "pts",
    "m": 16.8,
    "lo": 13.5,
