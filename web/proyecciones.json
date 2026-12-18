@@ -7092,6 +7092,22 @@
   },
   {
    "f": "2026-12-18",
+   "pl": "Cam Spencer",
+   "k": "pts",
+   "m": 16.8,
+   "lo": 13.5,
+   "hi": 20.0,
+   "vs": "Houston Rockets",
+   "ln": 16.5,
+   "od": "-100",
+   "pr": 0.52,
+   "nota": "Rol nuevo sin Jerome ni Boozer: L5 33 min, 14.4 tiros, 19.2 pts (3/5); temporada 7/28. HOU pts vs SG x0.99 (24.o), DvP clasico 24.o. EV +4.0 % a -100, falta cuota +108. On/Off 56 % (suma), TS% frio. Formula 46 %. Critico 4/5.",
+   "tab": [
+    "HOU|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-18",
    "pl": "Cedric Coward",
    "k": "pts",
    "m": 23.0,
