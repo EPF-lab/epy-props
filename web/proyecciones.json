@@ -7436,6 +7436,20 @@
    "tab": [
     "CHO|PG|pts"
    ]
+  },
+  {
+   "f": "2026-12-19",
+   "pl": "Cooper Flagg",
+   "k": "pts",
+   "m": 27.0,
+   "lo": 19.0,
+   "hi": 35.0,
+   "vs": "Chicago Bulls",
+   "nota": "A la espera de linea y cuota. Temporada 25,8 en 35 min; L10 28,3; en casa 27,9; con 33+ min 28,2. Sin Kyrie ni PJ Washington (fuera): 24,4 en 5 partidos sin Kyrie (2 de 5 con 25+). Unos 37,5 min (media de 5: 39,2). CHI pts vs SF x1,03 (15.o) y vs PF x1,01 (17.o); sin Caleb Wilson x0,96 y x0,98. CHI juega dos noches seguidas; DAL -6,5. Over con EV 8 %: 24,5 hasta -135, 25,5 hasta -113, 26,5 desde +106.",
+   "tab": [
+    "CHI|SF|pts",
+    "CHI|PF|pts"
+   ]
   }
  ]
 }
