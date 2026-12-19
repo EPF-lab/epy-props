@@ -7589,6 +7589,25 @@
     "CHI|SF|pts",
     "CHI|PF|pts"
    ]
+  },
+  {
+   "f": "2026-12-19",
+   "pl": "Toumani Camara",
+   "k": "tpm",
+   "m": 3.0,
+   "lo": 1.0,
+   "hi": 5.0,
+   "vs": "Charlotte Hornets",
+   "ln": 2.5,
+   "od": "-127",
+   "pr": 0.55,
+   "nota": "3+ en 15/27; sin Lillard 7/9 (8,8 intentos) y sin Holiday tampoco 4/5 (9,4). Con 8+ intentos 11/12, con menos 4/15. Unos 35,5 min (media de 5: 35,6). CHO intentos de triple vs SF x0,83 (27.o; ult. 8 x0,70) y vs PF x0,78 (29.o); metidos vs SF x0,96 (21.o); DvP clasico 19.o y 16.o. EV -1,7 %; cuota minima -104. On/Off 63 % suma; formula 53 %. Critico 3/5, no pasa la compuerta.",
+   "tab": [
+    "CHO|SF|tpm",
+    "CHO|SF|3pa",
+    "CHO|PF|tpm",
+    "CHO|PF|3pa"
+   ]
   }
  ]
 }
