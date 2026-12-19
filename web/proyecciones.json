@@ -7498,17 +7498,17 @@
   {
    "f": "2026-12-19",
    "pl": "Moussa Diabaté",
-   "k": "pra",
-   "m": 21.8,
-   "lo": 14.0,
-   "hi": 30.0,
+   "k": "pr",
+   "m": 19.8,
+   "lo": 13.0,
+   "hi": 27.0,
    "vs": "Portland Trail Blazers",
-   "ln": 18.5,
+   "ln": 17.5,
    "od": "-125",
-   "pr": 0.65,
-   "nota": "Linea 18 de la casa, guardada como 18,5 (falta confirmar). 19+ en 18/23 (media 22,8); con 26+ min 17/18, con menos 1/5. Anoche 11 en 16 min por 5 faltas; Kalkbrenner hizo 16 y 13 en 26 min. Unos 28,5 min (media de 5: 26,6). POR PRA vs C x1,11 (3.o), puntos x1,23 (1.o), rebotes x0,98 (19.o); DvP clasico puntos 3.o, rebotes 18.o. EV +17 % (sospechosa); cuota minima -151. On/Off 68 % coincide; formula 55 % no pasa. Critico 5/5.",
+   "pr": 0.63,
+   "nota": "18+ P+R (guardada como 17,5; si fuera 18,5 no pasa: 57 %, EV +2,6 %). 18+ en 17/23 (media 20,7); con 26+ min 16/18, con menos 1/5. Anoche 11 en 16 min por 5 faltas; Kalkbrenner hizo 16 y 13 en 26 min. Unos 28,5 min (media de 5: 26,6). POR P+R vs C x1,12 (3.o), puntos x1,23 (1.o), rebotes x0,98 (19.o); DvP clasico puntos 3.o, rebotes 18.o. EV +13,4 %; cuota minima -140. On/Off 65 % coincide; formula 51 % no pasa. Critico 5/5.",
    "tab": [
-    "POR|C|pra"
+    "POR|C|pr"
    ]
   },
   {
