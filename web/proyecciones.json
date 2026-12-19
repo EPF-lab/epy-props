@@ -7530,6 +7530,22 @@
   },
   {
    "f": "2026-12-19",
+   "pl": "Goga Bitadze",
+   "k": "reb",
+   "m": 10.0,
+   "lo": 6.0,
+   "hi": 14.0,
+   "vs": "Atlanta Hawks",
+   "ln": 8.5,
+   "od": "-120",
+   "pr": 0.62,
+   "nota": "9+ en 7/10 ultimos y 6/7 con 26+ min (9,7 de media); sin Franz Wagner 7, 9 y 12. Carter en duda (tobillo): si no juega, unos 32 min y 68 %; si juega, 28 min y 58 % (no pasa). Media de 5: 29,6 min. ATL reb vs C x1,14 (3.o; ult. 8 x1,12); DvP clasico 2.o. Segunda noche seguida. EV +13,7 % (rebotes piden 12 %); cuota minima -124. On/Off 53 % resta; formula 45 %. Critico 5/5.",
+   "tab": [
+    "ATL|C|reb"
+   ]
+  },
+  {
+   "f": "2026-12-19",
    "pl": "Jalen Suggs",
    "k": "pa",
    "m": 23.2,
