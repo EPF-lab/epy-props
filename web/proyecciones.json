@@ -7513,6 +7513,23 @@
   },
   {
    "f": "2026-12-19",
+   "pl": "Jalen Suggs",
+   "k": "pa",
+   "m": 23.2,
+   "lo": 14.0,
+   "hi": 33.0,
+   "vs": "Atlanta Hawks",
+   "ln": 21.5,
+   "od": "-130",
+   "pr": 0.58,
+   "nota": "Sin Franz Wagner ni Banchero: 33, 18 y 52 P+A (27,3 pts y 7 ast), pero la temporada pasada sin Franz no subio (18,9 en 30 partidos). 22+ en 5/18. Anoche 45 pts en 36 min con 9/28 en triples y hoy repite noche. Unos 31,5 min (media de 5: 28,2). ATL P+A vs SG x1,03 (14.o) y PG x1,00 (15.o); DvP clasico vs SG pts 20.o, ast 28.o. EV +2,6 %; cuota minima -116. On/Off 63 % suma; TS% caliente (+7,7). Formula 33 %. Critico 4/5, no pasa la compuerta.",
+   "tab": [
+    "ATL|SG|pa",
+    "ATL|PG|pa"
+   ]
+  },
+  {
+   "f": "2026-12-19",
    "pl": "Jamal Murray",
    "k": "ast",
    "m": 6.0,
