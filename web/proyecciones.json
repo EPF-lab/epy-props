@@ -7547,6 +7547,22 @@
   },
   {
    "f": "2026-12-19",
+   "pl": "Isaac Okoro",
+   "k": "pts",
+   "m": 10.6,
+   "lo": 5.0,
+   "hi": 16.0,
+   "vs": "Dallas Mavericks",
+   "ln": 8.5,
+   "od": "-124",
+   "pr": 0.63,
+   "nota": "Sin Caleb Wilson 9+ en 13/17 (10,1 pts en 29 min); con 28+ min 10/10, con menos 5/17. Ultimos 5: 5/5 (13,6). Unos 29,5 min (media de 5: 30,0). DAL pts vs SF x1,08 (9.o; ult. 8 x1,04), triples x1,25 (5.o); DvP clasico 18.o. Riesgos: segunda noche tras 35 min, TS% muy caliente (74,4 frente a 58,9), CHI de rotacion variable. EV +13,8 %; cuota minima -140. On/Off 57 % resta; formula 54 %. Critico 5/5.",
+   "tab": [
+    "DAL|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-19",
    "pl": "Jalen Suggs",
    "k": "pa",
    "m": 23.2,
