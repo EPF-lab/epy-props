@@ -7501,6 +7501,23 @@
   {
    "f": "2026-12-19",
    "pl": "Cooper Flagg",
+   "k": "pra",
+   "m": 44.8,
+   "lo": 34.0,
+   "hi": 56.0,
+   "vs": "Chicago Bulls",
+   "ln": 44.5,
+   "od": "-145",
+   "pr": 0.51,
+   "nota": "45+ en 10/25 (media 40,3), L10 6/10, tres seguidos (53, 55 y 45). Sin Kyrie 3/5 con 39,6. Unos 38 min (media de 5: 39,2). CHI PRA vs SF x1,05 (9.o; ult. 8 x0,83) y vs PF x1,02 (15.o); DvP clasico reb 1.o, ast 9.o, pts 11.o. Ultimo partido con 19 anios: 19 de 30+ pts, record de LeBron 20. DAL de rotacion variable. EV -13,8 %; pide 59 %. On/Off 46 % resta; formula 35 %. Critico 3/5, no pasa la compuerta.",
+   "tab": [
+    "CHI|SF|pra",
+    "CHI|PF|pra"
+   ]
+  },
+  {
+   "f": "2026-12-19",
+   "pl": "Cooper Flagg",
    "k": "pts",
    "m": 27.0,
    "lo": 19.0,
