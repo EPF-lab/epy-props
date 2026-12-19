@@ -7088,7 +7088,9 @@
    "nota": "12+ en 14/28, L10 8/10; con 23+ min 11/12 (18.3), con menos casi siempre bajo. Sin Peterson ni Green; vuelve JJJ (con el 1/6). BOS vs SF pts x0.92 (25.o) y DvP clasico 30.o; fuera 5/13; BOS -12.5. EV +7.9 % a -108; critico 3/5 (EV y minutos 25 vs 27). On/Off 70 %: suma.",
    "tab": [
     "BOS|SF|pts"
-   ]
+   ],
+   "act": 20,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7104,7 +7106,9 @@
    "nota": "Rol nuevo sin Jerome ni Boozer: L5 26.8 P+A (3/5) en 33 min; temporada 7/28; en casa 3/14. HOU P+A vs SG x0.99 (24.o), ast x0.98 (18.o), DvP clasico ast 22.o. EV -2.6 % a -110, linea en su media.",
    "tab": [
     "HOU|SG|pa"
-   ]
+   ],
+   "act": 28,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7120,7 +7124,9 @@
    "nota": "Rol nuevo sin Jerome ni Boozer: L5 33 min, 14.4 tiros, 19.2 pts (3/5); temporada 7/28. HOU pts vs SG x0.99 (24.o), DvP clasico 24.o. EV +4.0 % a -100, falta cuota +108. On/Off 56 % (suma), TS% frio. Formula 46 %. Critico 4/5.",
    "tab": [
     "HOU|SG|pts"
-   ]
+   ],
+   "act": 25,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7136,7 +7142,9 @@
    "nota": "Sin Jerome ni Boozer 3/4 (28.2 pts, 20.5 tiros); con los dos 1/10; temporada 9/27. 33+ min 5/6; proyecto 33. HOU vs SF pts x1.08 (10.o), DvP clasico 17.o. On/Off 65 %: suma. A -164 EV -3.4 %: no pasa (minima -125). Critico 4/5.",
    "tab": [
     "HOU|SF|pts"
-   ]
+   ],
+   "act": 11,
+   "res": "L"
   },
   {
    "f": "2026-12-18",
@@ -7152,7 +7160,9 @@
    "nota": "8+ en 10/16 con 15+ min; ultimos 3: 10, 12, 14. 0.50 pts/min x 22 min. OKC pts vs SG x0.92 (29.o), PG x0.96. EV -1.3 % a -162, minima -132. On/Off 68 %. Critico 4/5.",
    "tab": [
     "OKC|SG|pts"
-   ]
+   ],
+   "act": 16,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7169,7 +7179,9 @@
    "tab": [
     "OKC|SG|tpm",
     "OKC|SG|3pa"
-   ]
+   ],
+   "act": 4,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7185,7 +7197,9 @@
    "nota": "25+ en 12/25 (24.9), L10 4/10; vs NOP 3/3 (34, 32, 36); fuera 3/10 (22.3). Sin Keegan Murray. NOP pts vs PG x1.18 (1.o), DvP clasico 5.o; NOP -8.5. EV +3.8 % a -137, minima -125. Formula 57 %. Critico 3/5 (EV y puntos sin rol nuevo).",
    "tab": [
     "NOP|PG|pts"
-   ]
+   ],
+   "act": 20,
+   "res": "L"
   },
   {
    "f": "2026-12-18",
@@ -7201,7 +7215,9 @@
    "nota": "Sin White 5/7 (5.4 en 32 min) pero todo en octubre; vuelve de lesion (16-21 min) y 0/5 en los ultimos 5. OKC ast vs PG x0.89 (28.o). EV -19.8 %; On/Off 38 % resta; formula 24 %. Critico 4/5 (EV).",
    "tab": [
     "OKC|PG|ast"
-   ]
+   ],
+   "act": 6,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7218,7 +7234,9 @@
    "tab": [
     "MIL|SF|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 6,
+   "res": "L"
   },
   {
    "f": "2026-12-18",
@@ -7234,7 +7252,9 @@
    "nota": "Sin Carter Jr. (baja de hoy), F. Wagner ni Banchero: unos 31 min. Temporada 3/23 (5.5 en 18 min); L5 28.6 min, 9.0 pts, 1/5. Temporadas previas con 26+ min 17/23 (11.5); sin Carter 6/8. BRK pts vs C x1.11 (7.o), DvP clasico 10.o. EV +2.6 % a -130; minima -116 para 8 %.",
    "tab": [
     "BRK|C|pts"
-   ]
+   ],
+   "act": 11,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7250,7 +7270,9 @@
    "nota": "2+ en 12/24 (1.8); L5 1/5 (0.8). Sin Barnes 4/6 (2.8), pero sin Barnes y con Barrett 2/4 (1.8): hoy juega Barrett. GSW ast vs C x1.06 (9.o), DvP clasico 6.o. EV -0.9 % a -130, minima -107 para 8 %. On/Off 69 % (suma), formula 57 %.",
    "tab": [
     "GSW|C|ast"
-   ]
+   ],
+   "act": 0,
+   "res": "L"
   },
   {
    "f": "2026-12-18",
@@ -7267,7 +7289,9 @@
    "tab": [
     "BRK|SG|pa",
     "BRK|PG|pa"
-   ]
+   ],
+   "act": 52,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7284,7 +7308,9 @@
    "tab": [
     "BRK|SG|pts",
     "BRK|PG|pts"
-   ]
+   ],
+   "act": 45,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7301,7 +7327,9 @@
    "tab": [
     "ORL|PF|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 24,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7317,7 +7345,9 @@
    "nota": "17+ PR en 9/26, L10 5/10; con 21+ min 7/11 (17.4). 22.5 min (L5 23.4). MIL PR vs C x1.20 (1.o) y sin Turner. EV +2.6 % a -125, minima -112. On/Off 49 % resta; formula 50 % con senal a favor. Critico 4/5 (EV).",
    "tab": [
     "MIL|C|pr"
-   ]
+   ],
+   "act": 26,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7333,7 +7363,9 @@
    "nota": "9+ en 12/26; con 21+ min 9/12 (10.1). 0.40-0.43 pts/min x 22.5. MIL pts vs C x1.18 (3.o), DvP clasico 18.o; sin Turner. Cuota de referencia DK -104 (falta Sella): EV +21.6 %. Formula 55 % (pasa). Puntos sin rol nuevo: cae en la compuerta.",
    "tab": [
     "MIL|C|pts"
-   ]
+   ],
+   "act": 14,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7349,7 +7381,9 @@
    "nota": "7+ en 11/26, L10 7/10; con 21+ min 9/12 (7.3). MIL reb vs C x1.23 (1.o), ultimos 8 x1.07; sin Turner. Fuera solo 5.6 (4/11). Cuota de referencia -110 (falta la real): EV +14.5 %, rebotes piden 12 %. Formula 57 % (pasa). Critico 4/5 (prop sola).",
    "tab": [
     "MIL|C|reb"
-   ]
+   ],
+   "act": 12,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7366,7 +7400,9 @@
    "tab": [
     "MIA|SF|ast",
     "MIA|SG|ast"
-   ]
+   ],
+   "act": 2,
+   "res": "L"
   },
   {
    "f": "2026-12-18",
@@ -7383,7 +7419,9 @@
    "tab": [
     "MIA|SF|pts",
     "MIA|SG|pts"
-   ]
+   ],
+   "act": 8,
+   "res": "L"
   },
   {
    "f": "2026-12-18",
@@ -7400,7 +7438,9 @@
    "tab": [
     "UTA|SF|pts",
     "UTA|PF|pts"
-   ]
+   ],
+   "act": 14,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7419,7 +7459,9 @@
     "UTA|SF|3pa",
     "UTA|PF|tpm",
     "UTA|PF|3pa"
-   ]
+   ],
+   "act": 3,
+   "res": "W"
   },
   {
    "f": "2026-12-18",
@@ -7435,7 +7477,9 @@
    "nota": "15/25 superaron; sin Jalen Williams 12/14 con 32+ min y 1/8 con menos. Sin Caruso 3/5 (33,6). 35-36 min si el partido es parejo (OKC -3,5). Charlotte concede x1,03 pts a PG (12.º). EV +6,9 %; cuota mínima -125.",
    "tab": [
     "CHO|PG|pts"
-   ]
+   ],
+   "act": 20,
+   "res": "L"
   },
   {
    "f": "2026-12-19",
