@@ -7497,6 +7497,22 @@
   },
   {
    "f": "2026-12-19",
+   "pl": "Kingston Flemings",
+   "k": "pra",
+   "m": 24.2,
+   "lo": 16.0,
+   "hi": 32.0,
+   "vs": "Orlando Magic",
+   "ln": 24.5,
+   "od": "+100",
+   "pr": 0.47,
+   "nota": "25+ PRA. Titular sin Jalen Johnson, McCollum ni Wiggins: 37, 26 y 28 en los ultimos tres (34+ min); en la temporada 25+ en 4/22. Unos 34 min (media de 5: 32,8). ORL PRA vs PG x0,98 (20.o), ast x0,91 (26.o; ult. 8 x0,64), reb x1,27 (1.o); DvP clasico pts 13.o, ast 21.o. EV -6 %; justa +113. On/Off 47 % coincide; TS% caliente (+4,9). Formula 36 %. Critico 4/5, no pasa la compuerta.",
+   "tab": [
+    "ORL|PG|pra"
+   ]
+  },
+  {
+   "f": "2026-12-19",
    "pl": "Moussa Diabaté",
    "k": "pr",
    "m": 19.8,
