@@ -7609,6 +7609,23 @@
   },
   {
    "f": "2026-12-19",
+   "pl": "Nickeil Alexander-Walker",
+   "k": "pts",
+   "m": 23.4,
+   "lo": 21.4,
+   "hi": 25.4,
+   "vs": "Orlando Magic",
+   "ln": 23.5,
+   "od": "-115",
+   "pr": 0.49,
+   "nota": "24+ en 8/26. Sin Jalen Johnson 27.0 puntos con 20.2 tiros (4/5), pero con 44 % en triples (34 % en la temporada); contando la pasada, 6/12 sin el. ORL concede x1.03 a SG (13.o) y x0.94 a PG (25.o). 33 min. Sin Johnson, McCollum ni Wiggins; ORL en segunda noche seguida. EV -8 %; cuota minima +104 para no perder.",
+   "tab": [
+    "ORL|SG|pts",
+    "ORL|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-19",
    "pl": "Toumani Camara",
    "k": "tpm",
    "m": 3.0,
