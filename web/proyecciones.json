@@ -7531,6 +7531,23 @@
   },
   {
    "f": "2026-12-19",
+   "pl": "Cooper Flagg",
+   "k": "ra",
+   "m": 17.1,
+   "lo": 11.0,
+   "hi": 23.0,
+   "vs": "Chicago Bulls",
+   "ln": 15.5,
+   "od": "-139",
+   "pr": 0.6,
+   "nota": "16+ en 10/25, L10 6/10, L5 4/5. Asistencias potenciales al alza (17,5 frente a 11,9), pero oportunidades de rebote estables (12,4 frente a 11,7). Unos 38 min (media de 5: 39,2). CHI R+A vs SF x1,08 (5.o; ult. 8 x0,85) y vs PF x1,06 (12.o); DvP clasico reb 1.o, ast 9.o. EV +3,2 %; cuota minima -125. On/Off 58 % coincide; formula 41 %. Critico 3/5, no pasa la compuerta: valen mas las 9 asistencias a -108.",
+   "tab": [
+    "CHI|SF|ra",
+    "CHI|PF|ra"
+   ]
+  },
+  {
+   "f": "2026-12-19",
    "pl": "Corey Kispert",
    "k": "pra",
    "m": 18.5,
