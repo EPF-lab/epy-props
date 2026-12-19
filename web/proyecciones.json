@@ -7484,6 +7484,23 @@
   {
    "f": "2026-12-19",
    "pl": "Cooper Flagg",
+   "k": "ast",
+   "m": 9.2,
+   "lo": 5.0,
+   "hi": 13.0,
+   "vs": "Chicago Bulls",
+   "ln": 8.5,
+   "od": "-117",
+   "pr": 0.56,
+   "nota": "9+ en 9/25, pero 6/10 y 4/5 ultimos (11,0 de media); 6,5 en los 15 primeros. Sin Kyrie 2/5 (8,4). Unos 38 min (media de 5: 39,2). CHI ast vs SF x1,06 (10.o; ult. 8 x0,65) y vs PF x1,28 (1.o); DvP clasico 9.o y 10.o. CHI repite noche. DAL es equipo de rotacion variable. EV +3,9 %; cuota minima -108. On/Off 50 % resta; formula 35 %. Critico 3/5, no pasa la compuerta.",
+   "tab": [
+    "CHI|SF|ast",
+    "CHI|PF|ast"
+   ]
+  },
+  {
+   "f": "2026-12-19",
+   "pl": "Cooper Flagg",
    "k": "pts",
    "m": 27.0,
    "lo": 19.0,
