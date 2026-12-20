@@ -7497,7 +7497,9 @@
     "CHI|SF|ast",
     "CHI|PF|ast"
    ],
-   "jug": true
+   "jug": true,
+   "act": 8,
+   "res": "L"
   },
   {
    "f": "2026-12-19",
@@ -7514,7 +7516,9 @@
    "tab": [
     "CHI|SF|pra",
     "CHI|PF|pra"
-   ]
+   ],
+   "act": 63,
+   "res": "W"
   },
   {
    "f": "2026-12-19",
@@ -7545,7 +7549,9 @@
    "tab": [
     "CHI|SF|ra",
     "CHI|PF|ra"
-   ]
+   ],
+   "act": 15,
+   "res": "L"
   },
   {
    "f": "2026-12-19",
@@ -7561,7 +7567,9 @@
    "nota": "Sin Wiggins (28 min), Jalen Johnson ni McCollum sube a unos 24 min (media de 5: 21,4); el 17-dic 25 min y 22 PRA. 18+ en 7/19, pero 5/7 con 19+ min; sin JJ ni CJ 19, 10 y 22. Con 21 min baja a 43 %. ORL PRA vs SF x0,96 (20.o), reb x0,78 (30.o), triples x1,26 (4.o); DvP clasico pts 3.o, reb 4.o. EV +5,5 %, no llega al 8 %; cuota minima -104. TS% frio (-12,9). Formula 46 %. Critico 4/5, no pasa la compuerta.",
    "tab": [
     "ORL|SF|pra"
-   ]
+   ],
+   "act": 23,
+   "res": "W"
   },
   {
    "f": "2026-12-19",
@@ -7578,7 +7586,9 @@
    "tab": [
     "ATL|C|reb"
    ],
-   "jug": true
+   "jug": true,
+   "act": 12,
+   "res": "W"
   },
   {
    "f": "2026-12-19",
@@ -7594,7 +7604,9 @@
    "nota": "Sin Caleb Wilson 9+ en 13/17 (10,1 pts en 29 min); con 28+ min 10/10, con menos 5/17. Ultimos 5: 5/5 (13,6). Unos 29,5 min (media de 5: 30,0). DAL pts vs SF x1,08 (9.o; ult. 8 x1,04), triples x1,25 (5.o); DvP clasico 18.o. Riesgos: segunda noche tras 35 min, TS% muy caliente (74,4 frente a 58,9), CHI de rotacion variable. EV +13,8 %; cuota minima -140. On/Off 57 % resta; formula 54 %. Critico 5/5.",
    "tab": [
     "DAL|SF|pts"
-   ]
+   ],
+   "act": 2,
+   "res": "L"
   },
   {
    "f": "2026-12-19",
@@ -7611,7 +7623,9 @@
    "tab": [
     "ATL|SG|pa",
     "ATL|PG|pa"
-   ]
+   ],
+   "act": 24,
+   "res": "W"
   },
   {
    "f": "2026-12-19",
@@ -7643,7 +7657,9 @@
    "nota": "25+ PRA. Titular sin Jalen Johnson, McCollum ni Wiggins: 37, 26 y 28 en los ultimos tres (34+ min); en la temporada 25+ en 4/22. Unos 34 min (media de 5: 32,8). ORL PRA vs PG x0,98 (20.o), ast x0,91 (26.o; ult. 8 x0,64), reb x1,27 (1.o); DvP clasico pts 13.o, ast 21.o. EV -6 %; justa +113. On/Off 47 % coincide; TS% caliente (+4,9). Formula 36 %. Critico 4/5, no pasa la compuerta.",
    "tab": [
     "ORL|PG|pra"
-   ]
+   ],
+   "act": 20,
+   "res": "L"
   },
   {
    "f": "2026-12-19",
@@ -7659,7 +7675,9 @@
    "nota": "Linea movida de 17,5 a 18,5. 19+ en 15/23, 14/18 con 26+ min y 8 de los ultimos 10. Anoche 11 con 5 faltas en 16 min. Unos 28 min (media de 5: 26,6). POR P+R vs C x1,12 (3.o), puntos x1,23 (1.o), rebotes 19.o; DvP clasico pts 3.o, reb 18.o. EV +0,8 % (pide 57 %); cuota minima -112. On/Off 59 % coincide; formula 45 %. Critico 4/5, ya no pasa la compuerta; a 17,5 daba 63 %.",
    "tab": [
     "POR|C|pr"
-   ]
+   ],
+   "act": 14,
+   "res": "L"
   },
   {
    "f": "2026-12-19",
@@ -7690,7 +7708,9 @@
    "tab": [
     "ORL|SG|pts",
     "ORL|PG|pts"
-   ]
+   ],
+   "act": 24,
+   "res": "W"
   },
   {
    "f": "2026-12-19",
@@ -7706,7 +7726,9 @@
    "nota": "12+ en 11/25; cuando juega Diabate 9/22 (10,7 en 16,4 min), L10 4/10. En noches seguidas 2/2 (13 y 13). Anoche 30 en 26 min por las faltas de Diabate. Unos 18 min. POR PRA vs C x1,11 (3.o; ult. 8 x1,25), puntos x1,23 (1.o), rebotes 19.o; DvP clasico pts 3.o, reb 18.o. EV +1,0 %; pide 53 %. On/Off 51 % resta; formula 48 %. Critico 4/5, no pasa la compuerta: mejor Diabate 18+ P+R.",
    "tab": [
     "POR|C|pra"
-   ]
+   ],
+   "act": 10,
+   "res": "L"
   },
   {
    "f": "2026-12-19",
@@ -7725,7 +7747,9 @@
     "CHO|SF|3pa",
     "CHO|PF|tpm",
     "CHO|PF|3pa"
-   ]
+   ],
+   "act": 7,
+   "res": "W"
   }
  ]
 }
