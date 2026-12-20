@@ -7766,7 +7766,8 @@
    "tab": [
     "MIA|SF|tpm",
     "MIA|SF|3pa"
-   ]
+   ],
+   "jug": true
   },
   {
    "f": "2026-12-20",
@@ -7783,7 +7784,8 @@
    "tab": [
     "NOP|PG|pts",
     "NOP|SG|pts"
-   ]
+   ],
+   "jug": true
   }
  ]
 }
