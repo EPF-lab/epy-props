@@ -7788,6 +7788,22 @@
     "NOP|SG|pts"
    ],
    "jug": true
+  },
+  {
+   "f": "2026-12-20",
+   "pl": "Isaiah Hartenstein",
+   "k": "ast",
+   "m": 4.5,
+   "vs": "Atlanta Hawks",
+   "ln": 3.5,
+   "od": "-125",
+   "pr": 0.63,
+   "nota": "ATL #1 vs C en ast x1.27 (2a x1.33, L8 x1.20), 6 ast vs ATL el 18/11; sin Ajay Mitchell 2/2 (6.0 ast) + Holmgren/Jalen/Caruso OUT; cuota mejorada a -125; en contra: Pot AST 5.8/5.7 L5 (conv 62.1% >58%), 1/5 L5",
+   "de": "gemini",
+   "tab": [
+    "ATL|C|ast"
+   ],
+   "jug": true
   }
  ]
 }
