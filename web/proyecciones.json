@@ -7750,6 +7750,40 @@
    ],
    "act": 7,
    "res": "W"
+  },
+  {
+   "f": "2026-12-20",
+   "pl": "De'Andre Hunter",
+   "k": "tpm",
+   "m": 2.4,
+   "lo": 1.0,
+   "hi": 4.0,
+   "vs": "Miami Heat",
+   "ln": 1.5,
+   "od": "-165",
+   "pr": 0.66,
+   "nota": "Sin Keegan Murray 6/8 con 6,6 intentos. 2+ en 16/24, L10 6/10, L5 5/5. MIA triples a SF x1,33 (3.o; ult. 8 x1,48) e intentos x1,23 (2.o); DvP clasico 3.o. Unos 34 min (media de 5: 35,4). MIA -13,5: en partidos de 13+ de diferencia 6/12, en los demas 10/12, con los mismos minutos. Acierto de los ultimos 5 43 % frente a 39 %. EV +6,0 %, no pasa (pide 8 %); cuota minima -157. On/Off 61 % resta; formula 67 %. Critico 3/5.",
+   "tab": [
+    "MIA|SF|tpm",
+    "MIA|SF|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-20",
+   "pl": "Dylan Harper",
+   "k": "pts",
+   "m": 21.3,
+   "lo": 14.0,
+   "hi": 29.0,
+   "vs": "New Orleans Pelicans",
+   "ln": 19.5,
+   "od": "-115",
+   "pr": 0.59,
+   "nota": "Sin Fox, Keldon ni Tobias. Sin Fox: 31, 17 y 25 puntos con 21,3 tiros por partido (13,7 con el). 20+ en 10/23 y en 6/10 ultimos. NOP puntos a PG x1,18 (1.o; ult. 8 x1,19) y a SG x1,04 (10.o); DvP clasico 4.o y 2.o. Unos 32 min (media de 5: 28,0 por un partido de 8). Riesgo: SAS -10,5; en victorias por 13+ lleva 2/10 y unos 26 min; en las demas 8/13. EV +10,3 %; cuota minima -120. On/Off 55 % resta; formula 36 % (no ve las bajas en los minutos). Critico 5/5.",
+   "tab": [
+    "NOP|PG|pts",
+    "NOP|SG|pts"
+   ]
   }
  ]
 }
