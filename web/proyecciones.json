@@ -7769,7 +7769,9 @@
     "MIA|SF|tpm",
     "MIA|SF|3pa"
    ],
-   "jug": true
+   "jug": true,
+   "act": 3,
+   "res": "W"
   },
   {
    "f": "2026-12-20",
@@ -7785,7 +7787,9 @@
    "tab": [
     "MEM|SG|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 35,
+   "res": "W"
   },
   {
    "f": "2026-12-20",
@@ -7803,7 +7807,9 @@
     "NOP|PG|pts",
     "NOP|SG|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 13,
+   "res": "L"
   },
   {
    "f": "2026-12-20",
@@ -7819,7 +7825,9 @@
    "tab": [
     "ATL|C|ast"
    ],
-   "jug": true
+   "jug": true,
+   "act": 3,
+   "res": "L"
   }
  ]
 }
