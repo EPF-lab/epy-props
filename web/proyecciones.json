@@ -7848,6 +7848,23 @@
   },
   {
    "f": "2026-12-21",
+   "pl": "Danny Wolf",
+   "k": "pa",
+   "m": 13.7,
+   "vs": "Portland Trail Blazers",
+   "ln": 11.5,
+   "od": "-110",
+   "pr": 0.65,
+   "nota": "11/12 (91.7%) con 25+m (media 15.25 PA); Sharpe/Mikel Brown Jr/Trey Murphy/Traore OUT -> C titular ~29m (+4.4% USG, +3.1 FGA); TS% L5 congelado (41.3% vs 60.0%, -18.7%); Pot AST 3.7->3.2 (conv sana 56.3%); POR #1/30 vs C en PA (x1.18, L8 x1.28, senal mas) y PTS (x1.22, L8 x1.35), 9/12 pivots 12+ desde 01/12; en contra: L5 2/5 (media 7.4), BRK B2B con riesgo de paliza, faltas como C titular",
+   "de": "gemini",
+   "tab": [
+    "POR|C|pa",
+    "POR|PF|pa"
+   ],
+   "jug": true
+  },
+  {
+   "f": "2026-12-21",
    "pl": "Jaden McDaniels",
    "k": "ra",
    "m": 10.9,
