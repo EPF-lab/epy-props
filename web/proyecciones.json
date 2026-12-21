@@ -7862,6 +7862,23 @@
     "PHO|SF|ra"
    ],
    "jug": true
+  },
+  {
+   "f": "2026-12-21",
+   "pl": "LeBron James",
+   "k": "pra",
+   "m": 32.7,
+   "vs": "Charlotte Hornets",
+   "ln": 29.5,
+   "od": "-118",
+   "pr": 0.64,
+   "nota": "15/22 temp (med 31.5), 13/18 con 31+m, 3/4 sin Embiid (med 32.5, media 34.25); L5 frio en potenciales (9.2 reb ch al 52.2% + 11.6 pot ast al 43.1%) y 27.0 op R+A en ultimos 3 sin Embiid; Embiid OUT (Barlow duda); en contra: CHO frena PF en tabla general, L5 2/5 (ORL/DET), fuera de casa media 29.0",
+   "de": "gemini",
+   "tab": [
+    "CHO|SF|pra",
+    "CHO|PF|pra"
+   ],
+   "jug": true
   }
  ]
 }
