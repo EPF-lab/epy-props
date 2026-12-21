@@ -7845,6 +7845,23 @@
    "jug": true,
    "act": 3,
    "res": "L"
+  },
+  {
+   "f": "2026-12-21",
+   "pl": "Jaden McDaniels",
+   "k": "ra",
+   "m": 10.9,
+   "vs": "Phoenix Suns",
+   "ln": 9.5,
+   "od": "-112",
+   "pr": 0.61,
+   "nota": "15/28 temp (med 10), 10/15 con 34+m, 5/6 con 37+m; 20.2 op R+A L5 (12.0 reb ch + 8.2 pot ast); sin Ant/DDV/Shannon/Beringer en MIN y sin Brooks/Gillespie en PHO (B2B); PHO #3 vs SF R+A (x1.12) y #1 AST (x1.30); en contra: PHO #23 vs PF R+A (x0.94), 8 R+A @ PHO 12/12 en 30m, conv AST L5 63.4%",
+   "de": "gemini",
+   "tab": [
+    "PHO|PF|ra",
+    "PHO|SF|ra"
+   ],
+   "jug": true
   }
  ]
 }
