@@ -7768,7 +7768,9 @@
     "WAS|C|pra",
     "WAS|PF|pra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 9,
+   "res": "L"
   },
   {
    "f": "2026-12-20",
@@ -7861,7 +7863,9 @@
     "POR|C|pa",
     "POR|PF|pa"
    ],
-   "jug": true
+   "jug": true,
+   "act": 11,
+   "res": "L"
   },
   {
    "f": "2026-12-21",
@@ -7878,7 +7882,9 @@
     "PHO|PF|ra",
     "PHO|SF|ra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 4,
+   "res": "L"
   },
   {
    "f": "2026-12-21",
@@ -7895,7 +7901,9 @@
     "CHO|SF|pra",
     "CHO|PF|pra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 35,
+   "res": "W"
   }
  ]
 }
