@@ -8005,16 +8005,32 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Shai Gilgeous-Alexander",
+   "k": "pts",
+   "m": 31.9,
+   "lo": 23.0,
+   "hi": 41.0,
+   "vs": "New Orleans Pelicans",
+   "ln": 31.5,
+   "od": "-120",
+   "pr": 0.52,
+   "nota": "Segunda noche seguida: este año 26, 30 y 31 (0/3). Unos 33 min. 32+ en 13/28 y 3/10 ultimos; sus tiros a punteria normal dan 30,0. A favor: NOP puntos a PG x1,15 (1.o) y DvP clasico 5.o; les metio 40 el 20-nov; partido igualado (NO -1,5). Sin Ajay Mitchell 2/4 y tira parecido: no es rol nuevo. EV -4,7 %; cuota minima +108. On/Off 43 % resta; formula 44 %. Critico 2/5, no pasa.",
+   "tab": [
+    "NOP|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Sidy Cissoko",
    "k": "pts",
-   "m": 7.2,
+   "m": 7.5,
    "lo": 2.0,
-   "hi": 12.0,
+   "hi": 13.0,
    "vs": "Boston Celtics",
    "ln": 5.5,
    "od": "-164",
-   "pr": 0.58,
-   "nota": "6+ en 15/29, pero 4/10 y 2/5 ultimos con 3,8 tiros. A favor: 9/10 contra los 10 equipos que mas triples de recibir y tirar permiten (Boston es 2.o). En contra: BOS puntos a SF x0,94 (26.o) y DvP clasico 29.o; Holiday volvio y le quita minutos (14 y 24); BOS -10,5. Morant dudoso. Unos 25 min. EV -6,6 %; cuota minima -116. On/Off 62 % suma; formula 58 %. La de 8+ a +117: 42 %, EV -8,9 %. Critico 3/5, no pasa.",
+   "pr": 0.6,
+   "nota": "Rehecho sin Morant ni Lillard. 6+ en 15/29, pero 4/10 y 2/5 ultimos con 3,8 tiros; sin Morant 9/15 (14 con Lillard). A favor: 9/10 contra los 10 equipos que mas triples de recibir y tirar permiten (Boston es 2.o). En contra: BOS puntos a SF x0,94 (26.o) y DvP clasico 29.o; BOS -10,5. Unos 26 min. EV -3,4 %; cuota minima -125. On/Off 64 % suma; formula 61 %. La de 8+ a +117: 44 %, EV -4,5 %. Critico 3/5, no pasa.",
    "tab": [
     "BOS|SF|pts"
    ]
