@@ -8022,6 +8022,22 @@
   {
    "f": "2026-12-23",
    "pl": "Fred VanVleet",
+   "k": "pra",
+   "m": 21.7,
+   "lo": 15.0,
+   "hi": 28.0,
+   "vs": "Philadelphia 76ers",
+   "ln": 20.5,
+   "od": "-124",
+   "pr": 0.56,
+   "nota": "Unos 30 min. Jabari Smith fuera: sin él en cancha sube en puntos (22,1 por 36 min frente a 12,9) pero baja en asistencias (4,6 frente a 8,0). 21+ en 11/24, 2/10 últimos y 9/14 con 30+ min. Potenciales: 8,0 R+A en 30 min. PHI PRA a PG x1,055 (7.º); DvP clásico 21.º. Smart en duda: si no juega, 59 %. EV +1,2 %; cuota mínima -108. Mejor la de 13+ puntos. Crítico 4/5, no pasa por EV.",
+   "tab": [
+    "PHI|PG|pra"
+   ]
+  },
+  {
+   "f": "2026-12-23",
+   "pl": "Fred VanVleet",
    "k": "pts",
    "m": 13.8,
    "lo": 8.0,
