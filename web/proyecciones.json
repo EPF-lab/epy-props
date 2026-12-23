@@ -8135,6 +8135,23 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Jaylen Brown",
+   "k": "pts",
+   "m": 23.5,
+   "lo": 16.0,
+   "hi": 31.0,
+   "vs": "Houston Rockets",
+   "ln": 22.5,
+   "od": "-132",
+   "pr": 0.55,
+   "nota": "Unos 34 min. LeBron y Embiid fuera. Volvió de los isquiotibiales el 17-dic y el 21 ya jugó 32 min (19 tiros, 25 puntos). 23+ en 7/18, 7/14 con 32+ min y 6/9 con 18+ tiros. Sin los dos, un solo partido: 16 en 38 min. HOU puntos a SF x1,02 (15.º); DvP clásico 16.º. EV −3,3 %; cuota mínima -104. No pasa por EV.",
+   "tab": [
+    "HOU|SF|pts",
+    "HOU|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Rudy Gobert",
    "k": "pra",
    "m": 23.8,
