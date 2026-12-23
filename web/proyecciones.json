@@ -7940,6 +7940,22 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Cam Spencer",
+   "k": "ast",
+   "m": 7.1,
+   "lo": 4.0,
+   "hi": 10.0,
+   "vs": "Toronto Raptors",
+   "ln": 6.5,
+   "od": "-103",
+   "pr": 0.55,
+   "nota": "9/12 sin Jerome (8,0 ast), pero 4/7 desde que volvio Pippen (6,9). Potenciales: 14,2 en los ultimos 5 frente a 10,8 en el año; conversion 48 % frente a 55 %. Unos 31 min frente a 32,8 de media de 5. TOR asistencias a SG x1,01 (17.o; ult. 8 x0,90), sin Barnes ni Poeltl y tras jugar ayer. Coward y Wells en duda. EV +8,4 %; cuota minima -103. Critico 4/5: falla por minutos; pasa la compuerta por muy poco.",
+   "tab": [
+    "TOR|SG|ast"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Cameron Boozer",
    "k": "reb",
    "m": 5.8,
