@@ -8248,6 +8248,23 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Stephon Castle",
+   "k": "ast",
+   "m": 8.4,
+   "lo": 5.0,
+   "hi": 12.0,
+   "vs": "Brooklyn Nets",
+   "ln": 7.5,
+   "od": "-132",
+   "pr": 0.58,
+   "nota": "Unos 31 min. Sin Fox 7/9 y 9,1 de media; con Harper en el equipo 4/5. Potenciales 15,4 en los últimos 5 frente a unas 12 en el año. En victorias por 15+ va 2/13 y SAS es favorito por 11,5. BRK asistencias a PG x0,96 (19.º), a SG x1,06 (12.º); DvP clásico 11.º y 10.º. EV +1,9 %; cuota mínima -116. No pasa por EV.",
+   "tab": [
+    "BRK|PG|ast",
+    "BRK|SG|ast"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Tari Eason",
    "k": "pts",
    "m": 13.0,
