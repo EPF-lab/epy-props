@@ -7907,6 +7907,22 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Ace Bailey",
+   "k": "pts",
+   "m": 14.0,
+   "lo": 7.0,
+   "hi": 21.0,
+   "vs": "New York Knicks",
+   "ln": 11.5,
+   "od": "-140",
+   "pr": 0.65,
+   "nota": "12+ en 21/30, 9/10 ultimos y 20/23 con 26 o mas minutos. Unos 30 min. Sin Peterson 3/3, pero tira lo mismo (11,7 frente a 12,0): no es rol nuevo por volumen. En contra: acierto muy caliente (TS 68,8 frente a 57,4; a punteria normal sus tiros dan 13,5) y NYK puntos a SF x0,91 (28.o), DvP clasico 26.o. NYK -6,5. EV +11,4 %; cuota minima -151. On/Off 73 % suma; formula 65 %. Critico 4/5: la compuerta la frena por puntos solos sin rol nuevo; decide el usuario.",
+   "tab": [
+    "NYK|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Amen Thompson",
    "k": "pts",
    "m": 17.9,
