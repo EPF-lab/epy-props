@@ -8168,6 +8168,23 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Jalen Suggs",
+   "k": "pts",
+   "m": 19.5,
+   "lo": 13.0,
+   "hi": 27.0,
+   "vs": "Charlotte Hornets",
+   "ln": 17.5,
+   "od": "-117",
+   "pr": 0.6,
+   "nota": "Franz y Paolo fuera: sin los dos 4/5 a 18+ (26, 11, 45, 21, 22), con 17 tiros frente a 9,4 antes. Con acierto normal, unos 19-20 puntos en 30 min. En contra: TS% L5 62 frente a 53 y solo 5 partidos de muestra; On/Off 47 % y fórmula 32 %. CHO puntos a SG x1,04 (13.º); DvP clásico 28.º. EV +11,3 %; cuota mínima -125. Crítico 5/5. Es la misma apuesta que su P+A: solo una de las dos.",
+   "tab": [
+    "CHO|SG|pts",
+    "CHO|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Jaylen Brown",
    "k": "pts",
    "m": 23.5,
