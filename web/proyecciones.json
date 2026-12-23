@@ -8228,6 +8228,23 @@
    "tab": [
     "BOS|SF|pts"
    ]
+  },
+  {
+   "f": "2026-12-23",
+   "pl": "Tari Eason",
+   "k": "pts",
+   "m": 13.0,
+   "lo": 8.0,
+   "hi": 18.0,
+   "vs": "Philadelphia 76ers",
+   "ln": 11.5,
+   "od": "-143",
+   "pr": 0.6,
+   "nota": "EN DUDA por el dedo gordo del pie. Unos 28 min si juega: Jabari Smith fuera y sería titular. 12+ en 13/29, 4/5 últimos y 6/7 con 28+ min. Sin Jabari en cancha 16,7 puntos por 36 min frente a 15,2, con los mismos tiros (12,8). TS% muy caliente (+10,4). PHI puntos a PF x1,08 (6.º); DvP clásico 16.º. EV +2,0 %; cuota mínima -125. Crítico 4/5, no pasa por EV.",
+   "tab": [
+    "PHI|PF|pts",
+    "PHI|SF|pts"
+   ]
   }
  ]
 }
