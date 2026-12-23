@@ -8169,6 +8169,24 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Matisse Thybulle",
+   "k": "pr",
+   "m": 7.3,
+   "sd": "U",
+   "lo": 3.0,
+   "hi": 13.0,
+   "vs": "Denver Nuggets",
+   "ln": 8.5,
+   "od": "-110",
+   "pr": 0.61,
+   "nota": "MENOS. Unos 22 min. Con Luka y Reaves se quedó en 8 o menos en 13/18 y en 11 de los últimos 13; con menos de 25 min 12/15. Rebotes por potenciales: 2,5. En contra: DEN puntos a SF x1,08 (7.º), P+R x1,03 (13.º) y DvP clásico 8.º; viene frío (3 de 12 tiros). On/Off 50 % y fórmula 51 % no ven valor. EV +16,5 % (alto: con cautela); cuota mínima -129. Crítico 5/5.",
+   "tab": [
+    "DEN|SF|pr",
+    "DEN|SG|pr"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Rudy Gobert",
    "k": "pra",
    "m": 23.8,
