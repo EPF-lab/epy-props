@@ -7904,6 +7904,88 @@
    "jug": true,
    "act": 35,
    "res": "W"
+  },
+  {
+   "f": "2026-12-23",
+   "pl": "Amen Thompson",
+   "k": "pts",
+   "m": 17.9,
+   "lo": 11.0,
+   "hi": 25.0,
+   "vs": "Philadelphia 76ers",
+   "ln": 17.5,
+   "od": "-113",
+   "pr": 0.52,
+   "nota": "Unos 32 min. Sin Jabari Smith por primera vez en el año. 18+ en 12/28 y 5/10 ultimos, con 11 tiros por partido. PHI (sin Embiid ni LeBron) puntos a SG x1,08 (4.o) y a SF x0,99 (18.o). A punteria normal sus tiros dan 16,6. EV -2,0 %; cuota minima +108. On/Off 35 % resta; formula 41 %. Critico 3/5, no pasa.",
+   "tab": [
+    "PHI|SG|pts",
+    "PHI|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-23",
+   "pl": "Donovan Mitchell",
+   "k": "ra",
+   "m": 10.1,
+   "lo": 6.0,
+   "hi": 14.0,
+   "vs": "Washington Wizards",
+   "ln": 9.5,
+   "od": "-148",
+   "pr": 0.53,
+   "nota": "Con ajustes de minutos (32). 10+ en 13/29 y 6/15 ultimos. WAS R+A a SG x1,18 (1.o). Potenciales: 10,0 asistencias y 7,6 rebotes por partido, estables; 2,06 veces la linea en los ultimos 5. En contra: cuota muy cara y CLE -7,5. EV -11,2 %; cuota minima +104. On/Off 40 % resta; formula 51 %. Critico 3/5, no pasa.",
+   "tab": [
+    "WAS|SG|ra"
+   ]
+  },
+  {
+   "f": "2026-12-23",
+   "pl": "Fred VanVleet",
+   "k": "pts",
+   "m": 13.7,
+   "lo": 8.0,
+   "hi": 20.0,
+   "vs": "Philadelphia 76ers",
+   "ln": 12.5,
+   "od": "-121",
+   "pr": 0.57,
+   "nota": "Unos 30 min. Sin Jabari Smith por primera vez: el dia que salio lesionado FVV tiro 20 veces y metio 22. 13+ en 12/24, 3/10 ultimos y 9/14 con 30+ min. PHI puntos a PG x1,06 (9.o); DvP clasico 23.o. TS% frio (-5,5). EV +4,1 %, no llega al 8 %; cuota minima -112. On/Off 70 % suma; formula 59 % (64 % si no juega Smart). Critico 4/5, no pasa por EV.",
+   "tab": [
+    "PHI|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-23",
+   "pl": "Jaden McDaniels",
+   "k": "pts",
+   "m": 17.2,
+   "lo": 11.0,
+   "hi": 23.0,
+   "vs": "Milwaukee Bucks",
+   "ln": 16.5,
+   "od": "-120",
+   "pr": 0.54,
+   "nota": "Con ajustes de minutos (32). 17+ en 14/29 y 3/10 ultimos. MIL puntos a PF x1,11 (3.o; 8/8 sin Turner ni Jaquez) y a SF x1,18 (1.o). En contra: a punteria normal sus tiros dan 16,3; MIN -10,5 y en victorias por 13+ lleva 3/9. EV -1,0 %; cuota minima +100. On/Off 48 % resta; formula 52 %. Critico 2/5, no pasa.",
+   "tab": [
+    "MIL|PF|pts",
+    "MIL|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-23",
+   "pl": "Rudy Gobert",
+   "k": "pra",
+   "m": 23.8,
+   "lo": 16.0,
+   "hi": 31.0,
+   "vs": "Milwaukee Bucks",
+   "ln": 24.5,
+   "od": "-117",
+   "pr": 0.47,
+   "nota": "Con ajustes de minutos (30-31). 25+ en 9/28 y 5/10 ultimos; sin Beringer 3/5. MIL PRA a C x1,18 (1.o) y x1,14 sin Turner. En contra: MIN -10,5 (en victorias por 13+ lleva 3/9) y conversion de asistencias inflada. EV -12,8 %; cuota minima +130. On/Off 35 % resta; formula 43 %. Critico 3/5, no pasa.",
+   "tab": [
+    "MIL|C|pra"
+   ]
   }
  ]
 }
