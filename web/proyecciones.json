@@ -7972,6 +7972,23 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "DeMar DeRozan",
+   "k": "ra",
+   "m": 3.9,
+   "lo": 2.0,
+   "hi": 6.0,
+   "vs": "Los Angeles Lakers",
+   "ln": 3.5,
+   "od": "+110",
+   "pr": 0.51,
+   "nota": "4+ en 19/25 y 5/5 ultimos, pero tras el traspaso de Gordon (llegaron Hachimura, Jones y Dunn) jugo 13 y 17 min; con menos de 20 min va 4/7. Unos 17 min frente a 18,8 de media de 5. Oportunidades de rebote suben; asistencias potenciales estables. LAL R+A a SF x1,00 (14.o; ult. 8 x0,71). El 19-dic les hizo 5 en 13 min. EV +7,1 %; cuota minima +112. No pasa: cuota positiva y minutos en duda.",
+   "tab": [
+    "LAL|SF|ra",
+    "LAL|SG|ra"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Devin Booker",
    "k": "pts",
    "m": 30.5,
