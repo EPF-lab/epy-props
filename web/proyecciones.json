@@ -7940,6 +7940,22 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Cameron Boozer",
+   "k": "reb",
+   "m": 5.8,
+   "lo": 3.0,
+   "hi": 9.0,
+   "vs": "Toronto Raptors",
+   "ln": 5.5,
+   "od": "-160",
+   "pr": 0.51,
+   "nota": "17/17 en el año, pero vuelve de lesion con limite de minutos: 20 saliendo de la banca el 21-dic. Unos 22 min frente a 26,6 de media de 5. Ese dia tomo 6 de 6 oportunidades; 10,4 por partido en los ultimos 5 frente a 13,7 en el año. TOR rebotes a PF x0,83 (28.o; ult. 8 x0,50), aunque sin Barnes ni Poeltl hay poca muestra. EV -17,1 %; cuota minima +120. Critico: no pasa (rebotes piden 12 % y baja 4 o mas minutos).",
+   "tab": [
+    "TOR|PF|reb"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Devin Booker",
    "k": "pts",
    "m": 30.2,
