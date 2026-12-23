@@ -8021,6 +8021,23 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Devin Vassell",
+   "k": "pts",
+   "m": 12.7,
+   "lo": 7.0,
+   "hi": 19.0,
+   "vs": "Brooklyn Nets",
+   "ln": 10.5,
+   "od": "-143",
+   "pr": 0.64,
+   "nota": "Unos 30 min: vuelve de molestias en la cadera y SAS es favorito por 11,5. Fox fuera: sin él 6/8, 13,8 de media y 12,1 tiros frente a 9,3; la temporada pasada 9/10. 11+ en 18/29 y 8/10 últimos; con 10+ tiros 14/16. BRK puntos a SG x1,08 (2.º); DvP clásico 15.º. EV +8,8 %; cuota mínima -145. Crítico 4/5: fallan los minutos.",
+   "tab": [
+    "BRK|SG|pts",
+    "BRK|SF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Donovan Mitchell",
    "k": "ra",
    "m": 10.1,
