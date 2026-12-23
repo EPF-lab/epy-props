@@ -8102,6 +8102,22 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Ryan Kalkbrenner",
+   "k": "pr",
+   "m": 14.8,
+   "lo": 10.0,
+   "hi": 20.0,
+   "vs": "Orlando Magic",
+   "ln": 13.5,
+   "od": "-130",
+   "pr": 0.59,
+   "nota": "Diabaté fuera (conmoción), se espera titular. Sin él en dos temporadas 6/10 (media 15,1 en 26 min): con 25+ min 5/6, con menos 1/4 (15, 21, 24 y 24 min). ORL P+R a C x0,96 (23.º), DvP clásico 26.º. TS% caliente (80 frente a 74). EV +4,4 %: no llega al 8 %. Cuota mínima -120.",
+   "tab": [
+    "ORL|C|pr"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Shai Gilgeous-Alexander",
    "k": "pts",
    "m": 31.9,
