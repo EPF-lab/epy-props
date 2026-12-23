@@ -8086,6 +8086,22 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Rui Hachimura",
+   "k": "pts",
+   "m": 13.5,
+   "lo": 7.0,
+   "hi": 20.0,
+   "vs": "Los Angeles Lakers",
+   "ln": 12.5,
+   "od": "-120",
+   "pr": 0.57,
+   "nota": "13+ en 16/24 y 7/10 ultimos. Con 11 o mas tiros 13/16; con 10 o menos 3/8. En Denver: 9 (4/10 en 33 min, contra LAL) y 23 (8/13 en 22 min, paliza de 48). Titular por Gordon. Unos 29 min. En contra: acierto caliente (TS 61,7 frente a 56,9; a punteria normal sus ultimos tiros dan 12,8) y LAL puntos a PF x0,95 (26.o), DvP clasico 18.o. EV +4,5 %; cuota minima -112. On/Off 63 % suma (56 min de muestra); formula 49 %. Critico 3/5, no pasa.",
+   "tab": [
+    "LAL|PF|pts"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Shai Gilgeous-Alexander",
    "k": "pts",
    "m": 31.9,
