@@ -8262,6 +8262,22 @@
     "PHI|PF|pts",
     "PHI|SF|pts"
    ]
+  },
+  {
+   "f": "2026-12-23",
+   "pl": "Zaccharie Risacher",
+   "k": "pts",
+   "m": 12.0,
+   "lo": 7.0,
+   "hi": 18.0,
+   "vs": "Sacramento Kings",
+   "ln": 11.5,
+   "od": "-102",
+   "pr": 0.53,
+   "nota": "Unos 26-27 min, segunda noche seguida. Titular con Irving y P.J. Washington fuera: 5/5 y 15,6 de media, pero TS% 73,5 frente a 56,7; a puntería normal, 12,0. 12+ en 11/28 en el año. SAC puntos a SF x1,11 (4.º) y DvP clásico 10.º, pero sin Keegan Murray x0,98 (5/13). EV +5,0 %; cuota mínima +104. No pasa por EV.",
+   "tab": [
+    "SAC|SF|pts"
+   ]
   }
  ]
 }
