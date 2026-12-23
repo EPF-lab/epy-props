@@ -8005,6 +8005,22 @@
   },
   {
    "f": "2026-12-23",
+   "pl": "Derrick Jones Jr.",
+   "k": "pra",
+   "m": 12.1,
+   "lo": 7.0,
+   "hi": 18.0,
+   "vs": "Los Angeles Lakers",
+   "ln": 10.5,
+   "pr": 0.59,
+   "nota": "Sin cuota confirmada: vale a -120 o mejor. Recién traspasado a Denver: 21 y 18 min en sus dos partidos (16 y 20 PRA), frente a 28 con los Clippers. 24/26 en el año y 10/10 últimos, pero con 15 a 24 min en dos temporadas 36/64. LAL PRA a SF x1,04 (9.º) y a PF x0,89 (29.º). Potenciales: 3,8 rebotes y 0,9 asistencias. Brazile fuera. Crítico 4/5: fallan los minutos.",
+   "tab": [
+    "LAL|SF|pra",
+    "LAL|PF|pra"
+   ]
+  },
+  {
+   "f": "2026-12-23",
    "pl": "Devin Booker",
    "k": "pts",
    "m": 30.5,
