@@ -8419,6 +8419,23 @@
    ],
    "act": 14,
    "res": "W"
+  },
+  {
+   "f": "2026-12-25",
+   "pl": "Derrick Jones Jr.",
+   "k": "pra",
+   "m": 13.2,
+   "lo": 8.0,
+   "hi": 19.0,
+   "vs": "Golden State Warriors",
+   "ln": 11.5,
+   "od": "-130",
+   "pr": 0.6,
+   "nota": "Unos 22 min; en Denver lleva 21, 18 y 23 con 16, 20 y 17 PRA. 23/27 en el año y 9/10 últimos, pero 15/25 con 18 a 25 min en dos temporadas. GSW PRA a SF x1,15 (1.º) y a PF x1,05; DvP clásico SF 16.º en puntos y 18.º en rebotes. TS% muy caliente (75,6 frente a 65,6). Brazile fuera: si vuelve, resta minutos. EV +6,2 %; cuota mínima -125. Crítico 4/5, no pasa por EV.",
+   "tab": [
+    "GSW|SF|pra",
+    "GSW|PF|pra"
+   ]
   }
  ]
 }
