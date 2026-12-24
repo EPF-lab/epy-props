@@ -8436,6 +8436,23 @@
     "GSW|SF|pra",
     "GSW|PF|pra"
    ]
+  },
+  {
+   "f": "2026-12-25",
+   "pl": "LeBron James",
+   "k": "pra",
+   "m": 32.6,
+   "lo": 24.0,
+   "hi": 41.0,
+   "vs": "Los Angeles Lakers",
+   "ln": 31.5,
+   "od": "-125",
+   "pr": 0.54,
+   "nota": "Pendiente de la espalda: descansó el 23 y falta el parte del viernes. Sin Embiid 4/5 (25, 33, 32, 47 y 35); 12/23 en el año, 2/5 últimos, 10/15 con 33+ min. Unos 34 min. LAL PRA a SF x1,06 (9.º) y a PF x0,89 (29.º); DvP clásico SF 6.º en puntos y 27.º en rebotes. Potenciales estables: 11,8 asistencias y 10,0 rebotes. EV -2,8 %; cuota mínima +100. Crítico 4/5, no pasa por EV.",
+   "tab": [
+    "LAL|SF|pra",
+    "LAL|PF|pra"
+   ]
   }
  ]
 }
