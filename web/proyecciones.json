@@ -7919,7 +7919,9 @@
    "nota": "12+ en 21/30, 9/10 ultimos y 20/23 con 26 o mas minutos. Unos 30 min. Sin Peterson 3/3, pero tira lo mismo (11,7 frente a 12,0): no es rol nuevo por volumen. En contra: acierto muy caliente (TS 68,8 frente a 57,4; a punteria normal sus tiros dan 13,5) y NYK puntos a SF x0,91 (28.o), DvP clasico 26.o. NYK -6,5. EV +11,4 %; cuota minima -151. On/Off 73 % suma; formula 65 %. Critico 4/5: la compuerta la frena por puntos solos sin rol nuevo; decide el usuario.",
    "tab": [
     "NYK|SF|pts"
-   ]
+   ],
+   "act": 22,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -7936,7 +7938,9 @@
    "tab": [
     "PHI|SG|pts",
     "PHI|SF|pts"
-   ]
+   ],
+   "act": 20,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -7952,7 +7956,9 @@
    "nota": "9/12 sin Jerome (8,0 ast), pero 4/7 desde que volvio Pippen (6,9). Potenciales: 14,2 en los ultimos 5 frente a 10,8 en el año; conversion 48 % frente a 55 %. Unos 31 min frente a 32,8 de media de 5. TOR asistencias a SG x1,01 (17.o; ult. 8 x0,90), sin Barnes ni Poeltl y tras jugar ayer. Coward y Wells en duda. EV +8,4 %; cuota minima -103. Critico 4/5: falla por minutos; pasa la compuerta por muy poco.",
    "tab": [
     "TOR|SG|ast"
-   ]
+   ],
+   "act": 11,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -7968,7 +7974,9 @@
    "nota": "17/17 en el año, pero vuelve de lesion con limite de minutos: 20 saliendo de la banca el 21-dic. Unos 22 min frente a 26,6 de media de 5. Ese dia tomo 6 de 6 oportunidades; 10,4 por partido en los ultimos 5 frente a 13,7 en el año. TOR rebotes a PF x0,83 (28.o; ult. 8 x0,50), aunque sin Barnes ni Poeltl hay poca muestra. EV -17,1 %; cuota minima +120. Critico: no pasa (rebotes piden 12 % y baja 4 o mas minutos).",
    "tab": [
     "TOR|PF|reb"
-   ]
+   ],
+   "act": 5,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -7984,7 +7992,9 @@
    "nota": "Unos 34 min. 9+ en 18/28 y 7/10 últimos; 8+ en 21/28. Potenciales 16,1 en los últimos 10 (14,8 antes): proyectan 8,9 en 34 min. CHI asistencias a PG x1,10 (5.º); DvP clásico 1.º; este mes les hizo 14 y 9. En victorias por 14+ va 2/6 y MIA es favorito por 8,5. EV +10,2 %, pero la cuota es positiva: no pasa la compuerta. 8+ a -173: 66 %, EV +4,1 %.",
    "tab": [
     "CHI|PG|ast"
-   ]
+   ],
+   "act": 9,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -8001,7 +8011,9 @@
    "tab": [
     "LAL|SF|ra",
     "LAL|SG|ra"
-   ]
+   ],
+   "act": 2,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8017,7 +8029,9 @@
    "tab": [
     "LAL|SF|pra",
     "LAL|PF|pra"
-   ]
+   ],
+   "act": 17,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -8033,7 +8047,9 @@
    "nota": "Depende de Gillespie, en duda: 57 % si no juega (EV +9,3 %) y 50 % si juega (EV -4,1 %). Brooks fuera, confirmado. Con Murray y sin Brooks 3/3 (34, 35 y 40) con 26 tiros. 30+ en 13/29 y 5/5 últimos. TS% normal. IND puntos a SG x0,96 (27.º; últ. 8 x0,77); DvP clásico 13.º. Unos 36 min. EV +5,5 % con la duda; cuota mínima -112 si se confirma la baja. Crítico 4/5: no pasa hasta confirmar a Gillespie.",
    "tab": [
     "IND|SG|pts"
-   ]
+   ],
+   "act": 26,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8050,7 +8066,9 @@
    "tab": [
     "BRK|SG|pts",
     "BRK|SF|pts"
-   ]
+   ],
+   "act": 5,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8066,7 +8084,9 @@
    "nota": "Con ajustes de minutos (32). 10+ en 13/29 y 6/15 ultimos. WAS R+A a SG x1,18 (1.o). Potenciales: 10,0 asistencias y 7,6 rebotes por partido, estables; 2,06 veces la linea en los ultimos 5. En contra: cuota muy cara y CLE -7,5. EV -11,2 %; cuota minima +104. On/Off 40 % resta; formula 51 %. Critico 3/5, no pasa.",
    "tab": [
     "WAS|SG|ra"
-   ]
+   ],
+   "act": 8,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8082,7 +8102,9 @@
    "nota": "Unos 30 min. Jabari Smith fuera: sin él en cancha sube en puntos (22,1 por 36 min frente a 12,9) pero baja en asistencias (4,6 frente a 8,0). 21+ en 11/24, 2/10 últimos y 9/14 con 30+ min. Potenciales: 8,0 R+A en 30 min. PHI PRA a PG x1,055 (7.º); DvP clásico 21.º. Smart en duda: si no juega, 59 %. EV +1,2 %; cuota mínima -108. Mejor la de 13+ puntos. Crítico 4/5, no pasa por EV.",
    "tab": [
     "PHI|PG|pra"
-   ]
+   ],
+   "act": 7,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8098,7 +8120,9 @@
    "nota": "Unos 30 min. Jabari Smith fuera por primera vez: sin él en cancha 22,1 puntos por 36 min frente a 12,9 (197 min). 13+ en 12/24, 3/10 últimos y 9/14 con 30+ min. 34 % de sus jugadas son bloqueo y continuación y PHI es la 6.ª que más concede ahí. PHI puntos a PG x1,06 (9.º); DvP clásico 23.º. Smart en duda: si no juega, 61 %. EV +4,4 %; cuota mínima -116 (-129 sin Smart). Crítico 4/5, no pasa por EV.",
    "tab": [
     "PHI|PG|pts"
-   ]
+   ],
+   "act": 2,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8114,7 +8138,9 @@
    "nota": "Rol nuevo sin Ajay Mitchell: 4/4 en 10+, 17,5 puntos y 10,2 tiros (6,0 con Mitchell). En el año 11/27; 4/5 ultimos. NOP puntos a C x1,04 (13.o), DvP clasico 5.o; en 10 partidos es quien mas tiros en zona restringida y rebotes ofensivos permite. En contra: segunda noche seguida (unos 29 min frente a 30,6) y acierto muy caliente (TS 72,9 frente a 58,4). EV +8,8 %; cuota minima -112. On/Off 59 %; formula 53 %. Critico 4/5: pasa la compuerta, no el critico (minutos). La de 8+ a -239: 70 %, sin valor. Mas de 8,5 a -125: 64 %, EV +14,7 %.",
    "tab": [
     "NOP|C|pts"
-   ]
+   ],
+   "act": 13,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -8130,7 +8156,9 @@
    "nota": "EN DUDA por el tobillo izquierdo. 14+ en 11/24 y 6/10 últimos; con 28+ min 8/10, con menos 3/14. Proyecto 26 min por el tobillo. PHO puntos a C x1,17 (3.º), DvP clásico 16.º. Puntos solos sin rol nuevo. EV +1,0 %. Cuota mínima +100. Crítico 2/5: no pasa.",
    "tab": [
     "PHO|C|pts"
-   ]
+   ],
+   "act": 13,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8147,7 +8175,9 @@
    "tab": [
     "MIL|PF|pts",
     "MIL|SF|pts"
-   ]
+   ],
+   "act": 9,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8164,7 +8194,9 @@
    "tab": [
     "CHO|SG|pa",
     "CHO|PG|pa"
-   ]
+   ],
+   "act": 24,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -8181,7 +8213,9 @@
    "tab": [
     "CHO|SG|pts",
     "CHO|PG|pts"
-   ]
+   ],
+   "act": 15,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8198,7 +8232,9 @@
    "tab": [
     "HOU|SF|pts",
     "HOU|SG|pts"
-   ]
+   ],
+   "act": 20,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8216,7 +8252,9 @@
    "tab": [
     "DEN|SF|pr",
     "DEN|SG|pr"
-   ]
+   ],
+   "act": 4,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -8232,7 +8270,9 @@
    "nota": "Con ajustes de minutos (30-31). 25+ en 9/28 y 5/10 ultimos; sin Beringer 3/5. MIL PRA a C x1,18 (1.o) y x1,14 sin Turner. En contra: MIN -10,5 (en victorias por 13+ lleva 3/9) y conversion de asistencias inflada. EV -12,8 %; cuota minima +130. On/Off 35 % resta; formula 43 %. Critico 3/5, no pasa.",
    "tab": [
     "MIL|C|pra"
-   ]
+   ],
+   "act": 44,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -8248,7 +8288,9 @@
    "nota": "13+ en 16/24 y 7/10 ultimos. Con 11 o mas tiros 13/16; con 10 o menos 3/8. En Denver: 9 (4/10 en 33 min, contra LAL) y 23 (8/13 en 22 min, paliza de 48). Titular por Gordon. Unos 29 min. En contra: acierto caliente (TS 61,7 frente a 56,9; a punteria normal sus ultimos tiros dan 12,8) y LAL puntos a PF x0,95 (26.o), DvP clasico 18.o. EV +4,5 %; cuota minima -112. On/Off 63 % suma (56 min de muestra); formula 49 %. Critico 3/5, no pasa.",
    "tab": [
     "LAL|PF|pts"
-   ]
+   ],
+   "act": 12,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8264,7 +8306,9 @@
    "nota": "Diabaté fuera (conmoción), se espera titular. Sin él en dos temporadas 6/10 (media 15,1 en 26 min): con 25+ min 5/6, con menos 1/4 (15, 21, 24 y 24 min). ORL P+R a C x0,96 (23.º), DvP clásico 26.º. TS% caliente (80 frente a 74). EV +4,4 %: no llega al 8 %. Cuota mínima -120.",
    "tab": [
     "ORL|C|pr"
-   ]
+   ],
+   "act": 16,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -8280,7 +8324,9 @@
    "nota": "Diabaté fuera (conmoción), se espera titular. Sin él en dos temporadas 6/10 (media 16,8): los mismos partidos que el 14+ P+R. En 96 partidos las dos líneas solo dieron distinto una vez. ORL PRA a C x0,96 (23.º). EV +2,1 %: no llega al 8 %. Cuota mínima -120. Peor precio que el P+R a -130.",
    "tab": [
     "ORL|C|pra"
-   ]
+   ],
+   "act": 22,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -8296,7 +8342,9 @@
    "nota": "Segunda noche seguida: este año 26, 30 y 31 (0/3). Unos 33 min. 32+ en 13/28 y 3/10 ultimos; sus tiros a punteria normal dan 30,0. A favor: NOP puntos a PG x1,15 (1.o) y DvP clasico 5.o; les metio 40 el 20-nov; partido igualado (NO -1,5). Sin Ajay Mitchell 2/4 y tira parecido: no es rol nuevo. EV -4,7 %; cuota minima +108. On/Off 43 % resta; formula 44 %. Critico 2/5, no pasa.",
    "tab": [
     "NOP|PG|pts"
-   ]
+   ],
+   "act": 20,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8312,7 +8360,9 @@
    "nota": "Rehecho sin Morant ni Lillard. 6+ en 15/29, pero 4/10 y 2/5 ultimos con 3,8 tiros; sin Morant 9/15 (14 con Lillard). A favor: 9/10 contra los 10 equipos que mas triples de recibir y tirar permiten (Boston es 2.o). En contra: BOS puntos a SF x0,94 (26.o) y DvP clasico 29.o; BOS -10,5. Unos 26 min. EV -3,4 %; cuota minima -125. On/Off 64 % suma; formula 61 %. La de 8+ a +117: 44 %, EV -4,5 %. Critico 3/5, no pasa.",
    "tab": [
     "BOS|SF|pts"
-   ]
+   ],
+   "act": 11,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -8329,7 +8379,9 @@
    "tab": [
     "BRK|PG|ast",
     "BRK|SG|ast"
-   ]
+   ],
+   "act": 7,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8346,7 +8398,9 @@
    "tab": [
     "PHI|PF|pts",
     "PHI|SF|pts"
-   ]
+   ],
+   "act": 12,
+   "res": "W"
   },
   {
    "f": "2026-12-23",
@@ -8362,7 +8416,9 @@
    "nota": "Unos 26-27 min, segunda noche seguida. Titular con Irving y P.J. Washington fuera: 5/5 y 15,6 de media, pero TS% 73,5 frente a 56,7; a puntería normal, 12,0. 12+ en 11/28 en el año. SAC puntos a SF x1,11 (4.º) y DvP clásico 10.º, pero sin Keegan Murray x0,98 (5/13). EV +5,0 %; cuota mínima +104. No pasa por EV.",
    "tab": [
     "SAC|SF|pts"
-   ]
+   ],
+   "act": 14,
+   "res": "W"
   }
  ]
 }
