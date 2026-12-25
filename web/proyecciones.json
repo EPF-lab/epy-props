@@ -8439,6 +8439,23 @@
   },
   {
    "f": "2026-12-25",
+   "pl": "Jared McCain",
+   "k": "pts",
+   "m": 17.5,
+   "lo": 10.0,
+   "hi": 25.0,
+   "vs": "Minnesota Timberwolves",
+   "ln": 14.5,
+   "od": "-150",
+   "pr": 0.66,
+   "nota": "PASA la compuerta: EV +10,0 % y crítico 5/5; cuota mínima -157. Avisos: EV de 8 a 12 % en puntos (en prueba) y TS% caliente, 69,8 frente a 57,0. On/Off 64 %, coincide; fórmula 55 %. Rol nuevo: Ajay Mitchell, fuera toda la temporada; sin él 4/5, 19,0 de media, 31,4 min y 14,0 tiros. En el año 18/30, 9/10 y 5/5 últimos; con 29-34 min 15/19. Unos 31-32 min. MIN puntos a SG x1,03 (15.º) y a PG x0,99 (18.º); sin Edwards, a SG x1,06. El 25-nov contra MIN hizo 9 en 28 min.",
+   "tab": [
+    "MIN|SG|pts",
+    "MIN|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-25",
    "pl": "Jayson Tatum",
    "k": "pts",
    "m": 28.2,
