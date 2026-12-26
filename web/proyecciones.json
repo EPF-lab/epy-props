@@ -7907,6 +7907,25 @@
   },
   {
    "f": "2026-12-22",
+   "pl": "Duncan Robinson",
+   "k": "tpm",
+   "m": 3.4,
+   "lo": 1.0,
+   "hi": 6.0,
+   "vs": "Oklahoma City Thunder",
+   "ln": 2.5,
+   "od": "-164",
+   "pr": 0.64,
+   "nota": "ANÁLISIS HECHO EL 26-DIC, YA CON EL RESULTADO, solo con datos hasta el 21-dic; la jugada se publicó en X el 22-dic sin análisis. 14/21 en el año, 3,3 de 8,4 intentos; sin Cade 5/9 y 2,4. OKC a SF: metidos x1,46 e intentos x1,22 (1.º). ~31 min. 64 %, EV +3 % a -164 (no llega al 8 %); mínima -145.",
+   "tab": [
+    "OKC|SF|tpm",
+    "OKC|SF|3pa",
+    "OKC|SG|tpm",
+    "OKC|SG|3pa"
+   ]
+  },
+  {
+   "f": "2026-12-22",
    "pl": "RJ Barrett",
    "k": "ra",
    "m": 12.6,
