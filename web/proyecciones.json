@@ -8659,6 +8659,23 @@
   },
   {
    "f": "2026-12-26",
+   "pl": "Alex Sarr",
+   "k": "pts",
+   "m": 14.3,
+   "vs": "Portland Trail Blazers",
+   "ln": 12.5,
+   "od": "-125",
+   "pr": 0.61,
+   "nota": "Anthony Davis OUT confirmado (espalda); sin AD: 3/5 (12.8 pts, med 13, 29.4m, 11.4 FGA vs 8.1 normal); POR #2/30 vs C PTS (x1.20, 2a mitad x1.26, L8 x1.19), 8/11 pivots similares 13+ pts en dic; TS% L5 -4.8% frio; en contra: 9/30 temp, 1/5 L5, pocos tiros libres y solo 9 pts (3/8) vs CLE sin AD",
+   "de": "gemini",
+   "tab": [
+    "POR|C|pts",
+    "POR|PF|pts"
+   ],
+   "jug": true
+  },
+  {
+   "f": "2026-12-26",
    "pl": "Saddiq Bey",
    "k": "tpm",
    "m": 2.1,
