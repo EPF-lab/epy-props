@@ -8542,6 +8542,21 @@
   },
   {
    "f": "2026-12-25",
+   "pl": "Quentin Grimes",
+   "k": "pts",
+   "m": 19.9,
+   "vs": "Philadelphia 76ers",
+   "ln": 17.5,
+   "od": "-120",
+   "pr": 0.63,
+   "nota": "NO PUBLICADA ANTES DEL PARTIDO: la jugó el usuario y se añadió el 26-dic, ya con el resultado; la publicada fue PRA +25,5. Luka Doncic OUT: Grimes 4/5 sin Luka (3/3 en dic: 24, 19, 25; media 20.6, med 23 en 37.2m con 14.2 FGA y 7.4 FTA); PHI #3 PTS a SG (2aM x1.18, L8 x1.20) sin Embiid; en contra: muestra corta sin Luka (n=5) y linea ya ajustada +5 pts",
+   "de": "gemini",
+   "tab": [
+    "PHI|SG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-25",
    "pl": "Stephon Castle",
    "k": "ast",
    "m": 8.2,
