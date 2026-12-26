@@ -7906,6 +7906,23 @@
    "res": "W"
   },
   {
+   "f": "2026-12-22",
+   "pl": "RJ Barrett",
+   "k": "ra",
+   "m": 12.6,
+   "vs": "Washington Wizards",
+   "ln": 10.5,
+   "od": "-147",
+   "pr": 0.66,
+   "nota": "5/6 sin Barnes (media 13.0, 36m: 14 vs GSW y 13 vs HOU ultimos 2), 9/19 temp; 20.5 op R+A L5 (12.5 Reb Ch al 46% frio + 8.0 Pot AST al 53.8%); Barnes/Kawhi/TJD OUT y Poeltl DTD; WAS #1 vs SG en R+A (x1.18, L8 x1.20) y #3 en REB (L8 x1.41); en contra: cuota -147 exige 59.5%, clasificado como SF donde WAS L8 x0.77",
+   "de": "gemini",
+   "tab": [
+    "WAS|SF|ra",
+    "WAS|SG|ra"
+   ],
+   "jug": true
+  },
+  {
    "f": "2026-12-23",
    "pl": "Ace Bailey",
    "k": "pts",
