@@ -8656,6 +8656,25 @@
    "jug": true,
    "act": 7,
    "res": "L"
+  },
+  {
+   "f": "2026-12-26",
+   "pl": "Saddiq Bey",
+   "k": "tpm",
+   "m": 2.1,
+   "vs": "Brooklyn Nets",
+   "ln": 1.5,
+   "od": "-110",
+   "pr": 0.59,
+   "nota": "21/32 temp (65.6%), 7/10 L10, 4/5 L5, 2/2 vs BRK (3/8 y 3/8), 21/30 con 21+ min; BRK #4 PF 3PM (L8 x1.26) y Mathurin OUT; en contra: 6/13 fuera y rotacion variable de NOP (puede quedar en 16-17m)",
+   "de": "gemini",
+   "tab": [
+    "BRK|SF|tpm",
+    "BRK|SF|3pa",
+    "BRK|PF|tpm",
+    "BRK|PF|3pa"
+   ],
+   "jug": true
   }
  ]
 }
