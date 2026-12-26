@@ -7923,7 +7923,9 @@
     "OKC|SG|tpm",
     "OKC|SG|3pa"
    ],
-   "jug": true
+   "jug": true,
+   "act": 5,
+   "res": "W"
   },
   {
    "f": "2026-12-22",
@@ -7940,7 +7942,9 @@
     "WAS|SF|ra",
     "WAS|SG|ra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 8,
+   "res": "L"
   },
   {
    "f": "2026-12-22",
@@ -7957,7 +7961,9 @@
     "GSW|PF|pra",
     "GSW|C|pra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 12,
+   "res": "L"
   },
   {
    "f": "2026-12-23",
@@ -8493,7 +8499,9 @@
     "GSW|SF|pr",
     "GSW|PF|pr"
    ],
-   "jug": true
+   "jug": true,
+   "act": 18,
+   "res": "W"
   },
   {
    "f": "2026-12-25",
@@ -8510,7 +8518,9 @@
    "tab": [
     "GSW|SF|pra",
     "GSW|PF|pra"
-   ]
+   ],
+   "act": 18,
+   "res": "W"
   },
   {
    "f": "2026-12-25",
@@ -8528,7 +8538,9 @@
     "MIN|SG|pts",
     "MIN|PG|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 31,
+   "res": "W"
   },
   {
    "f": "2026-12-25",
@@ -8545,7 +8557,9 @@
    "tab": [
     "MIA|SF|pts",
     "MIA|PF|pts"
-   ]
+   ],
+   "act": 30,
+   "res": "W"
   },
   {
    "f": "2026-12-25",
@@ -8564,7 +8578,9 @@
     "MIA|SF|3pa",
     "MIA|PF|tpm",
     "MIA|PF|3pa"
-   ]
+   ],
+   "act": 5,
+   "res": "W"
   },
   {
    "f": "2026-12-25",
@@ -8581,7 +8597,9 @@
    "tab": [
     "LAL|SF|pra",
     "LAL|PF|pra"
-   ]
+   ],
+   "act": 42,
+   "res": "W"
   },
   {
    "f": "2026-12-25",
@@ -8597,7 +8615,9 @@
    "nota": "Linea 25.5 (antes 26.5). Sin Luka 4/5 y 28.8 de media (31 17 29 32 35) con 37 min y 14.2 tiros; con Luka 3/23 y 16.2. PHI concede PRA a SG x1.08 (2.o), rebotes x1.20 (2.o). Rol nuevo por la baja de Luka; Embiid fuera. Unos 37 min. 62 %, EV +14 % a -120, minima -135. Muestra de 5 partidos.",
    "tab": [
     "PHI|SG|pra"
-   ]
+   ],
+   "act": 25,
+   "res": "L"
   },
   {
    "f": "2026-12-25",
@@ -8613,7 +8633,9 @@
    "tab": [
     "PHI|SG|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 18,
+   "res": "W"
   },
   {
    "f": "2026-12-25",
@@ -8631,7 +8653,9 @@
     "NYK|PG|ast",
     "NYK|SG|ast"
    ],
-   "jug": true
+   "jug": true,
+   "act": 7,
+   "res": "L"
   }
  ]
 }
