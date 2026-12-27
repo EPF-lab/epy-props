@@ -8699,6 +8699,23 @@
   },
   {
    "f": "2026-12-27",
+   "pl": "Tari Eason",
+   "k": "pts",
+   "m": 11.3,
+   "vs": "Oklahoma City Thunder",
+   "ln": 9.5,
+   "od": "-110",
+   "pr": 0.62,
+   "nota": "19/30 temp (63.3%, med 11), 8/10 L10, 5/5 L5 (14.2 pts), 13/16 con 24+m, 9/10 L10 con Rockets completo y 23+m (13.4 pts en 26m); en palizas HOU +15+: 8/12 (7/7 ultimas 7 palizas +23 a +42, media 14.9 pts en 25m); OKC #4/30 vs SF PTS (x1.12, 2a x1.20) con 9 bajas; 7/7 aleros tiradores de rol 23+m vs OKC (+25.4% sobre proy); en contra: TS% L5 caliente (+9.5%), regresa Jabari Smith (Probable) y <24m baja a 6/14",
+   "de": "gemini",
+   "tab": [
+    "OKC|PF|pts",
+    "OKC|SF|pts"
+   ],
+   "jug": true
+  },
+  {
+   "f": "2026-12-27",
    "pl": "Tobias Harris",
    "k": "pra",
    "m": 20.9,
