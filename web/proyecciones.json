@@ -8700,6 +8700,22 @@
   {
    "f": "2026-12-27",
    "pl": "Tobias Harris",
+   "k": "pra",
+   "m": 20.9,
+   "lo": 18.5,
+   "hi": 23.0,
+   "vs": "Atlanta Hawks",
+   "ln": 19.5,
+   "od": "-105",
+   "pr": 0.56,
+   "nota": "SOLO si Wembanyama no juega. 24.5 min: ~12 pts y 8.8 R+A. Con SAS 2/6 con 20+; sin Wembanyama 21 en 26 min. El año pasado con 18-27 min 11/27. ATL PRA a PF x1.01 (17.º), pts x0.99 (21.º). EV +9.3%, cuota minima -107. Peor que su R+A 7.5 -110 (60%, +14.5%): solo una por noche, mejor el R+A.",
+   "tab": [
+    "ATL|PF|pra"
+   ]
+  },
+  {
+   "f": "2026-12-27",
+   "pl": "Tobias Harris",
    "k": "ra",
    "m": 8.8,
    "lo": 7.6,
