@@ -8672,7 +8672,9 @@
     "POR|C|pts",
     "POR|PF|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 24,
+   "res": "W"
   },
   {
    "f": "2026-12-26",
@@ -8691,7 +8693,9 @@
     "BRK|PF|tpm",
     "BRK|PF|3pa"
    ],
-   "jug": true
+   "jug": true,
+   "act": 2,
+   "res": "W"
   }
  ]
 }
