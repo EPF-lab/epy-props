@@ -622,7 +622,7 @@ body.vsw .wrap{max-width:1240px}body.vsw .warn{display:none}
 .vsch .bv{fill:#fff;font:800 12px var(--f)}.vsch .bvo{fill:var(--text,var(--ink));font:800 12px var(--f)}
 .vsch .ml{fill:none;stroke:#4c8dff;stroke-width:2;stroke-linejoin:round}.vsch .md{fill:#4c8dff}
 .vsch .bar.po{fill:var(--text,var(--ink));fill-opacity:.24;filter:none}.vslg i.po{background:var(--text,var(--ink));opacity:.4}
-.vsf .pot i{width:30px;height:17px;border-radius:9px;background:var(--line);position:relative;transition:background .15s}.vsf .pot i::after{content:"";position:absolute;width:13px;height:13px;border-radius:50%;background:#fff;top:2px;left:2px;transition:left .15s}.vsf .pot[aria-checked=true] i{background:#30d158}.vsf .pot[aria-checked=true] i::after{left:15px}
+.vsf .pot i{width:30px;height:17px;border-radius:9px;background:var(--line);position:relative;transition:background .15s}.vsf .pot i::after{content:"";position:absolute;width:13px;height:13px;border-radius:50%;background:#fff;top:2px;left:2px;transition:left .15s}.vsf .pot.no{opacity:.5}.vsf .pot[aria-checked=true] i{background:#30d158}.vsf .pot[aria-checked=true] i::after{left:15px}
 #cfgD{margin:auto;border:1.5px solid var(--glass-edge,var(--line));border-radius:24px;padding:20px;width:min(340px,90vw);background:var(--bg);color:var(--text,var(--ink));font:15px var(--f)}#cfgD::backdrop{background:rgba(0,0,0,.55)}#cfgD>b{font-size:19px}#cfgB{display:grid;gap:9px;margin-top:8px}
 .vsch .rl{stroke:#e8c27a;stroke-width:2;stroke-dasharray:6 5}
 .vsch .bar{cursor:pointer;transition:opacity .15s}.vsch .bar:hover{opacity:.8}
@@ -1420,7 +1420,7 @@ if(t.id==="vsTm"){VS.tmOpen=!VS.tmOpen;$("#vsTp").hidden=!VS.tmOpen;return}
 if(t.dataset.tm){const id=t.dataset.tm,w=t.dataset.w;if(VS.mates[id]===w)delete VS.mates[id];else VS.mates[id]=w;VS.tmOpen=true;vsPlayer();return}
 if(t.id==="vsTmX"){VS.mates={};VS.tmOpen=true;vsPlayer();return}
 if(t.id==="vsPrint"){vsPrint();return}
-if(t.id==="vsPot"){VS.pot=!VS.pot;vsPlayer();return}
+if(t.id==="vsPot"){if(!vsPotHay()){toast(POTK[VS.k]?"Este jugador no tiene potenciales todavía.":"Las potenciales salen en Rebotes, Asistencias y Reb+Ast.");return}VS.pot=!VS.pot;vsPlayer();return}
 if(t.dataset.k){VS.k=t.dataset.k;VS.Lauto=true;vsPlayer();return}
 if(t.dataset.n){VS.N=t.dataset.n==="all"?"all":+t.dataset.n;vsPlayer();return}
 if(t.dataset.ha){VS.ha=t.dataset.ha;vsPlayer();return}
@@ -1512,7 +1512,7 @@ el.innerHTML=`<div class="hero2">${heroH(p,ab)}<div class="mup"><div class="rv2"
 <button type="button" class="tg${VS.riv?" on":""}" id="vsRiv">Solo vs ${opp}</button>
 <div class="vstm"><button type="button" class="tg${Object.keys(VS.mates).length?" on":""}" id="vsTm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><path d="M16 4.6a3.2 3.2 0 0 1 0 6.3M18 14.3c1.7.7 2.8 2.3 3.1 4.7"/></svg>Compañeros${Object.keys(VS.mates).length?" ("+Object.keys(VS.mates).length+")":""} ▾</button>
 <div class="vstp" id="vsTp"${VS.tmOpen?"":" hidden"}><div class="vstph"><b>Compañeros</b>${Object.keys(VS.mates).length?`<button type="button" id="vsTmX">Quitar todos</button>`:""}</div><div class="vstpc"><span>CON</span><span>SIN</span></div><div class="vstpl">${mates.map(x=>{const w=VS.mates[x.id];return`<div class="vstr"><button type="button" class="pl${w==="con"?" on":""}" data-tm="${x.id}" data-w="con" aria-label="Con ${vsEsc(x.p[0])}">+</button><button type="button" class="mi${w==="sin"?" on":""}" data-tm="${x.id}" data-w="sin" aria-label="Sin ${vsEsc(x.p[0])}">−</button>${avH(x.p,32)}<span><b>${vsEsc(x.p[0])}</b><small>${x.ex?"se fue a "+x.ex+" · "+x.n+" PJ aquí · ":""}${x.p[3]} · ${x.min.toFixed(1)} min</small></span></div>`}).join("")||'<p class="hint" style="padding:8px">Sin compañeros con partidos.</p>'}</div></div></div>
-<button type="button" class="tg pr" id="vsPrint"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 9V3h10v6M7 18H4v-7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7h-3"/><path d="M7 14h10v7H7z"/></svg>Imprimir</button>${vsPotHay()?`<button type="button" class="tg pot" id="vsPot" role="switch" aria-checked="${!!VS.pot}"><i></i>Potenciales</button>`:""}</div>
+<button type="button" class="tg pr" id="vsPrint"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 9V3h10v6M7 18H4v-7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7h-3"/><path d="M7 14h10v7H7z"/></svg>Imprimir</button>${POT?`<button type="button" class="tg pot${vsPotHay()?"":" no"}" id="vsPot" role="switch" aria-checked="${!!VS.pot&&vsPotHay()}" aria-disabled="${!vsPotHay()}"><i></i>Potenciales</button>`:""}</div>
 <div class="vss"><div><small>Promedio</small><b>${n?f1(avg):"–"}</b>${pT?`<span class="src">${pT}</span>`:""}</div><div><small>Hit rate (+${f1(L)})</small>${n?`<div style="${ov/n>=.5?"":"--rc:var(--red)"}">${ringH(ov/n,ov+"/"+n)}</div>`:"<b>–</b>"}</div><div><small>Min promedio</small><b>${n?f1(mavg):"–"}</b></div><div><small>Línea</small><span class="lnb"><button type="button" data-ln="-1" aria-label="Bajar línea">−</button><input id="vsL" inputmode="decimal" value="${String(L).replace(".",",")}" aria-label="Línea"><button type="button" data-ln="1" aria-label="Subir línea">+</button></span><span class="src">${VS.Lauto?src:`manual · <button type="button" id="vsLr">volver a la sugerida</button>`}${an?` · EPY ${f1(an.m)}`:""}</span></div></div>
 <div class="vsch">${vsChart(rows,f,L)}</div><p class="vscap" id="vsCap">${n?`${kl} · ${n} partidos. Toca una barra para ver el detalle.${VS.pot&&vsPotHay()&&pq.length<n?` Potenciales en ${pq.length} de ${n}.`:""}`:""}</p>
 <div class="vslg">${pT?`<span><i class="po"></i>${POTK[VS.k][1][0].toUpperCase()+POTK[VS.k][1].slice(1)}</span>`:""}<span><i style="background:${BAR_OK}"></i>Superó</span><span><i style="background:${BAR_NO}"></i>No superó</span><span><i style="background:#4c8dff"></i>Minutos</span><span><i style="background:var(--on)"></i>Línea</span></div>
@@ -1521,7 +1521,7 @@ el.innerHTML=`<div class="hero2">${heroH(p,ab)}<div class="mup"><div class="rv2"
 VS.cur=rows;VS.opp=opp;VS.oppN=oppN;vsShots()}
 
 /* Potenciales (asistencias potenciales y oportunidades de rebote): PRIVADO. El archivo se carga desde ⚙ y vive solo en este navegador.
-   No publicar los datos en web/. Sin archivo cargado, el interruptor no aparece y nada cambia. */
+   No publicar los datos en web/. Sin archivo cargado, el interruptor no aparece; en los mercados sin potenciales sale atenuado. */
 const POTK={ast:[[0],"potenciales"],reb:[[1],"oportunidades"],ra:[[0,1],"potenciales"]};
 let POT=null;try{POT=JSON.parse(localStorage.getItem("epy_pot")||"null")}catch(e){}
 const vsPotHay=()=>!!(POT&&POT.p&&POTK[VS.k]&&POT.p[VS.pid]);
