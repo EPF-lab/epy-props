@@ -8696,6 +8696,22 @@
    "jug": true,
    "act": 2,
    "res": "W"
+  },
+  {
+   "f": "2026-12-27",
+   "pl": "Tobias Harris",
+   "k": "ra",
+   "m": 8.4,
+   "lo": 7.3,
+   "hi": 8.8,
+   "vs": "Atlanta Hawks",
+   "ln": 7.5,
+   "od": "-110",
+   "pr": 0.56,
+   "nota": "4/6 con SAS y 4/5 ultimos; 8.7 R+A en 21.8 min. Potenciales 12.2 oportunidades de rebote y 4 ast potenciales por partido (convierte 56% y 46%). El año pasado con 18-26 min 6/17. Wembanyama dudoso: sin el ~60%, con el ~44%. ATL R+A a PF x1.04 (11.º); DvP 2.º en rebotes y 10.º en ast, pero sin Jalen Johnson x0.90 en rebotes (7 rivales). ~24 min. EV +6.9%, NO pasa la compuerta (minimo 8%, cuota -107). Esperar el parte de Wembanyama.",
+   "tab": [
+    "ATL|PF|ra"
+   ]
   }
  ]
 }
