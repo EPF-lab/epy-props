@@ -8699,6 +8699,22 @@
   },
   {
    "f": "2026-12-27",
+   "pl": "Stephen Curry",
+   "k": "pts",
+   "m": 29.3,
+   "vs": "Minnesota Timberwolves",
+   "ln": 26.5,
+   "od": "-109",
+   "pr": 0.63,
+   "nota": "8/12 con 30+m (66.7%, avg 32.5, med 32.0); L5 31.8m; 44 pts (16/16 FT) en el duelo previo vs MIN; MIN sin Edwards, DiVincenzo ni Jaylen Clark (L8 vs PG PTS x1.12, 7/7 bases titulares 31+m superaron proy en dic); GSW sin Butler, Melton y Moody, spread 1.5 y TS% L5 -2.5% sano; en contra: 9/18 temp (juegos cortos), Probable por codo derecho y 3 de 4 fallos con 30+m fueron ante defensas duras con <=16 FGA",
+   "de": "gemini",
+   "tab": [
+    "MIN|PG|pts"
+   ],
+   "jug": true
+  },
+  {
+   "f": "2026-12-27",
    "pl": "Tari Eason",
    "k": "pts",
    "m": 11.3,
