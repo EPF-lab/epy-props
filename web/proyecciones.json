@@ -8796,6 +8796,19 @@
    "tab": [
     "NOP|PG|pts"
    ]
+  },
+  {
+   "f": "2026-12-28",
+   "pl": "Yaxel Lendeborg",
+   "k": "pts",
+   "m": 20.2,
+   "lo": 16.0,
+   "hi": 25.0,
+   "vs": "Phoenix Suns",
+   "nota": "Sin linea aun. Sin Curry (rodilla) 18.4 pts en 13 partidos, 21+ en 5/13; con Curry 18.1. Anoche 28. Suns sin Brooks: aleros parecidos x1.19 en 11 casos (x1.11 sin Flagg ni Coward), con Brooks x0.90. 2.o partido seguido. ~33.5 min. Over solo a 18.5 o menos (59%, hasta -121); a 17.5, 64%. A 19.5 54%, 20.5 48%, 21.5 43%: no.",
+   "tab": [
+    "PHO|PF|pts"
+   ]
   }
  ]
 }
