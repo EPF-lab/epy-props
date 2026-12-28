@@ -8711,7 +8711,9 @@
    "tab": [
     "MIN|PG|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 23,
+   "res": "L"
   },
   {
    "f": "2026-12-27",
@@ -8728,7 +8730,9 @@
     "OKC|PF|pts",
     "OKC|SF|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 11,
+   "res": "W"
   },
   {
    "f": "2026-12-27",
@@ -8747,7 +8751,9 @@
     "OKC|SF|tpm",
     "OKC|SF|3pa"
    ],
-   "jug": true
+   "jug": true,
+   "act": 0,
+   "res": "L"
   },
   {
    "f": "2026-12-27",
@@ -8763,7 +8769,9 @@
    "nota": "SOLO si Wembanyama no juega. 24.5 min: ~12 pts y 8.8 R+A. Con SAS 2/6 con 20+; sin Wembanyama 21 en 26 min. El año pasado con 18-27 min 11/27. ATL PRA a PF x1.01 (17.º), pts x0.99 (21.º). EV +9.3%, cuota minima -107. Peor que su R+A 7.5 -110 (60%, +14.5%): solo una por noche, mejor el R+A.",
    "tab": [
     "ATL|PF|pra"
-   ]
+   ],
+   "act": 21,
+   "res": "W"
   },
   {
    "f": "2026-12-27",
@@ -8779,7 +8787,9 @@
    "nota": "SOLO si Wembanyama no juega (con el en cancha ~44% y no va). 24.5 min. 4/6 con SAS y 4/5 ultimos; 8.7 R+A en 21.8 min. Potenciales 12.2 oportunidades de rebote y 4 ast potenciales (convierte 56% y 46%). El año pasado con 18-26 min 6/17; sin Wembanyama 0/1 (5 en 26 min). ATL R+A a PF x1.04 (11.º); DvP 2.º en rebotes y 10.º en ast, pero sin Jalen Johnson x0.90 en rebotes (7 rivales). EV +14.5%, cuota minima -125.",
    "tab": [
     "ATL|PF|ra"
-   ]
+   ],
+   "act": 10,
+   "res": "W"
   },
   {
    "f": "2026-12-28",
