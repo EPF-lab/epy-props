@@ -8736,27 +8736,6 @@
   },
   {
    "f": "2026-12-27",
-   "pl": "Tari Eason",
-   "k": "tpm",
-   "m": 1.7,
-   "vs": "Oklahoma City Thunder",
-   "ln": 1.5,
-   "od": "140",
-   "pr": 0.48,
-   "nota": "12/30 temp (40%, 38.2% 3P%), 4/5 L5 (4.6 3PA, 3 triples en ultimos 3); en palizas HOU +15+: 7/12 (58.3%) vs 5/18 cerrados (5/7 ultimas 7 palizas, todas con 3 triples); OKC #1/30 vs SF 3PM (x1.40, 2a x1.60) y #1/30 vs PF 3PA (L8 x1.27) con 9 bajas; previo vs OKC 2/6 en 19m; 7/7 aleros tiradores 23+m vs OKC (21/50, +55.9% sobre proy); en contra: 3P% L5 sobrecalentado (+14%), vuelve Jabari Smith y cuota underdog +140",
-   "de": "gemini",
-   "tab": [
-    "OKC|PF|tpm",
-    "OKC|PF|3pa",
-    "OKC|SF|tpm",
-    "OKC|SF|3pa"
-   ],
-   "jug": true,
-   "act": 0,
-   "res": "L"
-  },
-  {
-   "f": "2026-12-27",
    "pl": "Tobias Harris",
    "k": "pra",
    "m": 20.9,
