@@ -8785,14 +8785,40 @@
    "f": "2026-12-28",
    "pl": "Brandin Podziemski",
    "k": "pts",
-   "m": 18.8,
+   "m": 19.0,
    "lo": 14.0,
-   "hi": 23.0,
+   "hi": 24.0,
    "vs": "Phoenix Suns",
-   "nota": "Sin linea aun. Sin Curry (rodilla) 18.0 pts en 13 partidos: en casa 20.3 y 5/6 sobre 16.5; fuera 16.0 y 2/7. En el año fuera 15.4, casa 18.7. Ultimos 5 sin Curry 23.2 con los mismos tiros (TS 74 vs 62). Sin Curry ni Melton 26 y 29. Anoche 12 (4/17). PHO a SG x1.06 (6.º), x0.87 ultimos 8, DvP 28.º. ~34 min. Over a 16.5 63% (hasta -138); a 17.5 57% (hasta -113); a 18.5 52%: no.",
+   "nota": "Sin linea aun. Sin Curry, Melton ni Horford, y sin Green si se confirma: sin Green 19.6 pts en 7 partidos; con el 16.5. Sin Curry fuera 16.0 y 2/7 sobre 16.5; en casa 20.3 y 5/6. Anoche 12 (4/17). Guardias tiradores vs Suns sin Brooks: 1/4 sobre su media. Suns -9.5. Over a 16.5 64% (hasta -143); 17.5 58% (hasta -117); 18.5 53%: no.",
    "tab": [
     "PHO|SG|pts",
     "PHO|PG|pts"
+   ]
+  },
+  {
+   "f": "2026-12-28",
+   "pl": "Charles Bassey",
+   "k": "pts",
+   "m": 13.3,
+   "lo": 9.0,
+   "hi": 17.0,
+   "vs": "Phoenix Suns",
+   "nota": "Sin linea aun. Vale solo sin Green (sin confirmar) ni Horford. 13 y 13 en sus dos ultimos de titular (29 y 30 min). ~28 min. PHO a C x1.15 (4.º). Suns -9.5. Over a 10.5 66% (hasta -158); 11.5 60% (hasta -127); 12.5 54%: no.",
+   "tab": [
+    "PHO|C|pts"
+   ]
+  },
+  {
+   "f": "2026-12-28",
+   "pl": "Charles Bassey",
+   "k": "reb",
+   "m": 10.5,
+   "lo": 7.0,
+   "hi": 14.0,
+   "vs": "Phoenix Suns",
+   "nota": "Sin linea aun. Vale solo sin Green (ESPN aun no lo da fuera) ni Horford (descanso). Titular ante Dallas sin los dos: 30 min y 13 reb. Sin Green 9.5 de media y 17.5 oportunidades. ~28 min. PHO a C x1.06 (7.º), x0.86 sin Brooks. Suns -9.5: riesgo de paliza. Over a 8.5 67% (hasta -148); 9.5 57% (hasta -103).",
+   "tab": [
+    "PHO|C|reb"
    ]
   },
   {
@@ -8815,11 +8841,11 @@
    "f": "2026-12-28",
    "pl": "Yaxel Lendeborg",
    "k": "pts",
-   "m": 20.2,
+   "m": 20.6,
    "lo": 16.0,
    "hi": 25.0,
    "vs": "Phoenix Suns",
-   "nota": "Sin linea aun. Sin Curry (rodilla) 18.4 pts en 13 partidos, 21+ en 5/13; con Curry 18.1. Anoche 28. Suns sin Brooks: aleros parecidos x1.19 en 11 casos (x1.11 sin Flagg ni Coward), con Brooks x0.90. 2.o partido seguido. ~33.5 min. Over solo a 18.5 o menos (59%, hasta -121); a 17.5, 64%. A 19.5 54%, 20.5 48%, 21.5 43%: no.",
+   "nota": "Sin linea aun. Sin Curry ni Horford, y sin Green si se confirma: sin Green 21.4 pts en 8 partidos; con el 17.1. Sin Curry 18.4 y 21+ en 5/13. Anoche 28. Suns sin Brooks: aleros parecidos x1.19 en 11 casos. 2.o partido seguido, Suns -9.5 y total 218.5. Over a 18.5 61% (hasta -131); 19.5 56%, 20.5 50%: no a -110.",
    "tab": [
     "PHO|PF|pts"
    ]
