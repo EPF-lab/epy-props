@@ -8785,7 +8785,9 @@
    "tab": [
     "PHO|SG|pts",
     "PHO|PG|pts"
-   ]
+   ],
+   "act": 15,
+   "res": "L"
   },
   {
    "f": "2026-12-28",
@@ -8802,7 +8804,9 @@
    "tab": [
     "PHO|C|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 6,
+   "res": "L"
   },
   {
    "f": "2026-12-28",
@@ -8831,7 +8835,9 @@
    "nota": "NO pasa: EV +4%, pide 8%. Sin Barnes 22.2 pts y 20+ en 4/8 (sin los 40 de Washington, 19.7). ~33.5 min. NOP a PG x1.13 (2.º), x1.03 ultimos 8. TS% L5 59.2 vs 54.5. Minimo -130.",
    "tab": [
     "NOP|PG|pts"
-   ]
+   ],
+   "act": 23,
+   "res": "W"
   },
   {
    "f": "2026-12-28",
@@ -8848,7 +8854,9 @@
    "tab": [
     "NOP|PG|tpm",
     "NOP|PG|3pa"
-   ]
+   ],
+   "act": 3,
+   "res": "W"
   },
   {
    "f": "2026-12-28",
@@ -8864,7 +8872,9 @@
    "nota": "NO pasa: EV -3%, la cuota pide 58%. Sin Curry, Green ni Horford. Sin Green 21.4 pts en 8 partidos; sin Curry 18.4 y 20+ en 5/13. Anoche 28. 2.o partido seguido, Suns -9.5. Minimo -107.",
    "tab": [
     "PHO|PF|pts"
-   ]
+   ],
+   "act": 16,
+   "res": "L"
   }
  ]
 }
