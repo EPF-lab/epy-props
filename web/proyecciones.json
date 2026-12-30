@@ -8875,6 +8875,22 @@
    ],
    "act": 16,
    "res": "L"
+  },
+  {
+   "f": "2026-12-30",
+   "pl": "Devin Booker",
+   "k": "pts",
+   "m": 31.5,
+   "vs": "Philadelphia 76ers",
+   "ln": 29.5,
+   "od": "-107",
+   "pr": 0.59,
+   "nota": "5/6 sin Dillon Brooks (med 33.0 pts en 36.2m, 22.8 FGA) y 7/8 ultimos con 31+; PHI 2o en pts a SG (x1.08, 2a mitad x1.15, DvP 7o) y Jaylen Brown duda; en contra: 19 FGA en L2 sostenidos por 4 y 5 triples (racha caliente), 15/32 en temp completa y 0/4 historico vs PHI",
+   "de": "gemini",
+   "tab": [
+    "PHI|SG|pts"
+   ],
+   "jug": true
   }
  ]
 }
