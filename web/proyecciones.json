@@ -8893,6 +8893,22 @@
    "jug": true,
    "act": 36,
    "res": "W"
+  },
+  {
+   "f": "2026-12-31",
+   "pl": "Brayden Burries",
+   "k": "pts",
+   "m": 18.9,
+   "vs": "Atlanta Hawks",
+   "ln": 16.5,
+   "od": "-124",
+   "pr": 0.63,
+   "nota": "4/5 sin las bajas clave (med 19.4 pts en 29.2m vs DAL/HOU/SAS/ORL/OKC; 24 pts en 37m vs OKC con las 4 bajas) y 5/8 sin Kuzma (18.1 pts); ATL U8 x1.27 pts a PG (6/6 ultimos PG superaron proyeccion) y sin Jalen Johnson/Wiggins; en contra: novato con varianza (4 pts en 33m vs GSW), 4/7 con 30+ min y ATL x1.02 temp completa",
+   "de": "gemini",
+   "tab": [
+    "ATL|PG|pts"
+   ],
+   "jug": true
   }
  ]
 }
