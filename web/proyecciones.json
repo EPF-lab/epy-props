@@ -8890,7 +8890,9 @@
    "tab": [
     "PHI|SG|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 36,
+   "res": "W"
   }
  ]
 }
