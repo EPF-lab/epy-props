@@ -8911,6 +8911,22 @@
    "jug": true,
    "act": 26,
    "res": "W"
+  },
+  {
+   "f": "2027-01-01",
+   "pl": "Tobias Harris",
+   "k": "pra",
+   "m": 23.1,
+   "vs": "Washington Wizards",
+   "ln": 19.5,
+   "od": "-152",
+   "pr": 0.67,
+   "nota": "Salto de minutos por bajas nuevas de Julian Champagnie (29m) y Stephon Castle (32m), ademas de Fox y Keldon; 3/3 con 25+ min en SAS (21,21,20) y ritmo de 0.81 PRA/min; WAS 1o en PRA/REB/RA a PF (x1.10/x1.19/x1.16) sin AD ni Draymond; en contra: B2B de SAS (21m ayer), 4/9 total en 22.8m y cuota -152 pide 60.3%",
+   "de": "gemini",
+   "tab": [
+    "WAS|PF|pra"
+   ],
+   "jug": true
   }
  ]
 }
