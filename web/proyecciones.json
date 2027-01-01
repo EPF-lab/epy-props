@@ -8914,6 +8914,25 @@
   },
   {
    "f": "2027-01-01",
+   "pl": "Sam Hauser",
+   "k": "tpm",
+   "m": 3.2,
+   "vs": "Utah Jazz",
+   "ln": 2.5,
+   "od": "100",
+   "pr": 0.61,
+   "nota": "3/3 sin Tatum (3/10, 4/11, 4/5; med 3.67 3PM en 8.7 3PA y 27.7m), 7/10 con 24+ min (incl. 3/5 vs UTA el 18/12) y 41.1% 3P; UTA 2o DvP/U8 x1.28 vs SF y 3o x1.14 (4o 3PA x1.09) vs PF sin Bailey/Peterson/Green; en contra: 0/5 en L5 con 15.8m, 2/8 sin M. Robinson y cuota positiva +100 (compuerta v3)",
+   "de": "gemini",
+   "tab": [
+    "UTA|SF|tpm",
+    "UTA|SF|3pa",
+    "UTA|PF|tpm",
+    "UTA|PF|3pa"
+   ],
+   "jug": true
+  },
+  {
+   "f": "2027-01-01",
    "pl": "Tobias Harris",
    "k": "pra",
    "m": 23.1,
