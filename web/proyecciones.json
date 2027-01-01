@@ -8914,6 +8914,22 @@
   },
   {
    "f": "2027-01-01",
+   "pl": "Baylor Scheierman",
+   "k": "pra",
+   "m": 19.6,
+   "vs": "Utah Jazz",
+   "ln": 17.5,
+   "od": "-114",
+   "pr": 0.61,
+   "nota": "2/3 sin Tatum (med 24.3 PRA, mediana 21, 10.0 FGA, 9.3 reb en 24.3m; unico fallo fue 0/8 en 3P vs SAC) y hoy faltan Tatum (35m) y Mitchell Robinson (19m); UTA 8o en PRA a SF (x1.05, 2a mitad x1.18, U8 x1.08) sin 5 jugadores; en contra: 10/33 en temp total (1/5 en L5 con 20m y Tatum sano) y muestra corta sin Tatum",
+   "de": "gemini",
+   "tab": [
+    "UTA|SF|pra"
+   ],
+   "jug": true
+  },
+  {
+   "f": "2027-01-01",
    "pl": "Tobias Harris",
    "k": "pra",
    "m": 23.1,
