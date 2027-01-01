@@ -8908,7 +8908,9 @@
    "tab": [
     "ATL|PG|pts"
    ],
-   "jug": true
+   "jug": true,
+   "act": 26,
+   "res": "W"
   }
  ]
 }
