@@ -8988,6 +8988,25 @@
   },
   {
    "f": "2027-01-02",
+   "pl": "Svi Mykhailiuk",
+   "k": "tpm",
+   "m": 2.6,
+   "vs": "Oklahoma City Thunder",
+   "ln": 1.5,
+   "od": "-164",
+   "pr": 0.71,
+   "nota": "OKC #1 vs SF en triples (x1.41, 2a mitad x1.56, U8 x1.15 senal mas) e intentos (x1.21 #1, DvP 6.o); Ace Bailey y Darryn Peterson OUT; 5/5 ultimos en O1.5, 8/10 con 22+ min (media 3.60, 7.2 intentos) y ayer sin Bailey tiro 10 triples (4/10); en contra: B2B fuera de casa (6/14), riesgo de paliza y Josh Green questionable.",
+   "de": "gemini",
+   "tab": [
+    "OKC|SF|tpm",
+    "OKC|SF|3pa",
+    "OKC|SG|tpm",
+    "OKC|SG|3pa"
+   ],
+   "jug": true
+  },
+  {
+   "f": "2027-01-02",
    "pl": "Trevon Brazile",
    "k": "pr",
    "m": 15.9,
