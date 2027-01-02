@@ -8926,7 +8926,9 @@
    "tab": [
     "UTA|SF|pra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 12,
+   "res": "L"
   },
   {
    "f": "2027-01-01",
@@ -8945,7 +8947,9 @@
     "UTA|PF|tpm",
     "UTA|PF|3pa"
    ],
-   "jug": true
+   "jug": true,
+   "act": 0,
+   "res": "L"
   },
   {
    "f": "2027-01-01",
@@ -8961,7 +8965,9 @@
    "tab": [
     "WAS|PF|pra"
    ],
-   "jug": true
+   "jug": true,
+   "act": 22,
+   "res": "W"
   }
  ]
 }
