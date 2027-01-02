@@ -8968,6 +8968,22 @@
    "jug": true,
    "act": 22,
    "res": "W"
+  },
+  {
+   "f": "2027-01-02",
+   "pl": "Trevon Brazile",
+   "k": "pr",
+   "m": 15.9,
+   "vs": "New York Knicks",
+   "ln": 12.5,
+   "od": "-165",
+   "pr": 0.71,
+   "nota": "8/9 con 20+ min (med 16.1 PR) y 4/4 con 25+ min (26,19,18,20; med 20.8 PR); 2/2 sin Gordon (18 y 20 PR); sale del reporte tras esguince pulgar sin restriccion de min y DEN sin Hachimura, DJJ, Spencer Jones ni Dunn; NYK 2a mitad x1.12 PR / x1.21 reb vs PF; en contra: 16 dias sin jugar (pulgar mano de tiro), NYK x0.95 temp completa y cuota -165 pide 62.3%",
+   "de": "gemini",
+   "tab": [
+    "NYK|PF|pr"
+   ],
+   "jug": true
   }
  ]
 }
