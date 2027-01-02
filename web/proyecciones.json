@@ -8971,6 +8971,23 @@
   },
   {
    "f": "2027-01-02",
+   "pl": "Miles Bridges",
+   "k": "pts",
+   "m": 20.8,
+   "vs": "Sacramento Kings",
+   "ln": 18.5,
+   "od": "-110",
+   "pr": 0.62,
+   "nota": "5/8 sin Dillon Brooks (med 19.8p, mediana 20 en 35.6m) y 5/7 con 30+ min (21.4p); el 12p vs NYK fue en B2B tras 40m ante defensa top vs SF; hoy descansado vs SAC 2o en tabla vs SF (x1.16, 2a mitad x1.28, U8 x1.34, senal mas; DvP 3o PF / 5o SF) y Hunter en duda; en contra: 9/34 temp con Brooks, 2/5 en L5 y 13/13 vs SAC con Brooks",
+   "de": "gemini",
+   "tab": [
+    "SAC|PF|pts",
+    "SAC|SF|pts"
+   ],
+   "jug": true
+  },
+  {
+   "f": "2027-01-02",
    "pl": "Trevon Brazile",
    "k": "pr",
    "m": 15.9,
